@@ -1,5 +1,7 @@
 # DeficitLens for Apple Watch
 
+[Open the results explorer](https://limingrui679-design.github.io/deficitlens-apple-watch/)
+
 **How accurately does an Apple Watch estimate energy use for someone new?**
 
 [![CI](https://github.com/limingrui679-design/deficitlens-apple-watch/actions/workflows/ci.yml/badge.svg)](https://github.com/limingrui679-design/deficitlens-apple-watch/actions/workflows/ci.yml)

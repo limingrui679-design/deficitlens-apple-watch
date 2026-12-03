@@ -1,0 +1,11 @@
+{
+  "enrolled": 58,
+  "excluded_by_protocol": 1,
+  "missing_criterion_after_exclusion": 5,
+  "with_all_four": 41,
+  "with_apple": 52,
+  "with_criterion": 52,
+  "with_fitbit": 44,
+  "with_garmin": 51,
+  "with_samsung": 50
+}

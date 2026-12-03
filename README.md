@@ -95,6 +95,10 @@ bias; a machine-readable failed transfer gate is included in the report.
 
 ![Independent Series 8 agreement](artifacts/verified/figures/external_agreement.png)
 
+## Does a calibration follow a person to a different watch?
+
+In a separate session-level experiment, **41 participants** wore four brands during the same cycling protocol with a common COSMED K5 reference. Holding out each person, a median offset learned from other participants’ Apple measurements reduced Garmin error from **65.80 to 51.93 kcal/session**. The same correction raised Fitbit error from **30.51 to 37.56**. A forecast using only the training participants’ median reference achieved **21.04**, the lowest error for this shared panel. The paired design isolates device changes with workout and participant held fixed. [Four-device comparison and reproduction](docs/device-switch.md) · [Full results and sensitivity analysis](artifacts/verified/tables/device_switch.csv)
+
 ## Method at a glance
 
 ```mermaid

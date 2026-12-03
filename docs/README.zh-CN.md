@@ -20,8 +20,8 @@ Health 隐私审计，以及多假设减脂误差敏感性分析。案例目录�
 [`artifacts/verified/run_manifest.json`](../artifacts/verified/run_manifest.json) 为准；完整方法见
 [`methodology.md`](methodology.md)，适用边界见 [`model-card.md`](model-card.md)。
 
-当前状态是本地发布候选版，尚无已核验的公开仓库、独立复现、真实用户、部署、采用或影响
-证据；这些项目在 [`external-evidence.json`](../evidence/external-evidence.json) 中按零值或
-“未观测”如实记录。
+项目已在 [GitHub](https://github.com/limingrui679-design/deficitlens-apple-watch) 公开。独立复现、真实用户和外部采用等项目的登记日期与记录可在[证据台账](../evidence/external-evidence.json)中核对。
+
+在另一项骑行实验中，41 人同时佩戴四款手表，并接受同一台 COSMED K5 的能耗测量。根据其他人的 Apple 数据估计校正量后，Garmin 对留出受试者的误差从每场 65.80 降到 51.93 千卡，Fitbit 的误差却从 30.51 增至 37.56 千卡。同一运动协议下，只按其他受试者的实测中位数预测，误差为 21.04 千卡。这项跨设备比较检验的是仅使用场次能耗的简化方法。[方法与完整结果](device-switch.md)
 
 在 WEEE 17 名参与者的 811 个窗口上，逐人等权时，组合模型相对原始手表的平均绝对误差降低 0.5533 千卡/分钟。在同一组参与者之间重新分配 25% 的权重，最低改善仍为 0.2053 千卡/分钟；达到平局需要重新分配约 45.29% 的权重。[计算方法和原始预测](methodology.md#how-much-can-the-mix-of-people-change-a-model-comparison)

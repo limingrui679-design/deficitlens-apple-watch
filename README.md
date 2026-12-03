@@ -245,7 +245,7 @@ check exist. See
 [`docs/iteration-log.md`](docs/iteration-log.md) for the score progression and remediation log.
 
 The rubric-v3 score is a **maintainer-controllable release score**, not a scientific accuracy,
-popularity, or ecosystem-maturity score. The current verified result is **100/100** with all 16
+popularity, or ecosystem-maturity score. The archived release audit records **100/100** with all 16
 executed release checks passing and 90.25% branch-aware coverage. External evidence is reported
 separately.
 

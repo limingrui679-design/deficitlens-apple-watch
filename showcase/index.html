@@ -1,16 +1,22 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DeficitLens · Activity calibration</title><meta name="description" content="Compare paired Apple Watch energy estimates with laboratory measurements by activity and participant weighting."><link rel="stylesheet" href="lab.css"><script src="activity.js" defer></script><link rel="stylesheet" href="evidence.css"><script src="evidence.js" defer></script></head><body><header><b>DeficitLens</b><a href="#new-evidence">Bout totals</a><a href="https://github.com/limingrui679-design/deficitlens-apple-watch">Repository ↗</a></header>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DeficitLens · Activity calibration</title><meta name="description" content="Compare paired Apple Watch energy estimates with laboratory measurements by activity and participant weighting."><link rel="stylesheet" href="lab.css"><script src="activity.js" defer></script><link rel="stylesheet" href="evidence.css"><script src="evidence.js" defer></script></head><body><header><b>DeficitLens</b><a href="https://github.com/limingrui679-design/deficitlens-apple-watch">Repository ↗</a></header>
 <main><section class="intro"><h1>Where does the watch miss?</h1><p>Compare energy estimates against measured oxygen uptake. Each of the 17 participants was evaluated using models fitted on other people.</p></section>
 
+<div class="analysis-choices" role="group" aria-label="Choose an analysis">
+  <a href="#new-evidence">Inspect cumulative energy <span aria-hidden="true">↓</span></a>
+  <a href="#replay-view">Compare 30-second windows <span aria-hidden="true">↓</span></a>
+</div>
 <section class="evidence-panel" id="new-evidence" aria-labelledby="evidence-title">
 <h2 id="evidence-title">How much energy accumulates across a bout?</h2>
 <p>Add paired rates only while consecutive windows certify 30 seconds in the same activity. Each person gets equal weight in the comparison, even if they contributed more measured time.</p>
-<div class="ev-controls"><label>Laboratory activity<select id="dactivity"></select></label><label>Inspect a recorded bout<select id="dcase"></select></label></div>
+<div class="ev-controls"><label>Laboratory activity<select id="dactivity"></select></label></div>
 <p class="ev-lead" id="ev-result" aria-live="polite">Loading the recorded comparison…</p>
 <div id="ev-plot"></div>
 <div class="ev-table" id="ev-comparison"></div>
-<details><summary>Inspect duration, reference energy and signed error for this bout</summary><p id="ev-note"></p><div class="ev-table" id="ev-record"></div></details>
-<div class="ev-links"><a href="https://github.com/limingrui679-design/deficitlens-apple-watch/blob/main/artifacts/verified/tables/loso_predictions.csv">Source predictions</a><a href="https://github.com/limingrui679-design/deficitlens-apple-watch/blob/main/docs/bout-totals.md">Duration rules</a><a href="bout-totals.json">All bout totals</a><a href="#activity">Compare 30-second rates</a></div>
+<details><summary>Inspect a recorded bout and its signed error</summary><div class="ev-controls"><label>Inspect a recorded bout<select id="dcase"></select></label></div><p id="ev-note"></p><div class="ev-table" id="ev-record"></div></details>
+<div class="ev-links"><a href="https://github.com/limingrui679-design/deficitlens-apple-watch/blob/main/artifacts/verified/tables/loso_predictions.csv">Source predictions</a><a href="https://github.com/limingrui679-design/deficitlens-apple-watch/blob/main/docs/bout-totals.md">Duration rules</a><a href="bout-totals.json">All bout totals</a><a href="#replay-view">Compare 30-second rates</a></div>
 </section>
+<h2 id="replay-view">Compare energy rates and prediction intervals</h2>
+
 <div class="work"><section class="options"><h2>Laboratory replay</h2><label for="activity">Recorded activity</label><select id="activity"><option>All activities</option></select><label for="weight">Average over</label><select id="weight"><option value="window">Recorded windows</option><option value="person">Participants equally</option></select><p id="scope"></p></section>
 <section class="results" aria-labelledby="err"><h2 id="err">Absolute error</h2><p>Mean distance from the laboratory reference, in kcal/min. Shorter bars indicate closer agreement.</p><div id="bars"></div><p id="finding" role="status">Loading paired measurements…</p></section>
 <section class="uncert"><h2>Prediction intervals</h2><p>The coverage is the share of held-out measurements inside the interval. Width is its average span in kcal/min.</p><div id="coverage"></div></section></div>

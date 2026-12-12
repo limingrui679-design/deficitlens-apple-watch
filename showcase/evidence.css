@@ -122,3 +122,37 @@
   color: var(--ev-ink);
   text-decoration: underline;
 }
+
+.analysis-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 2rem;
+  align-items: center;
+  margin: 1.2rem auto;
+  max-width: 1150px;
+  border-block: 1px solid #aabeb7;
+  padding: 0.7rem 0;
+}
+
+.analysis-choices a {
+  display: inline-flex;
+  gap: 0.5rem;
+  align-items: center;
+  min-height: 2.2rem;
+  text-underline-offset: 4px;
+  color: #154b43;
+  font-weight: 650;
+  font-size: 0.95rem;
+}
+
+#replay-view {
+  font-size: clamp(1.4rem, 3vw, 2.2rem);
+  margin-bottom: 1rem;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+}
+
+#replay-view,
+#new-evidence {
+  scroll-margin-top: 1.2rem;
+}

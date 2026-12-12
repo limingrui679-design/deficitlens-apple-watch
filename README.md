@@ -8,11 +8,13 @@
 [![Security](https://github.com/limingrui679-design/deficitlens-apple-watch/actions/workflows/security.yml/badge.svg)](https://github.com/limingrui679-design/deficitlens-apple-watch/actions/workflows/security.yml)
 [![Release](https://img.shields.io/github/v/release/limingrui679-design/deficitlens-apple-watch?display_name=tag)](https://github.com/limingrui679-design/deficitlens-apple-watch/releases)
 
-![DeficitLens maps wearable signals through validation, uncertainty, and claim boundaries before a decision scenario](docs/assets/deficitlens-hero.svg)
-
 Two people can record the same active calories on a watch and expend different amounts of energy. DeficitLens lets wearable-data researchers compare the watch reading with a laboratory reference. It aligns Apple Watch signals with oxygen uptake, trains correction models on other participants, and evaluates each person in turn.
 
 Across 17 participants and six activities in the WEEE dataset, the raw Series 6 readings had a mean absolute error of 1.651 kcal/min. The model brought that to 1.082 kcal/min. The report breaks error down by activity and shows how the remaining uncertainty changes a planning scenario. [Explore the held-out results](artifacts/verified/report.html)
+
+![Raw watch and held-out ensemble errors across six WEEE activities](showcase/activity-errors.png)
+
+The average hides a much smaller improvement during higher-intensity running. Across 65 windows from 13 people, raw-watch error was 2.60 kcal/min and ensemble error was 2.53. Switch between equal weighting per window and per person, and inspect how often each prediction interval contains the measured value. [Explore activity calibration](https://limingrui679-design.github.io/deficitlens-apple-watch/) · [Recompute the aggregates](scripts/activity_replay.py)
 
 [Open the verified report](artifacts/verified/report.html) ·
 [Read the methodology](docs/methodology.md) ·

@@ -1,0 +1,170 @@
+{
+  "All activities": {
+    "participants": 17,
+    "windows": 811,
+    "window": {
+      "apple_raw": 1.6510898187862861,
+      "cohort_affine": 1.6357284037197446,
+      "protocol_met_baseline": 6.921648353226835,
+      "ensemble": 1.0817851366134141,
+      "interval_coverage": 0.9642416769420469,
+      "interval_width": 5.193524188435736,
+      "compact_interval_coverage": 0.8458692971639951,
+      "compact_interval_width": 3.9256545610452633
+    },
+    "person": {
+      "apple_raw": 1.584882304240885,
+      "cohort_affine": 1.5903144035095205,
+      "protocol_met_baseline": 6.811937263497156,
+      "ensemble": 1.0315546711414298,
+      "interval_coverage": 0.9682809569679927,
+      "interval_width": 5.020713666952105,
+      "compact_interval_coverage": 0.8583914608763323,
+      "compact_interval_width": 3.8154658993130246
+    }
+  },
+  "cycle_high": {
+    "participants": 16,
+    "windows": 153,
+    "window": {
+      "apple_raw": 2.7519783360071965,
+      "cohort_affine": 2.1669268759199687,
+      "protocol_met_baseline": 15.14451444335512,
+      "ensemble": 1.6846202564312793,
+      "interval_coverage": 0.9411764705882353,
+      "interval_width": 6.7431316280270535,
+      "compact_interval_coverage": 0.8104575163398693,
+      "compact_interval_width": 5.090502230809681
+    },
+    "person": {
+      "apple_raw": 2.7415637694832045,
+      "cohort_affine": 2.1812545768218317,
+      "protocol_met_baseline": 15.064265114268261,
+      "ensemble": 1.6993778492338993,
+      "interval_coverage": 0.94375,
+      "interval_width": 6.770151468472957,
+      "compact_interval_coverage": 0.8065476190476191,
+      "compact_interval_width": 5.138574112253406
+    }
+  },
+  "cycle_low": {
+    "participants": 16,
+    "windows": 152,
+    "window": {
+      "apple_raw": 1.63375805888083,
+      "cohort_affine": 1.040200446574582,
+      "protocol_met_baseline": 11.787204335293245,
+      "ensemble": 1.2300222924424558,
+      "interval_coverage": 0.9473684210526315,
+      "interval_width": 6.547693720471141,
+      "compact_interval_coverage": 0.8552631578947368,
+      "compact_interval_width": 5.046983970609121
+    },
+    "person": {
+      "apple_raw": 1.6213246887693318,
+      "cohort_affine": 1.032334063352842,
+      "protocol_met_baseline": 11.760750835352086,
+      "ensemble": 1.2429740883456672,
+      "interval_coverage": 0.9493055555555555,
+      "interval_width": 6.562669227617158,
+      "compact_interval_coverage": 0.85625,
+      "compact_interval_width": 5.058244013754161
+    }
+  },
+  "run_high": {
+    "participants": 13,
+    "windows": 65,
+    "window": {
+      "apple_raw": 2.596215543574863,
+      "cohort_affine": 2.4411493175411803,
+      "protocol_met_baseline": 10.4656245338362,
+      "ensemble": 2.531258705873193,
+      "interval_coverage": 0.8923076923076924,
+      "interval_width": 9.50505849604814,
+      "compact_interval_coverage": 0.8153846153846154,
+      "compact_interval_width": 7.263632898569758
+    },
+    "person": {
+      "apple_raw": 2.76350133447498,
+      "cohort_affine": 2.4046965256156945,
+      "protocol_met_baseline": 11.033990027951697,
+      "ensemble": 2.2313001208820062,
+      "interval_coverage": 0.8937728937728938,
+      "interval_width": 9.296353514861504,
+      "compact_interval_coverage": 0.8288156288156289,
+      "compact_interval_width": 7.303504778754194
+    }
+  },
+  "run_low": {
+    "participants": 15,
+    "windows": 133,
+    "window": {
+      "apple_raw": 2.3117484151382106,
+      "cohort_affine": 1.879747941087665,
+      "protocol_met_baseline": 5.671217233095364,
+      "ensemble": 1.600465196820844,
+      "interval_coverage": 0.9849624060150376,
+      "interval_width": 9.239802089293129,
+      "compact_interval_coverage": 0.9548872180451128,
+      "compact_interval_width": 7.425691002319905
+    },
+    "person": {
+      "apple_raw": 2.344694067453668,
+      "cohort_affine": 1.9654948855188412,
+      "protocol_met_baseline": 5.830759721303778,
+      "ensemble": 1.6186573316031967,
+      "interval_coverage": 0.9694444444444444,
+      "interval_width": 9.090594109561446,
+      "compact_interval_coverage": 0.9387037037037037,
+      "compact_interval_width": 7.334689918788109
+    }
+  },
+  "sit": {
+    "participants": 16,
+    "windows": 150,
+    "window": {
+      "apple_raw": 0.589564085904213,
+      "cohort_affine": 1.3808280106479853,
+      "protocol_met_baseline": 0.11637920561359436,
+      "ensemble": 0.1484356024341275,
+      "interval_coverage": 1.0,
+      "interval_width": 1.081356800215617,
+      "compact_interval_coverage": 0.84,
+      "compact_interval_width": 0.5574632662351522
+    },
+    "person": {
+      "apple_raw": 0.6043891813450399,
+      "cohort_affine": 1.4007372175785477,
+      "protocol_met_baseline": 0.12214203816896334,
+      "ensemble": 0.1520836066040373,
+      "interval_coverage": 1.0,
+      "interval_width": 1.0740728561987034,
+      "compact_interval_coverage": 0.8352430555555556,
+      "compact_interval_width": 0.5655329753405112
+    }
+  },
+  "stand": {
+    "participants": 16,
+    "windows": 158,
+    "window": {
+      "apple_raw": 0.6645491787677901,
+      "cohort_affine": 1.3994941273391603,
+      "protocol_met_baseline": 0.33352327927835856,
+      "ensemble": 0.20859766255817025,
+      "interval_coverage": 0.9810126582278481,
+      "interval_width": 1.1143894434821002,
+      "compact_interval_coverage": 0.7974683544303798,
+      "compact_interval_width": 0.5971196994328265
+    },
+    "person": {
+      "apple_raw": 0.6596027614335468,
+      "cohort_affine": 1.3963430307303495,
+      "protocol_met_baseline": 0.3333291055391795,
+      "ensemble": 0.208830371527165,
+      "interval_coverage": 0.9805555555555555,
+      "interval_width": 1.1132669410469949,
+      "compact_interval_coverage": 0.7972222222222223,
+      "compact_interval_width": 0.5959408518836261
+    }
+  }
+}

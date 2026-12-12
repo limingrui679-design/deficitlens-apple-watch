@@ -1,0 +1,124 @@
+.evidence-panel {
+  --ev-ink: #164b43;
+  --ev-rule: #aabeb7;
+  color: #182e2b;
+  margin: 1.6rem auto 2.2rem;
+  padding: clamp(1rem, 3vw, 2rem);
+  border: 1px solid var(--ev-rule);
+  border-top: 4px solid var(--ev-ink);
+  border-radius: 6px;
+  background: #fcfcf7;
+  max-width: 1150px;
+  min-width: 0;
+}
+.evidence-panel h2 {
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+  margin: 0.2em 0 0.4em;
+  font-size: clamp(1.55rem, 3vw, 2.5rem);
+}
+.evidence-panel h3 {
+  margin: 1rem 0 0.45rem;
+}
+.evidence-panel p {
+  max-width: 78ch;
+  line-height: 1.55;
+  margin: 0.5rem 0;
+}
+.evidence-panel .ev-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  align-items: end;
+  margin: 1rem 0;
+}
+.evidence-panel label {
+  display: grid;
+  gap: 0.3rem;
+  font-size: 0.87rem;
+  font-weight: 650;
+}
+.evidence-panel select {
+  width: auto;
+  max-width: 100%;
+  min-width: 5rem;
+  height: auto;
+  padding: 0.46rem;
+  color: #182e2b;
+  background: white;
+  border: 1px solid #8ba69b;
+  border-radius: 3px;
+  font: inherit;
+}
+.evidence-panel .ev-lead {
+  font-size: 1.13rem;
+  font-weight: 650;
+  border-left: 3px solid var(--ev-ink);
+  padding-left: 0.85rem;
+  margin: 1rem 0;
+}
+.evidence-panel .ev-table {
+  overflow: auto;
+  max-width: 100%;
+}
+.evidence-panel table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.88rem;
+  margin: 0;
+}
+.evidence-panel th,
+.evidence-panel td {
+  padding: 0.42rem 0.6rem;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  border-bottom: 1px solid #d8e1da;
+  white-space: nowrap;
+}
+.evidence-panel th:first-child,
+.evidence-panel td:first-child {
+  text-align: left;
+}
+.evidence-panel thead th {
+  font-size: 0.8rem;
+}
+.evidence-panel .ev-bar {
+  display: grid;
+  grid-template-columns: minmax(95px, 1.2fr) 2fr minmax(44px, 0.4fr);
+  gap: 0.5rem;
+  align-items: center;
+  margin: 0.3rem 0;
+  font-size: 0.85rem;
+}
+.evidence-panel .ev-track {
+  background: #e1e9e2;
+  height: 0.55rem;
+  border-radius: 2px;
+}
+.evidence-panel .ev-track i {
+  height: 100%;
+  display: block;
+}
+.evidence-panel .ev-bar b {
+  text-align: right;
+}
+.evidence-panel details {
+  margin: 1rem 0;
+  border-top: 1px solid #d8e1da;
+  padding: 0.6rem 0;
+}
+.evidence-panel summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.evidence-panel .ev-links {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin: 1rem 0 0;
+  font-size: 0.9rem;
+}
+.evidence-panel a {
+  color: var(--ev-ink);
+  text-decoration: underline;
+}

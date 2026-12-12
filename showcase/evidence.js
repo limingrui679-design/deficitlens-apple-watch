@@ -1,3 +1,5 @@
+import { participantSensitivity } from "./influence.mjs";
+
 (async () => {
   "use strict";
 
@@ -18,17 +20,26 @@
   }
   function table(id, labels, rows) {
     const node = document.createElement("table");
+    node.setAttribute("role", "table");
     const heading = node.createTHead().insertRow();
+    heading.setAttribute("role", "row");
     for (const label of labels) {
       const cell = document.createElement("th");
       cell.scope = "col";
+      cell.setAttribute("role", "columnheader");
       cell.textContent = label;
       heading.append(cell);
     }
     const body = node.createTBody();
     for (const row of rows) {
       const line = body.insertRow();
-      for (const value of row) line.insertCell().textContent = value;
+      line.setAttribute("role", "row");
+      row.forEach((value, i) => {
+        const cell = line.insertCell();
+        cell.setAttribute("role", i ? "cell" : "rowheader");
+        cell.dataset.label = labels[i];
+        cell.textContent = value;
+      });
     }
     get(id).replaceChildren(node);
   }
@@ -59,9 +70,17 @@
   const fixed = (value, digits = 2) => Number(value).toFixed(digits);
 
   const data = await (await fetch("bout-totals.json")).json();
+  const activityLabel = {
+    cycle_high: "Higher-intensity cycling",
+    cycle_low: "Lower-intensity cycling",
+    run_high: "Higher-intensity running",
+    run_low: "Lower-intensity running",
+    sit: "Sitting",
+    stand: "Standing",
+  };
   options("dactivity", [
     "All activities",
-    ...new Set(data.map((r) => r.activity)),
+    ...[...new Set(data.map((r) => r.activity))].map((k) => [k, activityLabel[k] ?? k]),
   ]);
   const methods = [
     ["apple_raw", "Raw watch"],
@@ -75,7 +94,7 @@
       "ev-note",
       row.id +
         " · " +
-        row.activity +
+        (activityLabel[row.activity] ?? row.activity) +
         " · " +
         fixed(row.windows * 0.5, 1) +
         " supported minutes · reference " +
@@ -88,6 +107,30 @@
       methods.map(([k, n]) => [n, fixed(row[k]), fixed(row[k] - row.y_true)]),
     );
   }
+  function showInfluence(rows) {
+    const paired = participantSensitivity(rows);
+    options("omit-person", [
+      ["", "Everyone in this group"],
+      ...paired.omitted.map((x) => [x.person, "All except " + x.person]),
+    ]);
+    const signed = (x) => (x > 0 ? "+" : "") + fixed(x);
+    const update = () => {
+      const excluded = get("omit-person").value;
+      const gap = paired.omitted.find((r) => r.person === excluded)?.mean ?? paired.mean;
+      const winner = gap > 0 ? "Ensemble" : "Raw watch";
+      const text = Math.abs(gap) < 0.005
+        ? "Mean errors tie to two decimals."
+        : winner + " has " + fixed(Math.abs(gap)) + " kcal less mean absolute error per bout.";
+      asText("current-gap", text);
+    };
+    get("omit-person").onchange = update;
+    update();
+    asText("influence-range",
+      "Across all " + paired.n + " exclusions, the watch error minus the ensemble error ranges from " +
+      signed(paired.low) + " to " + signed(paired.high) + " kcal. The ensemble has the smaller error in " +
+      paired.positive + " of " + paired.n + " comparisons.");
+  }
+
   function renderActivity() {
     const value = get("dactivity").value;
     const rows = data.filter(
@@ -120,7 +163,7 @@
     );
     options(
       "dcase",
-      bestFirst.map((r) => [r.id, r.id + " · " + r.activity]),
+      bestFirst.map((r) => [r.id, r.id + " · " + (activityLabel[r.activity] ?? r.activity)]),
     );
     asText(
       "ev-result",
@@ -148,6 +191,7 @@
       ],
       vals.map((r) => [r[0], fixed(r[1]), fixed(r[2]), r[3], r[4]]),
     );
+    showInfluence(rows);
     renderCase();
   }
   get("dactivity").onchange = renderActivity;

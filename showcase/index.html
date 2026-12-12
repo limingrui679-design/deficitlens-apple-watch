@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DeficitLens · Activity calibration</title><meta name="description" content="Compare paired Apple Watch energy estimates with laboratory measurements by activity and participant weighting."><link rel="stylesheet" href="lab.css"><script src="activity.js" defer></script><link rel="stylesheet" href="evidence.css"><script src="evidence.js" defer></script></head><body><header><b>DeficitLens</b><a href="https://github.com/limingrui679-design/deficitlens-apple-watch">Repository ↗</a></header>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DeficitLens · Activity calibration</title><meta name="description" content="Compare paired Apple Watch energy estimates with laboratory measurements by activity and participant weighting."><link rel="stylesheet" href="lab.css"><script src="activity.js" defer></script><link rel="stylesheet" href="evidence.css"><script type="module" src="evidence.js"></script></head><body><header><b>DeficitLens</b><a href="https://github.com/limingrui679-design/deficitlens-apple-watch">Repository ↗</a></header>
 <main><section class="intro"><h1>Where does the watch miss?</h1><p>Compare energy estimates against measured oxygen uptake. Each of the 17 participants was evaluated using models fitted on other people.</p></section>
 
 <div class="analysis-choices" role="group" aria-label="Choose an analysis">
@@ -12,6 +12,15 @@
 <p class="ev-lead" id="ev-result" aria-live="polite">Loading the recorded comparison…</p>
 <div id="ev-plot"></div>
 <div class="ev-table" id="ev-comparison"></div>
+<section class="paired-check" aria-labelledby="influence-title">
+  <h3 id="influence-title">Could one person change the conclusion?</h3>
+  <p>Keep the predictions fixed. Omit all bouts from one person and compare the remaining participants equally.</p>
+  <div class="ev-controls">
+    <label>Include in the comparison<select id="omit-person"></select></label>
+    <output for="omit-person dactivity" id="current-gap" aria-live="polite"></output>
+  </div>
+  <p id="influence-range"></p>
+</section>
 <details><summary>Inspect a recorded bout and its signed error</summary><div class="ev-controls"><label>Inspect a recorded bout<select id="dcase"></select></label></div><p id="ev-note"></p><div class="ev-table" id="ev-record"></div></details>
 <div class="ev-links"><a href="https://github.com/limingrui679-design/deficitlens-apple-watch/blob/main/artifacts/verified/tables/loso_predictions.csv">Source predictions</a><a href="https://github.com/limingrui679-design/deficitlens-apple-watch/blob/main/docs/bout-totals.md">Duration rules</a><a href="bout-totals.json">All bout totals</a><a href="#replay-view">Compare 30-second rates</a></div>
 </section>

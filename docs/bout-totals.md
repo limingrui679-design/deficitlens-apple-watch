@@ -9,3 +9,23 @@ Use the released leave-one-person-out predictions with their laboratory-derived 
 Of 811 assessed windows, 717 intervals had a following start that certified a full 30 seconds in the same activity. They provided 90 continuous bouts among 17 people. The mean absolute bout error, giving each person equal weight, was 5.56 kcal for the raw watch, 6.00 for the affine correction, 27.10 for the protocol MET comparator and 3.68 for the ensemble. The ensemble improved the person-average absolute bout error for 13 of the 17 people. These are laboratory-derived reference estimates over the supported spans.
 
 [Explore measured bouts and inspect signed error](https://limingrui679-design.github.io/deficitlens-apple-watch/#new-evidence) · [Matched bout totals](../showcase/bout-totals.json)
+
+## Does one participant drive the result?
+
+For each participant, average the paired difference in absolute errors across their supported bouts. Subtract the ensemble error from the raw watch error. A positive value favours the ensemble. Average these differences equally across people, then remove each person in turn from that average. Repeat within each activity. The predictions stay fixed throughout this sensitivity analysis. Training and calibration stay unchanged.
+
+| Activity | People | Mean difference (kcal) | Range when omitting one person (kcal) | Exclusions favouring ensemble |
+| --- | ---: | ---: | ---: | ---: |
+| All activities | 17 | +1.88 | +1.59 to +2.10 | 17/17 |
+| Higher-intensity cycling | 16 | +4.14 | +3.48 to +4.56 | 16/16 |
+| Lower-intensity cycling | 16 | +1.76 | +1.28 to +2.31 | 16/16 |
+| Higher-intensity running | 11 | −0.92 | −1.62 to +0.59 | 1/11 |
+| Lower-intensity running | 15 | +1.95 | +1.33 to +2.50 | 15/15 |
+| Sitting | 16 | +1.86 | +0.88 to +2.02 | 16/16 |
+| Standing | 16 | +1.99 | +1.02 to +2.20 | 16/16 |
+
+In higher-intensity running, the watch averaged 5.44 kcal absolute error per supported bout and the ensemble averaged 6.36. Omitting P02 reversed their order. This is a sensitivity check on a small laboratory sample. The range describes sensitivity to the participants included in the score. It has no nominal confidence level.
+
+The window study includes 13 people for higher-intensity running. The duration rule leaves 11 with supported bouts. The window analysis averages rate errors, while the bout analysis sums rates over time before taking an absolute difference. Opposite errors within a bout can cancel.
+
+Run `python scripts/bout_totals.py` to verify the input, then `node --test tests/bout-influence.test.mjs` to check the [interactive calculation](../showcase/influence.mjs). A separate implementation rebuilds the two model scores from the remaining rows in all 114 full and reduced groups.

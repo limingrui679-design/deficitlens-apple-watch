@@ -12,6 +12,10 @@ Across 811 paired windows from 17 participants, mean absolute error fell from 1.
 
 Across 90 laboratory bouts, the ensemble reduces absolute error by 1.70 to 2.43 kcal per bout, depending on when each activity ended. During high-intensity running, the watch stays ahead. [Methods and results](validation/README.md)
 
+**[Compare two laboratories ↗](https://limingrui679-design.github.io/deficitlens-apple-watch/transfer.html)** · 2 laboratories · 4 watch brands · 41 matched sessions
+
+The frozen cycling correction increases error for all four watches. With ten local reference sessions, a selector avoids that correction in all 300 splits per device. The local median alone still performs best on average. [Methods and results](transfer/README.md)
+
 ## Energy over a measured bout
 
 Of 811 assessed windows, 717 intervals had a following start that certified a full 30 seconds in the same activity. They provided 90 continuous bouts among 17 people. The mean absolute bout error, giving each person equal weight, was 5.56 kcal for the raw watch, 6.00 for the affine correction, 27.10 for the protocol MET comparator and 3.68 for the ensemble. The ensemble improved the person-average absolute bout error for 13 of the 17 people. These are laboratory-derived reference estimates over the supported spans.

@@ -1,0 +1,465 @@
+{
+  "source_sha256": "e5fa5c9014cd59eed859a47b63cd9a856a617f5ae8060f47a60c5cdfcece9cd1",
+  "target_sha256": "7a9efa3df497f49d2fbace434f0e2a4987b61208933465de03560f255970a717",
+  "complete_source": 16,
+  "intervals": 273,
+  "positive_only": 14,
+  "sensitivity_factors": [
+    3.76420805,
+    3.01978044,
+    5.34817134,
+    3.01978044
+  ],
+  "multipliers": [
+    4.25614422,
+    3.92290827,
+    5.34817134,
+    3.92290827
+  ],
+  "target": {
+    "enrolled": 58,
+    "excluded_by_protocol": 1,
+    "missing_criterion_after_exclusion": 5,
+    "with_criterion": 52,
+    "with_all_four": 41,
+    "with_apple": 52,
+    "with_garmin": 51,
+    "with_samsung": 50,
+    "with_fitbit": 44
+  },
+  "methods": [
+    "Raw",
+    "Combined",
+    "Low effort",
+    "High effort",
+    "Consensus",
+    "Local offset",
+    "Local median"
+  ],
+  "rows": [
+    {
+      "device": "Apple",
+      "calibration": [
+        {
+          "budget": 5,
+          "selected": [
+            70,
+            0,
+            52,
+            178
+          ],
+          "mae": [
+            31.33685,
+            408.65669,
+            32.17556,
+            23.19306,
+            26.83509
+          ],
+          "better_than_raw": 217
+        },
+        {
+          "budget": 10,
+          "selected": [
+            25,
+            0,
+            47,
+            228
+          ],
+          "mae": [
+            31.39108,
+            408.49818,
+            30.22704,
+            21.83199,
+            24.38624
+          ],
+          "better_than_raw": 265
+        },
+        {
+          "budget": 20,
+          "selected": [
+            4,
+            0,
+            24,
+            272
+          ],
+          "mae": [
+            31.42635,
+            408.50156,
+            28.86643,
+            21.1681,
+            22.50373
+          ],
+          "better_than_raw": 285
+        }
+      ],
+      "mae": [
+        31.31707,
+        408.96392,
+        369.25195,
+        539.10159,
+        369.25195,
+        28.56098,
+        21.03659
+      ],
+      "median": [
+        23.0,
+        358.9443,
+        321.28863,
+        482.34336,
+        321.28863,
+        27.0,
+        20.5
+      ],
+      "sensitivity": [
+        {
+          "gain": -377.64685,
+          "improved": 0,
+          "refit_range": [
+            -420.13781,
+            -341.25353
+          ],
+          "bootstrap": [
+            -750.70655,
+            -70.91759
+          ],
+          "positive_only_gain": -319.02245,
+          "available_n": 52,
+          "available_gain": -381.76713
+        },
+        {
+          "gain": -337.93487,
+          "improved": 0,
+          "refit_range": [
+            -446.64474,
+            -263.73389
+          ],
+          "bootstrap": [
+            -1042.72167,
+            -41.38824
+          ],
+          "positive_only_gain": -230.30847,
+          "available_n": 52,
+          "available_gain": -341.46481
+        }
+      ]
+    },
+    {
+      "device": "Garmin",
+      "calibration": [
+        {
+          "budget": 5,
+          "selected": [
+            1,
+            0,
+            25,
+            274
+          ],
+          "mae": [
+            65.69435,
+            584.66678,
+            49.79435,
+            23.19306,
+            25.98157
+          ],
+          "better_than_raw": 297
+        },
+        {
+          "budget": 10,
+          "selected": [
+            0,
+            0,
+            8,
+            292
+          ],
+          "mae": [
+            65.77097,
+            584.43391,
+            48.18898,
+            21.83199,
+            22.70016
+          ],
+          "better_than_raw": 300
+        },
+        {
+          "budget": 20,
+          "selected": [
+            0,
+            0,
+            0,
+            300
+          ],
+          "mae": [
+            65.64159,
+            582.31843,
+            46.76087,
+            21.1681,
+            21.1681
+          ],
+          "better_than_raw": 300
+        }
+      ],
+      "mae": [
+        65.80488,
+        584.81534,
+        531.33503,
+        760.07238,
+        531.33503,
+        44.2561,
+        21.03659
+      ],
+      "median": [
+        52.0,
+        554.44621,
+        503.12787,
+        730.40376,
+        503.12787,
+        43.0,
+        20.5
+      ],
+      "sensitivity": [
+        {
+          "gain": -519.01046,
+          "improved": 0,
+          "refit_range": [
+            -576.23325,
+            -469.9994
+          ],
+          "bootstrap": [
+            -1004.02451,
+            -106.19709
+          ],
+          "positive_only_gain": -440.06071,
+          "available_n": 51,
+          "available_gain": -543.27564
+        },
+        {
+          "gain": -465.53016,
+          "improved": 0,
+          "refit_range": [
+            -611.93026,
+            -365.60333
+          ],
+          "bootstrap": [
+            -1428.51867,
+            -63.59912
+          ],
+          "positive_only_gain": -320.58915,
+          "available_n": 51,
+          "available_gain": -487.38348
+        }
+      ]
+    },
+    {
+      "device": "Samsung",
+      "calibration": [
+        {
+          "budget": 5,
+          "selected": [
+            0,
+            0,
+            47,
+            253
+          ],
+          "mae": [
+            57.08778,
+            555.08066,
+            39.61546,
+            23.19306,
+            25.91231
+          ],
+          "better_than_raw": 299
+        },
+        {
+          "budget": 10,
+          "selected": [
+            0,
+            0,
+            19,
+            281
+          ],
+          "mae": [
+            57.15989,
+            554.98002,
+            38.18129,
+            21.83199,
+            23.20419
+          ],
+          "better_than_raw": 299
+        },
+        {
+          "budget": 20,
+          "selected": [
+            0,
+            0,
+            1,
+            299
+          ],
+          "mae": [
+            57.20016,
+            553.77592,
+            37.88214,
+            21.1681,
+            21.26333
+          ],
+          "better_than_raw": 300
+        }
+      ],
+      "mae": [
+        57.04878,
+        554.81471,
+        503.68332,
+        722.37429,
+        503.68332,
+        38.47561,
+        21.03659
+      ],
+      "median": [
+        45.0,
+        553.49536,
+        499.51114,
+        717.48484,
+        499.51114,
+        36.0,
+        20.5
+      ],
+      "sensitivity": [
+        {
+          "gain": -497.76593,
+          "improved": 0,
+          "refit_range": [
+            -552.47545,
+            -450.90749
+          ],
+          "bootstrap": [
+            -965.91176,
+            -104.49949
+          ],
+          "positive_only_gain": -422.28373,
+          "available_n": 50,
+          "available_gain": -507.41534
+        },
+        {
+          "gain": -446.63453,
+          "improved": 0,
+          "refit_range": [
+            -586.60461,
+            -351.09659
+          ],
+          "bootstrap": [
+            -1355.40484,
+            -65.40087
+          ],
+          "positive_only_gain": -308.05948,
+          "available_n": 50,
+          "available_gain": -455.33056
+        }
+      ]
+    },
+    {
+      "device": "Fitbit",
+      "calibration": [
+        {
+          "budget": 5,
+          "selected": [
+            88,
+            0,
+            29,
+            183
+          ],
+          "mae": [
+            30.56843,
+            322.14938,
+            35.08657,
+            23.19306,
+            27.10593
+          ],
+          "better_than_raw": 177
+        },
+        {
+          "budget": 10,
+          "selected": [
+            30,
+            0,
+            24,
+            246
+          ],
+          "mae": [
+            30.33097,
+            321.64218,
+            32.57925,
+            21.83199,
+            24.24591
+          ],
+          "better_than_raw": 242
+        },
+        {
+          "budget": 20,
+          "selected": [
+            13,
+            0,
+            3,
+            284
+          ],
+          "mae": [
+            30.43254,
+            321.35261,
+            31.81413,
+            21.1681,
+            22.06183
+          ],
+          "better_than_raw": 274
+        }
+      ],
+      "mae": [
+        30.5122,
+        322.49152,
+        289.54993,
+        430.4424,
+        289.54993,
+        32.69512,
+        21.03659
+      ],
+      "median": [
+        25.0,
+        275.30912,
+        246.29302,
+        377.42445,
+        246.29302,
+        26.0,
+        20.5
+      ],
+      "sensitivity": [
+        {
+          "gain": -291.97933,
+          "improved": 1,
+          "refit_range": [
+            -327.22613,
+            -261.7906
+          ],
+          "bootstrap": [
+            -595.97388,
+            -41.75025
+          ],
+          "positive_only_gain": -243.34964,
+          "available_n": 44,
+          "available_gain": -302.635
+        },
+        {
+          "gain": -259.03774,
+          "improved": 1,
+          "refit_range": [
+            -349.21397,
+            -197.53546
+          ],
+          "bootstrap": [
+            -838.30034,
+            -20.66403
+          ],
+          "positive_only_gain": -170.2191,
+          "available_n": 44,
+          "available_gain": -268.81155
+        }
+      ]
+    }
+  ]
+}

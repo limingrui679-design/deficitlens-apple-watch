@@ -8,12 +8,14 @@ on:
       - "src/deficitlens/evaluation/device_switch.py"
       - "artifacts/verified/tables/device_switch*"
       - "tests/test_device_switch.py"
+      - "transfer/**"
   pull_request:
     paths:
       - ".github/workflows/device-switch.yml"
       - "src/deficitlens/evaluation/device_switch.py"
       - "artifacts/verified/tables/device_switch*"
       - "tests/test_device_switch.py"
+      - "transfer/**"
 permissions:
   contents: read
 jobs:
@@ -30,4 +32,5 @@ jobs:
         run: |
           curl --retry 3 -fsSL https://osf.io/download/tkf2v/ -o "$RUNNER_TEMP/paee.xlsx"
           export DEFICITLENS_PAIRED_WORKBOOK="$RUNNER_TEMP/paee.xlsx"
+          python transfer/replay.py --check
           python -m pytest -q tests/test_device_switch.py

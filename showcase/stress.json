@@ -1,0 +1,208 @@
+{
+  "clipped": 4,
+  "rows": [
+    {
+      "expanded": {
+        "always_better": 13,
+        "always_worse": 1,
+        "bouts": 94,
+        "gain": [
+          1.639265,
+          1.817974,
+          2.208341,
+          2.378313
+        ],
+        "min_after_deletion": 1.334985,
+        "participants": 17
+      },
+      "phase": "All activities",
+      "primary": {
+        "always_better": 13,
+        "always_worse": 1,
+        "bouts": 90,
+        "gain": [
+          1.703375,
+          1.883566,
+          2.2539,
+          2.425352
+        ],
+        "min_after_deletion": 1.403103,
+        "participants": 17
+      }
+    },
+    {
+      "expanded": {
+        "always_better": 12,
+        "always_worse": 1,
+        "bouts": 16,
+        "gain": [
+          4.079372,
+          4.144233,
+          4.920441,
+          4.985302
+        ],
+        "min_after_deletion": 3.410197,
+        "participants": 16
+      },
+      "phase": "cycle_high",
+      "primary": {
+        "always_better": 12,
+        "always_worse": 1,
+        "bouts": 16,
+        "gain": [
+          4.079372,
+          4.144233,
+          4.920441,
+          4.985302
+        ],
+        "min_after_deletion": 3.410197,
+        "participants": 16
+      }
+    },
+    {
+      "expanded": {
+        "always_better": 8,
+        "always_worse": 7,
+        "bouts": 16,
+        "gain": [
+          1.623474,
+          1.76455,
+          2.404229,
+          2.545304
+        ],
+        "min_after_deletion": 1.132885,
+        "participants": 16
+      },
+      "phase": "cycle_low",
+      "primary": {
+        "always_better": 8,
+        "always_worse": 7,
+        "bouts": 16,
+        "gain": [
+          1.623474,
+          1.76455,
+          2.404229,
+          2.545304
+        ],
+        "min_after_deletion": 1.132885,
+        "participants": 16
+      }
+    },
+    {
+      "expanded": {
+        "always_better": 6,
+        "always_worse": 4,
+        "bouts": 13,
+        "gain": [
+          -1.273433,
+          -0.776977,
+          -0.567274,
+          -0.135875
+        ],
+        "min_after_deletion": -1.888815,
+        "participants": 13
+      },
+      "phase": "run_high",
+      "primary": {
+        "always_better": 6,
+        "always_worse": 4,
+        "bouts": 11,
+        "gain": [
+          -1.398086,
+          -0.918245,
+          -0.783196,
+          -0.380241
+        ],
+        "min_after_deletion": -2.14901,
+        "participants": 11
+      }
+    },
+    {
+      "expanded": {
+        "always_better": 7,
+        "always_worse": 6,
+        "bouts": 16,
+        "gain": [
+          1.294643,
+          1.756493,
+          1.916882,
+          2.378732
+        ],
+        "min_after_deletion": 0.631327,
+        "participants": 15
+      },
+      "phase": "run_low",
+      "primary": {
+        "always_better": 7,
+        "always_worse": 6,
+        "bouts": 15,
+        "gain": [
+          1.483778,
+          1.945627,
+          2.105206,
+          2.567055
+        ],
+        "min_after_deletion": 0.833971,
+        "participants": 15
+      }
+    },
+    {
+      "expanded": {
+        "always_better": 7,
+        "always_worse": 6,
+        "bouts": 17,
+        "gain": [
+          1.82409,
+          1.849776,
+          2.070418,
+          2.096104
+        ],
+        "min_after_deletion": 0.846914,
+        "participants": 16
+      },
+      "phase": "sit",
+      "primary": {
+        "always_better": 7,
+        "always_worse": 6,
+        "bouts": 16,
+        "gain": [
+          1.830381,
+          1.855315,
+          2.077021,
+          2.101955
+        ],
+        "min_after_deletion": 0.853625,
+        "participants": 16
+      }
+    },
+    {
+      "expanded": {
+        "always_better": 7,
+        "always_worse": 6,
+        "bouts": 16,
+        "gain": [
+          1.923397,
+          1.985125,
+          2.203455,
+          2.26281
+        ],
+        "min_after_deletion": 0.958055,
+        "participants": 16
+      },
+      "phase": "stand",
+      "primary": {
+        "always_better": 7,
+        "always_worse": 6,
+        "bouts": 16,
+        "gain": [
+          1.923397,
+          1.985125,
+          2.203455,
+          2.26281
+        ],
+        "min_after_deletion": 0.958055,
+        "participants": 16
+      }
+    }
+  ]
+}

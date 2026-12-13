@@ -8,6 +8,10 @@ How closely do Apple Watch energy estimates track measured oxygen uptake? Compar
 
 Across 811 paired windows from 17 participants, mean absolute error fell from 1.65 to 1.08 kcal/min. At higher-intensity running, the gap was much smaller: 2.60 versus 2.53 across 65 windows from 13 people. Switch between equal weighting per window and per participant to see where the average changes. The explorer also compares observed coverage and width for two prediction intervals.
 
+**[Bound missing time ↗](https://limingrui679-design.github.io/deficitlens-apple-watch/stress.html)** · 17 people · 811 windows · 94 unknown tails
+
+Across 90 laboratory bouts, the ensemble reduces absolute error by 1.70 to 2.43 kcal per bout, depending on when each activity ended. During high-intensity running, the watch stays ahead. [Methods and results](validation/README.md)
+
 ## Energy over a measured bout
 
 Of 811 assessed windows, 717 intervals had a following start that certified a full 30 seconds in the same activity. They provided 90 continuous bouts among 17 people. The mean absolute bout error, giving each person equal weight, was 5.56 kcal for the raw watch, 6.00 for the affine correction, 27.10 for the protocol MET comparator and 3.68 for the ensemble. The ensemble improved the person-average absolute bout error for 13 of the 17 people. These are laboratory-derived reference estimates over the supported spans.

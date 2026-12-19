@@ -1,5 +1,7 @@
 # Can a watch correction travel between labs?
 
+[Stanford paired watches](slade.md) · Compare the same participants across walking and cycling, change the time mix and check a frozen WEEE rule against two baselines on another watch generation.
+
 [Later WEEE dates](forward.md) · Restrict heart rate readings at prediction time and score the next four recording dates against activity-only estimates.
 
 [Dublin treadmill replay](sources/calendar_replay.md) · Leave each new date intact when deciding whether to adjust the Pixel Watch 3. [Data compatibility across studies](sources/README.md)

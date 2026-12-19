@@ -28,6 +28,17 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install -e . pytest
+      - name: Rebuild Stanford paired watch modes from five public arrays
+        run: |
+          directory="$RUNNER_TEMP/stanford"
+          mkdir -p "$directory"
+          for array in met_int met_real watch_int watch_as_int true_inds; do
+            curl -fsSL --retry 3 --retry-all-errors --max-time 60 \
+              "https://raw.githubusercontent.com/pslade2/EnergyExpenditure/363f0a59fc1d8cc086be56e7881cd4eedc700e5d/results/full_results/$array.npy" \
+              -o "$directory/$array.npy"
+          done
+          python -m transfer.slade --input "$directory" --check
+          python -m transfer.check_slade --input "$directory" --check transfer/slade.json
       - name: Reproduce Pixel totals and chronological calibration from the pinned Dublin study
         run: |
           curl --retry 3 --retry-all-errors --max-time 60 -fsSL 'https://raw.githubusercontent.com/rorylambe/googlepixelwatch-validation/f40a19c56166bec0b5f93c5d9cee96b64483f430/VO2max_EnergyExpenditure_data.csv' -o "$RUNNER_TEMP/pixel.csv"

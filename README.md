@@ -1,5 +1,7 @@
 # DeficitLens for Apple Watch
 
+[**Compare two watch settings at Stanford**](https://limingrui679-design.github.io/deficitlens-apple-watch/transfer.html#slade) · Selecting the activity reduced mean error for cycling and increased it for walking. In a scenario with 25% cycling, 14 of 24 people saw smaller errors, yet the group mean rose by 8.36 W. [Inspect the paired analysis](transfer/slade.md).
+
 How closely do Apple Watch energy estimates track measured oxygen uptake? Compare watch readings and model corrections for people held out of training, across six recorded activities.
 
 **What happens on later dates?** For ten new participants at the same lab, the [window-close model](transfer/forward.md) cut average absolute error from 1.793 to 0.917 kcal/min. A lookup by activity reached 0.973. Leaving out one date could switch their order.

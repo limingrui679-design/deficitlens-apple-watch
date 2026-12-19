@@ -1,0 +1,669 @@
+{
+  "participants": 24,
+  "trials": 156,
+  "windows": 1872,
+  "valid_trials_per_participant": [
+    4,
+    4,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    6,
+    6,
+    6,
+    7,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+  ],
+  "groups": {
+    "all": {
+      "participants": 24,
+      "trials": 156,
+      "windows": 1872,
+      "default_mae_w": 221.961383,
+      "activity_specific_mae_w": 128.018264,
+      "specific_minus_default_w": -93.943119,
+      "paired_95_w": [
+        -121.576762,
+        -58.282621
+      ],
+      "specific_better_people": 22
+    },
+    "walking": {
+      "participants": 24,
+      "trials": 48,
+      "windows": 576,
+      "default_mae_w": 56.141121,
+      "activity_specific_mae_w": 118.125599,
+      "specific_minus_default_w": 61.984478,
+      "paired_95_w": [
+        24.799856,
+        106.475083
+      ],
+      "specific_better_people": 5
+    },
+    "running": {
+      "participants": 13,
+      "trials": 24,
+      "windows": 288,
+      "default_mae_w": 139.758481,
+      "activity_specific_mae_w": 150.144671,
+      "specific_minus_default_w": 10.38619,
+      "paired_95_w": [
+        -17.798306,
+        34.886748
+      ],
+      "specific_better_people": 4
+    },
+    "stairs": {
+      "participants": 22,
+      "trials": 36,
+      "windows": 432,
+      "default_mae_w": 427.119118,
+      "activity_specific_mae_w": 123.841612,
+      "specific_minus_default_w": -303.277506,
+      "paired_95_w": [
+        -357.061232,
+        -245.855718
+      ],
+      "specific_better_people": 21
+    },
+    "cycling": {
+      "participants": 24,
+      "trials": 48,
+      "windows": 576,
+      "default_mae_w": 283.103862,
+      "activity_specific_mae_w": 130.603711,
+      "specific_minus_default_w": -152.500151,
+      "paired_95_w": [
+        -184.301612,
+        -117.687275
+      ],
+      "specific_better_people": 22
+    }
+  },
+  "official_mape_pct": {
+    "default": 43.283427,
+    "activity_specific": 25.218449
+  },
+  "case_mix": {
+    "30s": {
+      "people": 24,
+      "cycling_share": 0.288993,
+      "omissions_with_reversal": 24,
+      "omit_one_range": [
+        0.223388,
+        0.312217
+      ],
+      "mix_grid": [
+        {
+          "cycling_percent": 0,
+          "specific_minus_default_w": 61.984478,
+          "paired_95_w": [
+            24.799856,
+            106.475083
+          ],
+          "specific_better_people": 5
+        },
+        {
+          "cycling_percent": 25,
+          "specific_minus_default_w": 8.36332,
+          "paired_95_w": [
+            -25.136254,
+            48.945357
+          ],
+          "specific_better_people": 14
+        },
+        {
+          "cycling_percent": 50,
+          "specific_minus_default_w": -45.257837,
+          "paired_95_w": [
+            -76.594147,
+            -7.820152
+          ],
+          "specific_better_people": 20
+        },
+        {
+          "cycling_percent": 75,
+          "specific_minus_default_w": -98.878994,
+          "paired_95_w": [
+            -129.505451,
+            -63.462405
+          ],
+          "specific_better_people": 22
+        },
+        {
+          "cycling_percent": 100,
+          "specific_minus_default_w": -152.500151,
+          "paired_95_w": [
+            -184.301612,
+            -117.687275
+          ],
+          "specific_better_people": 22
+        }
+      ]
+    },
+    "60s": {
+      "people": 24,
+      "cycling_share": 0.28513,
+      "omissions_with_reversal": 24,
+      "omit_one_range": [
+        0.220127,
+        0.307512
+      ],
+      "mix_grid": [
+        {
+          "cycling_percent": 0,
+          "specific_minus_default_w": 62.507662,
+          "paired_95_w": [
+            24.407298,
+            107.900157
+          ],
+          "specific_better_people": 5
+        },
+        {
+          "cycling_percent": 25,
+          "specific_minus_default_w": 7.701296,
+          "paired_95_w": [
+            -26.725362,
+            49.107852
+          ],
+          "specific_better_people": 13
+        },
+        {
+          "cycling_percent": 50,
+          "specific_minus_default_w": -47.105071,
+          "paired_95_w": [
+            -79.251737,
+            -8.90212
+          ],
+          "specific_better_people": 20
+        },
+        {
+          "cycling_percent": 75,
+          "specific_minus_default_w": -101.911437,
+          "paired_95_w": [
+            -133.252639,
+            -65.892831
+          ],
+          "specific_better_people": 22
+        },
+        {
+          "cycling_percent": 100,
+          "specific_minus_default_w": -156.717803,
+          "paired_95_w": [
+            -189.053789,
+            -121.260447
+          ],
+          "specific_better_people": 22
+        }
+      ]
+    },
+    "180s": {
+      "people": 24,
+      "cycling_share": 0.287317,
+      "omissions_with_reversal": 24,
+      "omit_one_range": [
+        0.224989,
+        0.308574
+      ],
+      "mix_grid": [
+        {
+          "cycling_percent": 0,
+          "specific_minus_default_w": 67.412968,
+          "paired_95_w": [
+            28.47302,
+            113.628352
+          ],
+          "specific_better_people": 4
+        },
+        {
+          "cycling_percent": 25,
+          "specific_minus_default_w": 8.755669,
+          "paired_95_w": [
+            -26.863446,
+            51.059604
+          ],
+          "specific_better_people": 15
+        },
+        {
+          "cycling_percent": 50,
+          "specific_minus_default_w": -49.90163,
+          "paired_95_w": [
+            -82.984353,
+            -10.511279
+          ],
+          "specific_better_people": 20
+        },
+        {
+          "cycling_percent": 75,
+          "specific_minus_default_w": -108.558928,
+          "paired_95_w": [
+            -140.879301,
+            -71.29215
+          ],
+          "specific_better_people": 22
+        },
+        {
+          "cycling_percent": 100,
+          "specific_minus_default_w": -167.216227,
+          "paired_95_w": [
+            -200.519218,
+            -130.992218
+          ],
+          "specific_better_people": 22
+        }
+      ]
+    }
+  },
+  "sensitivity": {
+    "first_180s": {
+      "all": {
+        "participants": 24,
+        "trials": 156,
+        "windows": 936,
+        "default_mae_w": 209.368739,
+        "activity_specific_mae_w": 134.862312,
+        "specific_minus_default_w": -74.506427,
+        "paired_95_w": [
+          -103.273358,
+          -37.5579
+        ],
+        "specific_better_people": 21
+      },
+      "walking": {
+        "participants": 24,
+        "trials": 48,
+        "windows": 288,
+        "default_mae_w": 56.531675,
+        "activity_specific_mae_w": 131.211983,
+        "specific_minus_default_w": 74.680307,
+        "paired_95_w": [
+          34.278783,
+          122.857048
+        ],
+        "specific_better_people": 4
+      },
+      "running": {
+        "participants": 13,
+        "trials": 24,
+        "windows": 144,
+        "default_mae_w": 148.740267,
+        "activity_specific_mae_w": 185.83894,
+        "specific_minus_default_w": 37.098673,
+        "paired_95_w": [
+          13.905286,
+          61.343055
+        ],
+        "specific_better_people": 2
+      },
+      "stairs": {
+        "participants": 22,
+        "trials": 36,
+        "windows": 216,
+        "default_mae_w": 389.611981,
+        "activity_specific_mae_w": 127.536081,
+        "specific_minus_default_w": -262.0759,
+        "paired_95_w": [
+          -310.669972,
+          -207.04255
+        ],
+        "specific_better_people": 21
+      },
+      "cycling": {
+        "participants": 24,
+        "trials": 48,
+        "windows": 288,
+        "default_mae_w": 266.53019,
+        "activity_specific_mae_w": 124.062858,
+        "specific_minus_default_w": -142.467332,
+        "paired_95_w": [
+          -174.881569,
+          -106.449816
+        ],
+        "specific_better_people": 22
+      }
+    },
+    "last_180s": {
+      "all": {
+        "participants": 24,
+        "trials": 156,
+        "windows": 936,
+        "default_mae_w": 234.554028,
+        "activity_specific_mae_w": 121.174215,
+        "specific_minus_default_w": -113.379812,
+        "paired_95_w": [
+          -141.707935,
+          -78.153286
+        ],
+        "specific_better_people": 22
+      },
+      "walking": {
+        "participants": 24,
+        "trials": 48,
+        "windows": 288,
+        "default_mae_w": 55.750567,
+        "activity_specific_mae_w": 105.039215,
+        "specific_minus_default_w": 49.288648,
+        "paired_95_w": [
+          13.868717,
+          91.366308
+        ],
+        "specific_better_people": 6
+      },
+      "running": {
+        "participants": 13,
+        "trials": 24,
+        "windows": 144,
+        "default_mae_w": 130.776695,
+        "activity_specific_mae_w": 114.450402,
+        "specific_minus_default_w": -16.326292,
+        "paired_95_w": [
+          -53.425693,
+          13.510436
+        ],
+        "specific_better_people": 7
+      },
+      "stairs": {
+        "participants": 22,
+        "trials": 36,
+        "windows": 216,
+        "default_mae_w": 464.626255,
+        "activity_specific_mae_w": 120.147142,
+        "specific_minus_default_w": -344.479113,
+        "paired_95_w": [
+          -404.705561,
+          -282.684352
+        ],
+        "specific_better_people": 22
+      },
+      "cycling": {
+        "participants": 24,
+        "trials": 48,
+        "windows": 288,
+        "default_mae_w": 299.677535,
+        "activity_specific_mae_w": 137.144564,
+        "specific_minus_default_w": -162.532971,
+        "paired_95_w": [
+          -196.843209,
+          -125.954769
+        ],
+        "specific_better_people": 22
+      }
+    },
+    "60s": {
+      "all": {
+        "participants": 24,
+        "trials": 156,
+        "windows": 936,
+        "default_mae_w": 220.410285,
+        "activity_specific_mae_w": 124.814742,
+        "specific_minus_default_w": -95.595543,
+        "paired_95_w": [
+          -123.429313,
+          -59.595628
+        ],
+        "specific_better_people": 22
+      },
+      "walking": {
+        "participants": 24,
+        "trials": 48,
+        "windows": 288,
+        "default_mae_w": 53.144766,
+        "activity_specific_mae_w": 115.652428,
+        "specific_minus_default_w": 62.507662,
+        "paired_95_w": [
+          24.407298,
+          107.900157
+        ],
+        "specific_better_people": 5
+      },
+      "running": {
+        "participants": 13,
+        "trials": 24,
+        "windows": 144,
+        "default_mae_w": 134.761856,
+        "activity_specific_mae_w": 148.57551,
+        "specific_minus_default_w": 13.813654,
+        "paired_95_w": [
+          -16.599122,
+          40.456243
+        ],
+        "specific_better_people": 3
+      },
+      "stairs": {
+        "participants": 22,
+        "trials": 36,
+        "windows": 216,
+        "default_mae_w": 427.119118,
+        "activity_specific_mae_w": 121.349059,
+        "specific_minus_default_w": -305.770059,
+        "paired_95_w": [
+          -360.031247,
+          -247.904953
+        ],
+        "specific_better_people": 21
+      },
+      "cycling": {
+        "participants": 24,
+        "trials": 48,
+        "windows": 288,
+        "default_mae_w": 283.103862,
+        "activity_specific_mae_w": 126.386059,
+        "specific_minus_default_w": -156.717803,
+        "paired_95_w": [
+          -189.053789,
+          -121.260447
+        ],
+        "specific_better_people": 22
+      }
+    },
+    "180s": {
+      "all": {
+        "participants": 24,
+        "trials": 156,
+        "windows": 312,
+        "default_mae_w": 216.233057,
+        "activity_specific_mae_w": 117.38232,
+        "specific_minus_default_w": -98.850737,
+        "paired_95_w": [
+          -126.799145,
+          -62.114899
+        ],
+        "specific_better_people": 22
+      },
+      "walking": {
+        "participants": 24,
+        "trials": 48,
+        "windows": 96,
+        "default_mae_w": 47.19495,
+        "activity_specific_mae_w": 114.607918,
+        "specific_minus_default_w": 67.412968,
+        "paired_95_w": [
+          28.47302,
+          113.628352
+        ],
+        "specific_better_people": 4
+      },
+      "running": {
+        "participants": 13,
+        "trials": 24,
+        "windows": 48,
+        "default_mae_w": 116.5138,
+        "activity_specific_mae_w": 138.252728,
+        "specific_minus_default_w": 21.738928,
+        "paired_95_w": [
+          -2.978531,
+          49.360971
+        ],
+        "specific_better_people": 5
+      },
+      "stairs": {
+        "participants": 22,
+        "trials": 36,
+        "windows": 72,
+        "default_mae_w": 427.119118,
+        "activity_specific_mae_w": 114.00981,
+        "specific_minus_default_w": -313.109308,
+        "paired_95_w": [
+          -368.389872,
+          -254.328649
+        ],
+        "specific_better_people": 21
+      },
+      "cycling": {
+        "participants": 24,
+        "trials": 48,
+        "windows": 96,
+        "default_mae_w": 283.103862,
+        "activity_specific_mae_w": 115.887635,
+        "specific_minus_default_w": -167.216227,
+        "paired_95_w": [
+          -200.519218,
+          -130.992218
+        ],
+        "specific_better_people": 22
+      }
+    }
+  },
+  "source_fit": {
+    "cycling": {
+      "participants": 16,
+      "pairs": 265,
+      "nonzero_pairs": 207,
+      "slope": 0.0,
+      "unconstrained": -0.038635,
+      "drop_one_slope_range": [
+        0.0,
+        0.015593
+      ]
+    },
+    "running": {
+      "participants": 15,
+      "pairs": 160,
+      "nonzero_pairs": 160,
+      "slope": 0.0,
+      "unconstrained": -0.044354,
+      "drop_one_slope_range": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "change": {
+    "cycling": {
+      "default": {
+        "participants": 24,
+        "trials": 48,
+        "pairs": 528,
+        "zero_mae_w": 28.075705,
+        "raw_mae_w": 28.607337,
+        "frozen_mae_w": 28.075705,
+        "frozen_minus_zero_w": 0.0,
+        "frozen_minus_zero_95_w": [
+          0.0,
+          0.0
+        ],
+        "frozen_better_than_zero_people": 0,
+        "frozen_minus_raw_w": -0.531632,
+        "frozen_minus_raw_95_w": [
+          -1.080845,
+          0.009139
+        ],
+        "frozen_better_than_raw_people": 18
+      },
+      "activity_specific": {
+        "participants": 24,
+        "trials": 48,
+        "pairs": 528,
+        "zero_mae_w": 28.075705,
+        "raw_mae_w": 48.376334,
+        "frozen_mae_w": 28.075705,
+        "frozen_minus_zero_w": 0.0,
+        "frozen_minus_zero_95_w": [
+          0.0,
+          0.0
+        ],
+        "frozen_better_than_zero_people": 0,
+        "frozen_minus_raw_w": -20.300629,
+        "frozen_minus_raw_95_w": [
+          -33.038149,
+          -8.561188
+        ],
+        "frozen_better_than_raw_people": 16
+      }
+    },
+    "running": {
+      "default": {
+        "participants": 13,
+        "trials": 24,
+        "pairs": 264,
+        "zero_mae_w": 49.87553,
+        "raw_mae_w": 60.786102,
+        "frozen_mae_w": 49.87553,
+        "frozen_minus_zero_w": 0.0,
+        "frozen_minus_zero_95_w": [
+          0.0,
+          0.0
+        ],
+        "frozen_better_than_zero_people": 0,
+        "frozen_minus_raw_w": -10.910572,
+        "frozen_minus_raw_95_w": [
+          -22.294073,
+          -0.754286
+        ],
+        "frozen_better_than_raw_people": 9
+      },
+      "activity_specific": {
+        "participants": 13,
+        "trials": 24,
+        "pairs": 264,
+        "zero_mae_w": 49.87553,
+        "raw_mae_w": 50.866128,
+        "frozen_mae_w": 49.87553,
+        "frozen_minus_zero_w": 0.0,
+        "frozen_minus_zero_95_w": [
+          0.0,
+          0.0
+        ],
+        "frozen_better_than_zero_people": 0,
+        "frozen_minus_raw_w": -0.990597,
+        "frozen_minus_raw_95_w": [
+          -9.037673,
+          6.212438
+        ],
+        "frozen_better_than_raw_people": 7
+      }
+    }
+  },
+  "provenance": {
+    "revision": "363f0a59fc1d8cc086be56e7881cd4eedc700e5d",
+    "sha256": {
+      "met_int": "8a5de35ed8b6100934eeb8de8ef7ce53f99f9e5b5db5594f074c40c793fcdc0e",
+      "met_real": "c47e2b814f1a270252eadca1e65108fd1e73f1266b5adfd73a770e441d84f809",
+      "true_inds": "274e98e6f42000e0a7c586979c6e396667c8b91ccef39991fa5744e51e2a9218",
+      "watch_int": "5fa2a69057b4f57bf15e5df95eb24119074cec0e6e95d72ea7bb54b3db6c506d",
+      "watch_as_int": "3e58e55243f7dc8f6ec31283a89ce18f5833864fb898ba689977e9b8d3595a30"
+    },
+    "weee_md5": "23e411c566f1c734e74e23fa76bd1ab0",
+    "bootstraps": 20000,
+    "seed": 20261219,
+    "watch_arrays": {
+      "default": "watch_as_int",
+      "activity_specific": "watch_int"
+    }
+  }
+}

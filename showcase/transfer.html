@@ -5,7 +5,7 @@
 <body style="--ink:#006258;--zero:0.000000%">
 <header><strong>DeficitLens</strong><a href="./">← Overview</a></header>
 <main><div class="hero"><div><p class="kicker">2 laboratories · 4 watch brands · 41 matched sessions</p><h1>Can a watch correction travel between labs?</h1></div><p>The frozen cycling correction increases error for all four watches. With ten local reference sessions, a selector avoids that correction in all 300 splits per device. The local median alone still performs best on average.</p></div>
-<nav class="links" aria-label="Explore the evidence"><a href="#ordering">Rank riders</a><a href="#bath">Repeat at Bath</a><a href="#protocol">Compare equal workloads</a><a href="#wrist">Swap heart rate sensors</a><a href="#forward">Test later dates</a><a href="#calendar">Run in Dublin</a></nav>
+<nav class="links" aria-label="Explore the evidence"><a href="#ordering">Rank riders</a><a href="#bath">Repeat at Bath</a><a href="#protocol">Compare equal workloads</a><a href="#wrist">Swap heart rate sensors</a><a href="#forward">Test later dates</a><a href="#calendar">Run in Dublin</a><a href="#slade">Compare watch settings</a></nav>
 <section class="card" aria-labelledby="comparison"><div class="meta"><h2 id="comparison">Mean error on held-out sessions</h2>
 <label for="view">Compare<select id="view"><option value="v1">Apple · 10 labels</option><option value="v2">Garmin · 10 labels</option><option value="v3">Samsung · 10 labels</option><option value="v4">Fitbit · 10 labels</option><option value="v5">Apple · 5 labels</option><option value="v6">Garmin · 5 labels</option><option value="v7">Samsung · 5 labels</option><option value="v8">Fitbit · 5 labels</option><option value="v9">Apple · 20 labels</option><option value="v10">Garmin · 20 labels</option><option value="v11">Samsung · 20 labels</option><option value="v12">Fitbit · 20 labels</option><option value="v13">Apple · frozen</option><option value="v14">Garmin · frozen</option><option value="v15">Samsung · frozen</option><option value="v16">Fitbit · frozen</option></select></label></div>
 <span id="status" role="status" style="position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden"></span>
@@ -203,6 +203,22 @@
   <div class="finding" role="status"><strong id="calendar-size">Five initial labels led to a constant prediction.</strong><p id="calendar-note">Daily updates reduced its error but still trailed the watch.</p></div>
   <p class="rank-note">We keep each day intact, so a minimum of 20 includes 22 people. Compare the last eight runners to hold the test group fixed. This tests the session-level choice of correction. The Dublin study reports total energy, so it cannot validate the 30-second active energy model.</p>
   <nav class="links" aria-label="Dublin evidence"><a href="calendar_replay.json" download>Calendar results (JSON)</a><a href="https://github.com/limingrui679-design/deficitlens-apple-watch/blob/main/transfer/sources/calendar_replay.md">Selection and sensitivity ↗</a><a href="https://doi.org/10.1371/journal.pone.0356808">Dublin study ↗</a></nav>
+</section>
+<section id="slade" class="card experiment" aria-labelledby="slade-title">
+  <p class="kicker">Stanford · Apple Watch Series 1 · 24 people</p>
+  <h2 id="slade-title">Which watch setting has the smaller error?</h2>
+  <p>Two watches recorded the same effort. The watch set to the activity was closer to the lab measurement during cycling, but further away during walking. Try a day with 25% cycling and 75% walking. The average error and the number of people who benefit point in opposite directions.</p>
+  <fieldset><legend>Compare the same participants</legend>
+    <label for="effort">Activity or time mix<select id="effort" disabled>
+      <option value="all">All recorded activities</option><option value="walking">Walking</option><option value="running">Running</option><option value="stairs">Stairs</option><option value="cycling">Cycling</option>
+      <optgroup label="Scenario · remaining time walking"><option value="0">0% cycling</option><option value="25" selected>25% cycling</option><option value="50">50% cycling</option><option value="75">75% cycling</option><option value="100">100% cycling</option></optgroup>
+    </select></label>
+    <label for="duration">Average power over<select id="duration" disabled><option value="30s">30 seconds</option><option value="60s">60 seconds</option><option value="180s">180 seconds</option></select></label>
+  </fieldset>
+  <figure><figcaption>Mean absolute error in total metabolic power · watts · lower is better</figcaption><div id="slade-bars"></div></figure>
+  <div class="finding" role="status"><strong id="slade-size">14 of 24 people had less error with the activity selected.</strong><p id="slade-note">For the 25% cycling scenario, the average error increased by 8.36 W.</p></div>
+  <p class="rank-note">The scenarios reweight measured walking and cycling trials for the same 24 people. Each person gets equal weight. The two watches also differed in wrist and update rate. The comparison captures all three differences.</p>
+  <nav class="links" aria-label="Stanford evidence"><a href="slade.json" download>Paired results (JSON)</a><a href="https://github.com/limingrui679-design/deficitlens-apple-watch/blob/main/transfer/slade.md">Reproduce this analysis ↗</a><a href="https://doi.org/10.1038/s41467-021-24173-x">Stanford study ↗</a></nav>
 </section>
 <script defer src="forward.js"></script>
 <script defer src="protocol.js"></script>

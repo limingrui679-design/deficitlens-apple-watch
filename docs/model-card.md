@@ -32,10 +32,14 @@ intended safety behavior, not missing report text.
 
 ## Training and evaluation
 
-Training uses WEEE with 17 participants. Every reported model prediction comes from an outer
+Training uses WEEE with 17 participants. Each prediction in the main benchmark comes from an outer
 leave-one-subject-out fold. Within each outer fold, participant-disjoint development and
 conformal-calibration sets are created. Stack weights are learned from inner group-cross-fitted
 predictions.
+
+The [Stanford paired replay](../transfer/slade.md) evaluates total power and a separate
+change estimator on another watch generation. Its 24 participants lack the full input
+panel for the primary estimator. The replay therefore supports a narrower claim.
 
 See the verified report for current numerical results and `fold_diagnostics.json` for every
 split, stack weight, calibration radius, and sample count.

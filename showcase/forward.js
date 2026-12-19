@@ -1,4 +1,4 @@
-// Both replays ship aggregate results. Changing a control only selects a precomputed comparison.
+// Only aggregate results travel to the browser. The scenario bars reweight paired trial means.
 (() => {
   const byId = id => document.getElementById(id);
   const signed = n => (n > 0 ? "+" : "") + n.toFixed(3);
@@ -82,5 +82,28 @@
       (common ? "All starting points now share the same test group." :
         "Results cover " + run.test_days + " test dates, weighted equally by " +
         (view === "mae" ? "person." : "date."));
+  });
+  connect("slade", "slade.json", ["effort", "duration"], (data, effort, duration) => {
+    const groups = duration === "30s" ? data.groups : data.sensitivity[duration];
+    const mix = data.case_mix[duration];
+    const scenario = mix.mix_grid.find(row => String(row.cycling_percent) === effort);
+    const row = scenario || groups[effort];
+    const people = scenario ? mix.people : row.participants;
+    function mean(key) {
+      if (!scenario) return row[key];
+      const share = scenario.cycling_percent / 100;
+      return (1 - share) * groups.walking[key] + share * groups.cycling[key];
+    }
+    bars("slade", {base: mean("default_mae_w"), selected: mean("activity_specific_mae_w")},
+      {base: "Default", selected: "Activity selected"}, 450);
+    const delta = row.specific_minus_default_w;
+    const interval = row.paired_95_w.map(v => v.toFixed(2)).join(" to ");
+    byId("slade-size").textContent = row.specific_better_people + " of " + people +
+      " people had less error with the activity selected.";
+    byId("slade-note").textContent = "Average change in error: " + signed(delta) +
+      " W (paired 95% interval: " + interval + " W). " + (scenario ?
+        "In this two-activity scenario, the lower average error switches from default to activity selected at " +
+          (100 * mix.cycling_share).toFixed(1) + "% cycling." :
+        row.trials + " measured trials, split into " + row.windows + " windows.");
   });
 })();

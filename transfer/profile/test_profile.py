@@ -1,6 +1,7 @@
 """Independent contract tests; fixtures have no relationship to study participants."""
 
 import json
+from datetime import datetime, timedelta
 
 import numpy as np
 import pandas as pd
@@ -9,6 +10,77 @@ import pytest
 from deficitlens.config import DataConfig, load_settings
 from transfer.profile import replay as r
 from transfer.profile.clock import COVERAGE, ENERGY, SENSOR, check_schedule, overlay, sample
+from transfer.profile.portable import distance, exact_frame, same_summary, slope
+
+
+def test_portable_contract_checks_every_cell_and_never_relaxes_counts():
+    original = {"rows": 811, "values": [0.9, 0.1], "sha": "abc"}
+    same_summary({**original, "values": [0.900001, 0.1]}, original)
+    for edit in [
+        {"values": [0.900002, 0.1]},
+        {"values": [np.nan, 0.1]},
+        {"rows": 812},
+        {"sha": "other"},
+        {"values": [0.9]},
+        {"extra": 0},
+        {"rows": 811.0},
+    ]:
+        with pytest.raises(ValueError):
+            same_summary({**original, **edit}, original)
+
+
+def test_rational_slope_and_missing_sample_positions():
+    for size in range(2, 31):
+        assert slope(pd.Series([86.1] * size)) == 0
+        assert slope(pd.Series(82 + np.arange(size) / 4)) == 15
+    assert slope(pd.Series([82, np.nan, 83, 84])) == 60
+    assert np.isnan(slope(pd.Series([np.nan, 71])))
+    for values in ([82, 84, 90, 90, 83], [110, 88], [97.1, 99, 102.75, 95.1]):
+        x = np.arange(len(values))
+        np.testing.assert_allclose(
+            slope(pd.Series(values)), 60 * np.polyfit(x, values, 1)[0], atol=1e-10, rtol=0
+        )
+
+
+def test_exact_slopes_join_by_key_and_only_change_slope():
+    start = datetime(2020, 1, 2, 0, 0, 17)
+    frame = pd.DataFrame(
+        {
+            r.ID: ["c", "c"],
+            "activity": ["a", "a"],
+            "window_start": [start + timedelta(seconds=30), start],
+            "apple_hr_slope": [1e-13, -60.0],
+            "other": [9, 6],
+        }
+    )
+    ticks = pd.DataFrame(
+        {
+            r.ID: ["c"] * 4,
+            "activity": ["a"] * 4,
+            "segment_start": [start] * 4,
+            "timestamp": [start + timedelta(seconds=i) for i in [30, 0, 29, 32]],
+            "apple_hr_bpm": [88, 90, 89, 88],
+        }
+    )
+    fixed = exact_frame(frame, ticks)
+    pd.testing.assert_frame_equal(
+        fixed, frame.assign(apple_hr_slope=[0.0, -60.0]), check_exact=True
+    )
+    assert frame.apple_hr_slope.iloc[0] == 1e-13
+    with pytest.raises(ValueError, match="clock"):
+        exact_frame(frame, pd.concat([ticks, ticks]))
+    with pytest.raises(AssertionError):
+        exact_frame(frame.assign(apple_hr_slope=0.1), ticks)
+    with pytest.raises(ValueError, match="keys"):
+        exact_frame(frame, ticks.iloc[1:3])
+
+
+def test_same_tolerance_for_native_and_new_comparisons():
+    assert distance([0.0, 1.0e-5, 1.1e-5], [0.0, 0.0, 0.0]) == {"over_1e_5": 1, "max_abs": 0.000011}
+    with pytest.raises(ValueError):
+        distance([0.0, 0.0], [0.0])
+    with pytest.raises(ValueError):
+        distance([np.nan], [0.0])
 
 
 def tiny():

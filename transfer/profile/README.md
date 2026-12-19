@@ -62,6 +62,22 @@ Nearest matching left 469 of 811 windows without a heart-rate reading and 122 wi
 
 These interventions apply the training medians to missing numeric fields. The HR stress removes the five value summaries and records complete missingness. An improvement in one aggregate under masking does not establish that a channel is expendable. The combined stress moved 397 individual retrospective predictions by more than 0.1 kcal/min. An external source still needs an independent cohort, native watch timestamps and coverage, compatible profile and activity data, and synchronized calorimetry. This replay uses WEEE throughout.
 
+## Why check two numerical implementations?
+
+The [archived environment](../../artifacts/verified/run_manifest.json) used macOS on Apple silicon. The [first Linux run](https://github.com/limingrui679-design/deficitlens-apple-watch/actions/runs/50499296039/job/155818836561) matched the later-date person errors to six decimals. In the retrospective comparison, 362 of the 811 original predictions differed by more than 0.00001 kcal/min. The largest absolute difference was 0.170582. A fixed seed alone did not reproduce the original table.
+
+One sensitivity test changes just the arithmetic of a single input. The original linear fit uses consecutive indices after dropping missing heart rates. With n readings yᵢ and zero-based indices i, its slope per minute equals
+
+    360 × Σ (2i + 1 − n) yᵢ / [n(n² − 1)]
+
+The [second implementation](portable.py) evaluates that expression as a rational number before converting it to a float. It preserves missing slopes when fewer than two readings remain. Of 336 observed slopes, 115 are exactly zero. A tiny perturbation can split a group of otherwise equal values into different bins in a tree model.
+
+In a local refit, replacing only that slope changed **363 of 811** predictions beyond the same 0.00001 threshold, with a maximum change of 0.150585 kcal/min. Average error across people moved from 1.031555 to 1.029747. The experiment identifies a source of numerical sensitivity. It does not attribute all 362 Linux discrepancies to that source.
+
+The original command and prediction table stay fixed. The workflow reruns the full historical check on macOS ARM. On both systems a separate job step logs the native differences, matches all reference values and raw readings, checks the chronological comparison, then verifies the ordered slope digest and the [new aggregate results](slope.json). A successful second check establishes agreement for that comparison only. Read the native difference count separately.
+
+For the additional comparison the slope digest, keys, counts, clock and sample membership checks are exact. Continuous summary values may differ by one unit in their last published decimal (0.000001). The original historical comparison retains its per-window tolerance and exact report check.
+
 ## Reproduce
 
 Use the [pinned Python 3.12 stack](../../requirements/verified-py312.txt) with this repository installed and the original WEEE ZIP. From the repository root, run the following commands.
@@ -69,6 +85,7 @@ Use the [pinned Python 3.12 stack](../../requirements/verified-py312.txt) with t
 ~~~sh
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
 python -m transfer.profile.replay --input /path/to/dataset.zip --check
+python -m transfer.profile.portable --input /path/to/dataset.zip --check
 python -m pytest -q transfer/profile/test_profile.py
 ~~~
 

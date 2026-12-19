@@ -37,7 +37,11 @@ concurrency:
 
 jobs:
   source-replay:
-    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-26, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 20
     env:
       OMP_NUM_THREADS: "1"
@@ -61,5 +65,8 @@ jobs:
             if [ "$attempt" != 3 ]; then sleep "$((10 * attempt))"; fi
           done
           exit 1
-      - name: Refit both protocols and check the paired results
+      - name: Check the original 811 predictions on the archived macOS ARM platform
+        if: runner.os == 'macOS'
         run: python -m transfer.profile.replay --input "$RUNNER_TEMP/weee/dataset.zip" --check
+      - name: Compare native drift, frozen future windows and exact slopes across platforms
+        run: python -m transfer.profile.portable --input "$RUNNER_TEMP/weee/dataset.zip" --check

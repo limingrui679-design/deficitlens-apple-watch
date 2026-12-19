@@ -4,6 +4,8 @@
 
 [Paired watch inputs on later dates](minute.md) · Separate the contribution of heart rate, energy and coverage. Bound the possible 30-second errors when a watch reports only minute totals.
 
+[Does the model still improve at 30 seconds?](split_envelope.md) The frozen model can do better or worse on the same Fitbit minute totals. [Switch between coverage assumptions](https://limingrui679-design.github.io/deficitlens-apple-watch/transfer.html#envelope).
+
 [Stanford paired watches](slade.md) · Compare the same participants across walking and cycling, change the time mix and check a frozen WEEE rule against two baselines on another watch generation.
 
 [Later WEEE dates](forward.md) · Restrict heart rate readings at prediction time and score the next four recording dates against activity-only estimates.

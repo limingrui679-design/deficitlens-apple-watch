@@ -1,8 +1,21 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DeficitLens · Activity calibration</title><meta name="description" content="Compare paired Apple Watch energy estimates with laboratory measurements by activity and participant weighting."><link rel="stylesheet" href="lab.css"><script src="activity.js" defer></script><link rel="stylesheet" href="evidence.css"><script type="module" src="evidence.js"></script></head><body><header><b>DeficitLens</b><a href="https://github.com/limingrui679-design/deficitlens-apple-watch">Repository ↗</a></header>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DeficitLens · Activity calibration</title><meta name="description" content="Compare paired Apple Watch energy estimates with laboratory measurements by activity and participant weighting."><link rel="stylesheet" href="lab.css"><script src="activity.js" defer></script><link rel="stylesheet" href="evidence.css"><script type="module" src="evidence.js"></script><link rel="stylesheet" href="envelope.css"><script type="module" src="envelope.mjs"></script></head><body><header><b>DeficitLens</b><a href="https://github.com/limingrui679-design/deficitlens-apple-watch">Repository ↗</a></header>
 <main><section class="intro"><h1>Where does the watch miss?</h1><p>Compare energy estimates against measured oxygen uptake. Each of the 17 participants was evaluated using models fitted on other people.</p></section>
+
+<section class="bound-preview" aria-labelledby="bound-preview-title">
+  <div>
+    <h2 id="bound-preview-title">Can a minute hide a reversal?</h2>
+    <p>Fitbit reports one calorie total per minute. Divide it evenly and the model looks more accurate than with Apple inputs. A different split can reverse that result for the same ten people.</p>
+    <a href="transfer.html#envelope">Explore the 30-second error limits →</a>
+  </div>
+  <figure id="bound-chart"><figcaption>Mean absolute error, active kcal/min</figcaption>
+    <p>Lower limit 0.820 · Even split 0.906 · Apple 0.991 · Upper limit 1.056</p>
+  </figure>
+</section>
 
 <div class="analysis-choices" role="group" aria-label="Choose an analysis">
   <a href="transfer.html">Compare laboratory results →</a>
+  <a href="transfer.html#north">Test a new lab</a>
+  <a href="transfer.html#minute">Compare watch inputs</a>
   <a href="transfer.html#wrist">Swap wrist sensors</a>
   <a href="transfer.html#protocol">Match cycling power</a>
   <a href="transfer.html#ordering">Check rider rankings</a>

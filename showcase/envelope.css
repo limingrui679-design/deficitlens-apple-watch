@@ -1,0 +1,99 @@
+/* A common scale for the paired 30-second limits, with distinct point shapes. */
+.bound-preview {
+  display: grid;
+  grid-template-columns: minmax(0, .95fr) minmax(0, 1.2fr);
+  gap: 1.65rem;
+  align-items: center;
+  margin: 0 0 1.2rem;
+  border: 1px solid #aabeb7;
+  border-left: 5px solid #006258;
+  border-radius: 6px;
+  padding: clamp(1rem, 2.5vw, 1.65rem);
+  background: #fff;
+  color: #142b35;
+}
+.bound-preview h2 { line-height: 1.16; letter-spacing: -.028em; text-wrap: balance; }
+.bound-preview p { font-size: .99rem; line-height: 1.5; margin: .7rem 0; }
+.bound-preview a { color: #006258; font-weight: 650; }
+.bound-preview a:focus-visible { outline: 3px solid #944311; outline-offset: 4px; }
+#bound-chart {
+  min-width: 0;
+  margin: 0;
+  font-size: .91rem;
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+}
+#bound-chart figcaption {
+  color: #324d58;
+  font-size: .86rem;
+  font-weight: 600;
+  margin: 0;
+}
+.bound-reader { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+.bound-scale {
+  position: relative;
+  margin: 4.2rem .45rem 3.8rem;
+  height: 8px;
+  background: #006258;
+}
+.bound-scale::after {
+  content: "";
+  position: absolute;
+  left: var(--baseline);
+  right: 0;
+  inset-block: 0;
+  background: repeating-linear-gradient(120deg, #984021 0 4px, #f9e5dc 4px 6px);
+}
+.bound-point {
+  position: absolute;
+  top: -5px;
+  height: 18px;
+  z-index: 1;
+  border-left: 2px solid currentColor;
+  color: #006258;
+}
+.bound-point span { position: absolute; top: 1.55rem; white-space: nowrap; font-size: .875rem; font-weight: 600; }
+.bound-point b { display: block; font-size: 1.14rem; font-weight: 700; }
+.bound-upper { color: #903b1a; }
+.bound-upper span { right: 0; text-align: right; }
+.bound-apple, .bound-equal { border: 0; }
+.bound-apple { color: #183747; }
+.bound-apple span, .bound-equal span {
+  top: auto;
+  bottom: 1.55rem;
+  transform: translateX(-50%);
+  text-align: center;
+}
+.bound-apple::before, .bound-equal::before {
+  content: "";
+  position: absolute;
+  top: 1px;
+  left: -8px;
+  height: 12px;
+  width: 12px;
+  border: 2px solid white;
+  background: currentColor;
+}
+.bound-apple::before { transform: rotate(45deg); }
+.bound-equal::before { border-radius: 50%; }
+#envelope #bound-chart {
+  background: #f1f6f4;
+  border-radius: 6px;
+  padding: clamp(.65rem, 2vw, 1.35rem);
+  margin-block: .8rem 1.25rem;
+}
+#envelope #bound-scope { margin-block: .6rem; }
+#envelope details p { max-width: 75ch; }
+#envelope details p:last-child { margin-bottom: 0; }
+#envelope #bound-range { font-variant-numeric: tabular-nums; }
+@media (max-width: 800px) {
+  .bound-preview { grid-template-columns: 1fr; gap: 1.1rem; }
+}
+@media (max-width: 390px) {
+  .bound-point span { font-size: .77rem; }
+  .bound-point b { font-size: 1rem; }
+}
+@media (forced-colors: active) {
+  .bound-scale { border-top: 3px solid CanvasText; }
+  .bound-point::before { border-color: CanvasText; }
+}

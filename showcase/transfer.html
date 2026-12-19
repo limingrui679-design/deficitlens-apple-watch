@@ -1,11 +1,11 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Can a watch correction travel between labs? · DeficitLens</title><meta name="description" content="The frozen cycling correction increases error for all four watches. With ten local reference sessions, a selector avoids that correction in all 300 splits per device. The local median alone still performs best on average.">
-<link rel="stylesheet" href="transfer.css"><script defer src="transfer.js"></script></head>
+<link rel="stylesheet" href="transfer.css"><script defer src="transfer.js"></script><link rel="stylesheet" href="envelope.css"><script type="module" src="envelope.mjs"></script></head>
 <body style="--ink:#006258;--zero:0.000000%">
 <header><strong>DeficitLens</strong><a href="./">← Overview</a></header>
 <main><div class="hero"><div><p class="kicker">2 laboratories · 4 watch brands · 41 matched sessions</p><h1>Can a watch correction travel between labs?</h1></div><p>The frozen cycling correction increases error for all four watches. With ten local reference sessions, a selector avoids that correction in all 300 splits per device. The local median alone still performs best on average.</p></div>
-<nav class="links" aria-label="Explore the evidence"><a href="#north">Test another lab</a><a href="#ordering">Rank riders</a><a href="#bath">Repeat at Bath</a><a href="#protocol">Compare equal workloads</a><a href="#wrist">Swap heart rate sensors</a><a href="#forward">Test later dates</a><a href="#calendar">Run in Dublin</a><a href="#slade">Compare watch settings</a><a href="#minute">Swap watch inputs</a></nav>
+<nav class="links" aria-label="Explore the evidence"><a href="#north">Test another lab</a><a href="#ordering">Rank riders</a><a href="#bath">Repeat at Bath</a><a href="#protocol">Compare equal workloads</a><a href="#wrist">Swap heart rate sensors</a><a href="#forward">Test later dates</a><a href="#calendar">Run in Dublin</a><a href="#slade">Compare watch settings</a><a href="#minute">Swap watch inputs</a><a href="#envelope">Bound 30-second errors</a></nav>
 <section class="card" aria-labelledby="comparison"><div class="meta"><h2 id="comparison">Mean error on held-out sessions</h2>
 <label for="view">Compare<select id="view"><option value="v1">Apple · 10 labels</option><option value="v2">Garmin · 10 labels</option><option value="v3">Samsung · 10 labels</option><option value="v4">Fitbit · 10 labels</option><option value="v5">Apple · 5 labels</option><option value="v6">Garmin · 5 labels</option><option value="v7">Samsung · 5 labels</option><option value="v8">Fitbit · 5 labels</option><option value="v9">Apple · 20 labels</option><option value="v10">Garmin · 20 labels</option><option value="v11">Samsung · 20 labels</option><option value="v12">Fitbit · 20 labels</option><option value="v13">Apple · frozen</option><option value="v14">Garmin · frozen</option><option value="v15">Samsung · frozen</option><option value="v16">Fitbit · frozen</option></select></label></div>
 <span id="status" role="status" style="position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden"></span>
@@ -259,8 +259,50 @@
   </fieldset>
   <figure><figcaption>Mean absolute error · active kcal/min · lower is better</figcaption><div id="minute-bars"></div></figure>
   <div class="finding" role="status"><strong id="minute-size">188 held-out minutes from 10 people</strong><p id="minute-note">With both signals switched, mean error fell by 0.104 kcal/min.</p></div>
-  <p id="minute-detail" class="rank-note">Fitbit exports one calorie value per minute. The half-minute view shows the full range of errors consistent with that value.</p>
-  <nav class="links" aria-label="Minute comparison evidence"><a href="minute.json" download>Paired estimates (JSON)</a><a href="https://github.com/limingrui679-design/deficitlens-apple-watch/blob/main/transfer/minute.md">Methods and checks</a><a href="https://doi.org/10.5281/zenodo.6420886">WEEE data</a></nav>
+  <p id="minute-detail" class="rank-note">Fitbit exports one calorie value per minute. The half-minute view bounds the error of the converted Fitbit reading.</p>
+  <nav class="links" aria-label="Minute comparison evidence"><a href="#envelope">Bound the model’s error below</a><a href="minute.json" download>Paired estimates (JSON)</a><a href="https://github.com/limingrui679-design/deficitlens-apple-watch/blob/main/transfer/minute.md">Methods and checks</a><a href="https://doi.org/10.5281/zenodo.6420886">WEEE data</a></nav>
+</section>
+<section id="envelope" class="card experiment" aria-labelledby="bound-title">
+  <p class="kicker">WEEE · 188 minutes · 10 held-out participants</p>
+  <h2 id="bound-title">Does the model still improve at 30 seconds?</h2>
+  <p>Fitbit reports one calorie value for two half-minutes. Keep the minute total and heart rate fixed. An even split gives the model a lower error than it had with Apple inputs. The upper limit shows how that ranking can reverse.</p>
+  <fieldset>
+    <legend>Compare ways to represent the same minute</legend>
+    <label for="energyMask">Coverage input
+      <select id="energyMask" disabled>
+        <option value="reported">Both halves available</option>
+        <option value="original_mask">Use Apple coverage</option>
+      </select>
+    </label>
+    <label for="energyMeasure">Display
+      <select id="energyMeasure" disabled>
+        <option value="error">Absolute error</option>
+        <option value="change">Change vs. Apple</option>
+      </select>
+    </label>
+  </fieldset>
+  <p id="bound-scope" class="rank-note">Count both halves as available when the minute is reported.</p>
+  <figure id="bound-chart">
+    <figcaption>Mean absolute error · active kcal/min · lower is better</figcaption>
+    <p>Lower limit 0.820 · Even split 0.906 · Apple 0.991 · Upper limit 1.056</p>
+  </figure>
+  <div class="finding" role="status" aria-atomic="true">
+    <strong id="bound-range">Error limits · 0.820 to 1.056 kcal/min</strong>
+    <p id="bound-note">The observed minute totals allow both a gain and a loss relative to Apple.</p>
+  </div>
+  <p class="rank-note">The limits reflect the unknown division of energy within a minute. They do not measure sampling uncertainty. The model can jump between values inside these limits.</p>
+  <details>
+    <summary>What was measured and what was varied?</summary>
+    <p>Seven participants supplied 292 Apple half-minutes for training. The frozen model then scored 376 half-minutes from ten other people at the same lab. Everyone contributes equally to the final result. The original Apple inputs provide the comparison.</p>
+    <p>For the Fitbit scenarios, match heart rate before each half ends. Subtract estimated resting energy from the reported minute total and clip at zero. Vary the division of that active energy across the two halves. A total is available only after the minute ends, so these scenarios describe a retrospective analysis.</p>
+    <p>The solver checks where tree predictions change, where the model clips at zero and where predictions meet the reference. It verifies both limits with feasible splits for each minute. The limits describe the fitted model. The previous comparison bounds the calorie reading itself.</p>
+  </details>
+  <nav class="links" aria-label="Half-minute model evidence">
+    <a href="split-envelope.json" download>Model limits (JSON)</a>
+    <a href="https://github.com/limingrui679-design/deficitlens-apple-watch/blob/main/transfer/split_envelope.md">Proof and reproduction</a>
+    <a href="https://github.com/limingrui679-design/deficitlens-apple-watch/blob/main/transfer/split_envelope.py">Solver code</a>
+    <a href="?panel=halves#minute">Compare raw readings</a>
+  </nav>
 </section>
 <script defer src="forward.js"></script>
 <script defer src="protocol.js"></script>

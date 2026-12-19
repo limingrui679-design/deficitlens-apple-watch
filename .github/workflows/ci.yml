@@ -38,6 +38,9 @@ jobs:
       - run: cmp transfer/forward.json showcase/forward.json
       - run: cmp transfer/slade.json showcase/slade.json
       - run: cmp transfer/minute.json showcase/minute.json
+      - run: cmp transfer/split_envelope.json showcase/split-envelope.json
+      - run: python -m pytest -q transfer/test_split_envelope.py
+      - run: node --test tests/split-envelope.test.mjs
       - run: cmp transfer/northwestern.json showcase/northwestern.json
       - run: python -m pytest -q transfer/test_northwestern.py
       - run: cmp transfer/sources/calendar_replay.json showcase/calendar_replay.json

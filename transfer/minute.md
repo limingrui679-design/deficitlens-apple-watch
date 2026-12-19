@@ -37,6 +37,8 @@ The reference and heart-rate streams support both halves of each minute. Fit on 
 
 For converted minute rate m, any nonnegative half-minute rates x and 2m − x preserve that total. Given half-minute references a and b, the smallest possible average absolute error is |m − (a + b)/2|. Dividing the total proportionally to a and b attains it. When both are zero, any division works. Convexity puts the maximum at x = 0 or x = 2m. Each minute can attain its bounds independently. Averaging first within people yields **1.089 to 3.021 kcal/min** for the converted Fitbit reading. These bounds concern the raw input only. No half-minute calorie trajectory was inferred.
 
+[What changes after calibration?](split_envelope.md) The fitted 30-second model can improve or worsen under different divisions of these same minute totals. The [interactive comparison](https://limingrui679-design.github.io/deficitlens-apple-watch/transfer.html#envelope) separates that question from the raw-reading error.
+
 ## Reproduce
 
 Use the repository's pinned transfer environment and the original WEEE ZIP. The program checks its digest and compares the full output with the published JSON.

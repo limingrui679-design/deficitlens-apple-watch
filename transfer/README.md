@@ -1,5 +1,9 @@
 # Can a watch correction travel between labs?
 
+[Wrist sensor replay](e4.md) · Hold Apple energy fixed and change the availability of heart rate.
+
+[Workload check](protocol.md) · Does the ranking change when cyclists receive the same power setting?
+
 [Third laboratory](bath.md) · Frozen rider rankings across eight activities at the University of Bath.
 
 [Cross-lab ranking](ranking.md) · 41 riders with four devices each · Which rider used more energy when the absolute scales differ?

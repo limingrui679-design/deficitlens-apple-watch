@@ -33,6 +33,8 @@ jobs:
       - run: cmp transfer/results.json showcase/transfer.json
       - run: cmp transfer/rank_results.json showcase/rank-results.json
       - run: cmp transfer/bath.json showcase/bath.json
+      - run: cmp transfer/protocol.json showcase/protocol.json
+      - run: cmp transfer/e4.json showcase/e4.json
       - run: python scripts/bout_totals.py
       - run: python -m ruff check .
       - run: python -m ruff format --check .

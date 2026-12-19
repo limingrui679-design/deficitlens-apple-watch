@@ -5,7 +5,7 @@
 <body style="--ink:#006258;--zero:0.000000%">
 <header><strong>DeficitLens</strong><a href="./">← Overview</a></header>
 <main><div class="hero"><div><p class="kicker">2 laboratories · 4 watch brands · 41 matched sessions</p><h1>Can a watch correction travel between labs?</h1></div><p>The frozen cycling correction increases error for all four watches. With ten local reference sessions, a selector avoids that correction in all 300 splits per device. The local median alone still performs best on average.</p></div>
-<p class="rank-link"><a href="#ordering">Ranking riders across labs</a> · <a href="#bath">Test the same rule at Bath</a></p>
+<nav class="links" aria-label="Explore the evidence"><a href="#ordering">Rank riders</a><a href="#bath">Repeat at Bath</a><a href="#protocol">Compare equal workloads</a><a href="#wrist">Swap heart rate sensors</a></nav>
 <section class="card" aria-labelledby="comparison"><div class="meta"><h2 id="comparison">Mean error on held-out sessions</h2>
 <label for="view">Compare<select id="view"><option value="v1">Apple · 10 labels</option><option value="v2">Garmin · 10 labels</option><option value="v3">Samsung · 10 labels</option><option value="v4">Fitbit · 10 labels</option><option value="v5">Apple · 5 labels</option><option value="v6">Garmin · 5 labels</option><option value="v7">Samsung · 5 labels</option><option value="v8">Fitbit · 5 labels</option><option value="v9">Apple · 20 labels</option><option value="v10">Garmin · 20 labels</option><option value="v11">Samsung · 20 labels</option><option value="v12">Fitbit · 20 labels</option><option value="v13">Apple · frozen</option><option value="v14">Garmin · frozen</option><option value="v15">Samsung · frozen</option><option value="v16">Fitbit · frozen</option></select></label></div>
 <span id="status" role="status" style="position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden"></span>
@@ -142,6 +142,47 @@
   </details>
   <nav class="links" aria-label="Bath evidence"><a href="bath.json" download>Bath results (JSON)</a><a href="https://github.com/limingrui679-design/deficitlens-apple-watch/blob/main/transfer/bath.md">Intervals and replication ↗</a><a href="https://doi.org/10.15125/BATH-00248">Data archive ↗</a></nav>
 </section>
+<section id="protocol" class="card experiment" aria-labelledby="pair-title">
+  <p class="kicker">Bath · Same 30 people · Fixed predictions</p>
+  <h2 id="pair-title">Which pairs are you comparing?</h2>
+  <p>Across all riders, weight alone leads the Apple model by 9½ correctly ordered pairs. At equal prescribed power the model leads by just half a pair. Tied predictions earn half credit.</p>
+  <fieldset id="pair-controls" disabled>
+    <legend>Choose a comparison</legend>
+    <label>Activity<select id="pair-task"><option>Cycling</option><option>Jogging</option></select></label>
+    <label>Watch<select id="pair-watch"><option>Apple</option><option>Fitbit</option></select></label>
+    <label>Pair mix<select id="pair-mix">
+      <option value="observed">All observed pairs</option><option value="0">Within groups only</option>
+      <option value="5">5% across groups</option><option value="10">10% across groups</option>
+      <option value="25">25% across groups</option><option value="75">75% across groups</option>
+      <option value="100">Across groups only</option>
+    </select></label>
+  </fieldset>
+  <p class="rank-note" id="pair-context">Cycling groups follow the assigned settings of 75 W and 100 W. The groups also differ by sex, so this comparison cannot isolate an effect of power.</p>
+  <figure>
+    <figcaption>Agreement with laboratory ordering · higher is better · <span id="pair-share"></span></figcaption>
+    <div id="pair-bars"></div>
+  </figure>
+  <div role="status" class="finding"><strong id="pair-delta"></strong><p id="pair-range"></p></div>
+  <p id="pair-threshold"></p>
+  <p class="rank-note">The study assigned different cycling powers to women and men. This comparison cannot isolate an effect of power. Changing the mix reweights the same pairs and keeps all rankings fixed.</p>
+  <nav class="links" aria-label="Comparison by group"><a href="protocol.json" download>Pair counts (JSON)</a><a href="https://github.com/limingrui679-design/deficitlens-apple-watch/blob/main/transfer/protocol.md">Method and exact check ↗</a><a href="https://doi.org/10.1371/journal.pone.0171720">Study protocol ↗</a></nav>
+</section>
+<section id="wrist" class="card experiment" aria-labelledby="wrist-title">
+  <p class="kicker">WEEE · 17 people · 811 paired windows</p>
+  <h2 id="wrist-title">Does the second wrist sensor help by filling gaps?</h2>
+  <p>We held each person out of training and kept the Apple energy readings fixed. Using Empatica E4 heart rate for every second lowered average error for 9 of 17 people. Filling only missing seconds helped 12, with 3 ties.</p>
+  <label>Compare windows<select id="coverage">
+    <option value="all">All windows</option>
+    <optgroup label="Apple heart rate coverage"><option value="none">No aligned seconds</option><option value="below_half">Below half</option><option value="half_to_partial">Half or more, incomplete</option><option value="complete">All seconds aligned</option></optgroup>
+    <optgroup label="Activity"><option value="sit">Sitting</option><option value="stand">Standing</option><option value="cycle_low">Lower cycling</option><option value="cycle_high">Higher cycling</option><option value="run_low">Lower running</option><option value="run_high">Higher running</option></optgroup>
+  </select></label>
+  <figure><figcaption>Mean absolute error · kcal/min · shorter bars are better</figcaption><div id="sensor-bars"></div></figure>
+  <div class="finding" role="status"><strong id="wrist-size"></strong><p id="wrist-diff"></p></div>
+  <p class="rank-note">Every person gets equal weight. “Same seconds” keeps the original missingness pattern. “Fill gaps” keeps Apple readings wherever available. With complete Apple coverage, switching to E4 increased error. The groups differ in activity mix.</p>
+  <nav class="links" aria-label="Heart rate evidence"><a href="e4.json" download>Sensor results (JSON)</a><a href="https://github.com/limingrui679-design/deficitlens-apple-watch/blob/main/transfer/e4.md">Paired intervals and protocol ↗</a><a href="https://doi.org/10.5281/zenodo.6420886">WEEE data ↗</a></nav>
+</section>
+<script defer src="protocol.js"></script>
+<script defer src="wrist.js"></script>
 <script defer src="ordering.js"></script>
 </main><footer>Study data · SHA-256 3e366a3df806ac <a href="https://github.com/limingrui679-design/deficitlens-apple-watch">GitHub repository ↗</a></footer>
 </body></html>

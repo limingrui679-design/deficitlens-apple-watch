@@ -24,11 +24,17 @@ The frozen cycling correction increases error for all four watches. With ten loc
 
 Using the same Apple-trained models on 17 held-out participants, substituting Zephyr chest readings reduced person-weighted error from 1.032 to 0.981 kcal/min. When both inputs covered the same seconds, Zephyr's error rose to 1.037. [See how Wahoo compared across six activities](transfer/sensors.md) · [Replay the paired test](transfer/sensors.py)
 
+**[Swap wrist sensors ↗](https://limingrui679-design.github.io/deficitlens-apple-watch/transfer.html#wrist)** · 17 people · 811 paired windows
+
+Keeping Apple energy fixed, using Empatica E4 only to fill gaps in Apple heart rate reduced participant-weighted error from 1.032 to 0.959 kcal/min. Twelve people improved. On windows with complete Apple coverage, replacing every reading increased error. [Read the paired sensor experiment](transfer/e4.md).
+
 ## Can a smaller model rank riders in another laboratory?
 
 The [paired ranking test](https://limingrui679-design.github.io/deficitlens-apple-watch/transfer.html#ordering) compares five methods across four watches on the same 41 riders. Body weight alone agreed with the laboratory on 552 of 812 pairs. The four-input model trained on laboratory measurements got 550 right with Apple. Changing the penalty could reverse their order. [See the resampling intervals and 656 paired omissions](transfer/ranking.md).
 
 In a [third laboratory](transfer/bath.md), we applied the same coefficients to 30 riders without refitting. Weight alone again led the Apple model, 78.05% to 75.86%. The lead can reverse when a single rider is omitted. [Explore eight activities](https://limingrui679-design.github.io/deficitlens-apple-watch/transfer.html#bath).
+
+The Bath study used different cycling workloads for the two groups. Across the 210 pairs at the same prescribed power, the model led by just half a correct pair. [Change the mix of pairs](https://limingrui679-design.github.io/deficitlens-apple-watch/transfer.html#protocol) · [Interval estimates and the protocol check](transfer/protocol.md).
 
 ## Energy over a measured bout
 

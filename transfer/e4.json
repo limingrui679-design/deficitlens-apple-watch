@@ -1,0 +1,203 @@
+{
+  "weee_md5": "23e411c566f1c734e74e23fa76bd1ab0",
+  "features_swapped": [
+    "apple_hr_mean",
+    "apple_hr_sd",
+    "apple_hr_range",
+    "apple_hr_slope",
+    "apple_hr_mean_fraction_hrmax",
+    "apple_hr_missing_fraction"
+  ],
+  "bootstrap": {
+    "unit": "person",
+    "repeats": 20000,
+    "seed": 20260820
+  },
+  "all": {
+    "people": 17,
+    "windows": 811,
+    "person_mae": {
+      "raw": 1.584882,
+      "Apple": 1.031555,
+      "E4": 0.933605,
+      "E4_masked": 1.001997,
+      "E4_fill": 0.959023
+    },
+    "window_mae": {
+      "raw": 1.65109,
+      "Apple": 1.081785,
+      "E4": 0.977006,
+      "E4_masked": 1.04379,
+      "E4_fill": 1.009673
+    },
+    "contrasts": {
+      "E4": {
+        "delta": -0.097949,
+        "better": 9,
+        "tied": 0,
+        "paired_95": [
+          -0.193544,
+          -0.010478
+        ]
+      },
+      "E4_masked": {
+        "delta": -0.029558,
+        "better": 10,
+        "tied": 0,
+        "paired_95": [
+          -0.099557,
+          0.025551
+        ]
+      },
+      "E4_fill": {
+        "delta": -0.072532,
+        "better": 12,
+        "tied": 3,
+        "paired_95": [
+          -0.14663,
+          -0.007522
+        ]
+      },
+      "E4_minus_masked": {
+        "delta": -0.068391,
+        "better": 11,
+        "tied": 3,
+        "paired_95": [
+          -0.13887,
+          -0.005777
+        ]
+      },
+      "E4_minus_fill": {
+        "delta": -0.025417,
+        "better": 9,
+        "tied": 0,
+        "paired_95": [
+          -0.09276,
+          0.020062
+        ]
+      }
+    }
+  },
+  "apple_hr_coverage": {
+    "none": {
+      "people": 14,
+      "windows": 469,
+      "person_mae": {
+        "raw": 1.371358,
+        "Apple": 0.925766,
+        "E4": 0.816567,
+        "E4_masked": 0.925766,
+        "E4_fill": 0.816567
+      }
+    },
+    "below_half": {
+      "people": 14,
+      "windows": 59,
+      "person_mae": {
+        "raw": 1.179327,
+        "Apple": 0.697185,
+        "E4": 0.72896,
+        "E4_masked": 0.698023,
+        "E4_fill": 0.685626
+      }
+    },
+    "half_to_partial": {
+      "people": 14,
+      "windows": 63,
+      "person_mae": {
+        "raw": 0.922328,
+        "Apple": 0.658863,
+        "E4": 0.675312,
+        "E4_masked": 0.674452,
+        "E4_fill": 0.665773
+      }
+    },
+    "complete": {
+      "people": 12,
+      "windows": 220,
+      "person_mae": {
+        "raw": 2.133181,
+        "Apple": 1.524746,
+        "E4": 1.626413,
+        "E4_masked": 1.626413,
+        "E4_fill": 1.524746
+      }
+    }
+  },
+  "matched_coverage": {
+    "people": 9,
+    "person_phases": 14,
+    "E4_minus_Apple": {
+      "none": -0.023219,
+      "complete": 0.089502
+    }
+  },
+  "activities": {
+    "cycle_high": {
+      "people": 16,
+      "windows": 153,
+      "person_mae": {
+        "raw": 2.741564,
+        "Apple": 1.699378,
+        "E4": 1.528871,
+        "E4_masked": 1.741825,
+        "E4_fill": 1.53436
+      }
+    },
+    "cycle_low": {
+      "people": 16,
+      "windows": 152,
+      "person_mae": {
+        "raw": 1.621325,
+        "Apple": 1.242974,
+        "E4": 1.055132,
+        "E4_masked": 1.131814,
+        "E4_fill": 1.122464
+      }
+    },
+    "run_high": {
+      "people": 13,
+      "windows": 65,
+      "person_mae": {
+        "raw": 2.763501,
+        "Apple": 2.2313,
+        "E4": 2.250545,
+        "E4_masked": 2.283813,
+        "E4_fill": 2.198617
+      }
+    },
+    "run_low": {
+      "people": 15,
+      "windows": 133,
+      "person_mae": {
+        "raw": 2.344694,
+        "Apple": 1.618657,
+        "E4": 1.514741,
+        "E4_masked": 1.534736,
+        "E4_fill": 1.580857
+      }
+    },
+    "sit": {
+      "people": 16,
+      "windows": 150,
+      "person_mae": {
+        "raw": 0.604389,
+        "Apple": 0.152084,
+        "E4": 0.14486,
+        "E4_masked": 0.172909,
+        "E4_fill": 0.127288
+      }
+    },
+    "stand": {
+      "people": 16,
+      "windows": 158,
+      "person_mae": {
+        "raw": 0.659603,
+        "Apple": 0.20883,
+        "E4": 0.179517,
+        "E4_masked": 0.204637,
+        "E4_fill": 0.183479
+      }
+    }
+  }
+}

@@ -47,6 +47,8 @@ def included(row, base):
 
 
 results = json.loads((here / "bath.json").read_text())["activities"]
+stratified = json.loads((here / "protocol.json").read_text())["activities"]
+split_checks = 0
 checks = 0
 methods = ["watch", "mass", "no_watch", "reference", "distilled"]
 for base in range(22, 72, 7):
@@ -73,5 +75,23 @@ for base in range(22, 72, 7):
             if float(expected) != actual:
                 raise ValueError((label, brand, method, float(expected), actual))
             checks += 1
+            if label in stratified and method in ("watch", "mass", "reference"):
+                # COSMED ordering above makes correct predictions increasing in i, j.
+                partitions = {"within": [], "between": [], "group_1": [], "group_2": []}
+                for i, j in pairs:
+                    if sample[i][2] == sample[j][2]:
+                        partitions["within"].append((i, j))
+                        name = {"F": "group_1", "M": "group_2"}[sample[i][2]]
+                        partitions[name].append((i, j))
+                    else:
+                        partitions["between"].append((i, j))
+                for name, subset in partitions.items():
+                    check = stratified[label][brand]["groups"][name]
+                    actual = sum(int(v[i] < v[j]) * 2 + int(v[i] == v[j]) for i, j in subset)
+                    if actual != check["twice_correct"][method] or len(subset) != check["pairs"]:
+                        raise ValueError((label, brand, method, name))
+                    split_checks += 1
+assert split_checks == 48
+print("Exact protocol checks:", split_checks)
 assert checks == 80
 print("Exact Bath concordance checks:", checks)

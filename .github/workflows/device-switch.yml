@@ -37,6 +37,7 @@ jobs:
           python -m transfer.rank_bridge --check
           curl --retry 3 --retry-all-errors --max-time 60 -fsSL 'https://researchdata.bath.ac.uk/248/1/PlosOne%20dataset.xlsx?download=1' -o "$RUNNER_TEMP/bath.xlsx"
           python -m transfer.bath "$RUNNER_TEMP/bath.xlsx" --check
+          python -m transfer.protocol "$RUNNER_TEMP/bath.xlsx" --check
           python -m transfer.check_bath_exact "$RUNNER_TEMP/bath.xlsx"
           curl --retry 3 -fsSL https://codeload.github.com/Harvard-Slade-Lab/Activity-specific-tracking-estimates-energy-expenditure-with-best-performance-outdoors/zip/90e00c2bcc1660ab7d608d70e5dbc56dfe04b810 -o "$RUNNER_TEMP/outdoor.zip"
           python -m transfer.outdoors "$RUNNER_TEMP/outdoor.zip" --check

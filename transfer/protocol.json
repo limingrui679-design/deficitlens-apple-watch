@@ -1,0 +1,474 @@
+{
+  "source_sha256": "ef9ef6dd4fe955cba15707411953e3d181573d468595697f273a0e936bbe8e4b",
+  "coefficient_sha256": "2147c39bfd3bb1577eeec3f3e494efcf7bb57524afdbfd9e6d38fa5bc09a35d0",
+  "protocol": "https://doi.org/10.1371/journal.pone.0171720",
+  "workbook": "https://doi.org/10.15125/BATH-00248",
+  "resamples": 4000,
+  "seed": 750100,
+  "activities": {
+    "Cycling": {
+      "Apple": {
+        "groups": {
+          "within": {
+            "pairs": 210,
+            "twice_correct": {
+              "watch": 249,
+              "mass": 267,
+              "reference": 268
+            },
+            "agreement_pct": {
+              "watch": 59.285714,
+              "mass": 63.571429,
+              "reference": 63.809524
+            },
+            "model_minus_mass_pp": 0.238095,
+            "participant_95_pp": [
+              -16.666667,
+              15.981451
+            ],
+            "omission_pp": [
+              -3.316327,
+              3.316327
+            ]
+          },
+          "between": {
+            "pairs": 225,
+            "twice_correct": {
+              "watch": 398,
+              "mass": 412,
+              "reference": 392
+            },
+            "agreement_pct": {
+              "watch": 88.444444,
+              "mass": 91.555556,
+              "reference": 87.111111
+            },
+            "model_minus_mass_pp": -4.444444,
+            "participant_95_pp": [
+              -16.0,
+              6.222222
+            ],
+            "omission_pp": [
+              -7.619048,
+              -1.904762
+            ]
+          },
+          "group_1": {
+            "pairs": 105,
+            "twice_correct": {
+              "watch": 126,
+              "mass": 132,
+              "reference": 132
+            },
+            "agreement_pct": {
+              "watch": 60.0,
+              "mass": 62.857143,
+              "reference": 62.857143
+            },
+            "model_minus_mass_pp": 0.0,
+            "participant_95_pp": [
+              -25.0,
+              27.55102
+            ],
+            "omission_pp": [
+              -6.593407,
+              6.593407
+            ]
+          },
+          "group_2": {
+            "pairs": 105,
+            "twice_correct": {
+              "watch": 123,
+              "mass": 135,
+              "reference": 136
+            },
+            "agreement_pct": {
+              "watch": 58.571429,
+              "mass": 64.285714,
+              "reference": 64.761905
+            },
+            "model_minus_mass_pp": 0.47619,
+            "participant_95_pp": [
+              -20.618557,
+              18.683036
+            ],
+            "omission_pp": [
+              -6.043956,
+              4.395604
+            ]
+          },
+          "all": {
+            "pairs": 435,
+            "twice_correct": {
+              "watch": 647,
+              "mass": 679,
+              "reference": 660
+            },
+            "agreement_pct": {
+              "watch": 74.367816,
+              "mass": 78.045977,
+              "reference": 75.862069
+            },
+            "model_minus_mass_pp": -2.183908,
+            "participant_95_pp": [
+              -13.002364,
+              7.82037
+            ],
+            "omission_pp": [
+              -4.064039,
+              0.369458
+            ]
+          }
+        },
+        "tie_share": "3/59"
+      },
+      "Fitbit": {
+        "groups": {
+          "within": {
+            "pairs": 210,
+            "twice_correct": {
+              "watch": 218,
+              "mass": 267,
+              "reference": 252
+            },
+            "agreement_pct": {
+              "watch": 51.904762,
+              "mass": 63.571429,
+              "reference": 60.0
+            },
+            "model_minus_mass_pp": -3.571429,
+            "participant_95_pp": [
+              -22.84264,
+              12.886598
+            ],
+            "omission_pp": [
+              -6.887755,
+              0.255102
+            ]
+          },
+          "between": {
+            "pairs": 225,
+            "twice_correct": {
+              "watch": 213,
+              "mass": 412,
+              "reference": 262
+            },
+            "agreement_pct": {
+              "watch": 47.333333,
+              "mass": 91.555556,
+              "reference": 58.222222
+            },
+            "model_minus_mass_pp": -33.333333,
+            "participant_95_pp": [
+              -53.777778,
+              -14.666667
+            ],
+            "omission_pp": [
+              -38.571429,
+              -30.47619
+            ]
+          },
+          "group_1": {
+            "pairs": 105,
+            "twice_correct": {
+              "watch": 90,
+              "mass": 132,
+              "reference": 104
+            },
+            "agreement_pct": {
+              "watch": 42.857143,
+              "mass": 62.857143,
+              "reference": 49.52381
+            },
+            "model_minus_mass_pp": -13.333333,
+            "participant_95_pp": [
+              -42.223368,
+              17.537629
+            ],
+            "omission_pp": [
+              -20.879121,
+              -5.494505
+            ]
+          },
+          "group_2": {
+            "pairs": 105,
+            "twice_correct": {
+              "watch": 128,
+              "mass": 135,
+              "reference": 148
+            },
+            "agreement_pct": {
+              "watch": 60.952381,
+              "mass": 64.285714,
+              "reference": 70.47619
+            },
+            "model_minus_mass_pp": 6.190476,
+            "participant_95_pp": [
+              -18.181818,
+              23.71134
+            ],
+            "omission_pp": [
+              0.549451,
+              11.538462
+            ]
+          },
+          "all": {
+            "pairs": 435,
+            "twice_correct": {
+              "watch": 431,
+              "mass": 679,
+              "reference": 514
+            },
+            "agreement_pct": {
+              "watch": 49.54023,
+              "mass": 78.045977,
+              "reference": 59.08046
+            },
+            "model_minus_mass_pp": -18.965517,
+            "participant_95_pp": [
+              -35.646351,
+              -5.951877
+            ],
+            "omission_pp": [
+              -21.921182,
+              -15.8867
+            ]
+          }
+        },
+        "tie_share": null
+      }
+    },
+    "Jogging": {
+      "Apple": {
+        "groups": {
+          "within": {
+            "pairs": 210,
+            "twice_correct": {
+              "watch": 245,
+              "mass": 307,
+              "reference": 276
+            },
+            "agreement_pct": {
+              "watch": 58.333333,
+              "mass": 73.095238,
+              "reference": 65.714286
+            },
+            "model_minus_mass_pp": -7.380952,
+            "participant_95_pp": [
+              -18.041777,
+              3.092784
+            ],
+            "omission_pp": [
+              -8.928571,
+              -4.846939
+            ]
+          },
+          "between": {
+            "pairs": 225,
+            "twice_correct": {
+              "watch": 399,
+              "mass": 414,
+              "reference": 368
+            },
+            "agreement_pct": {
+              "watch": 88.666667,
+              "mass": 92.0,
+              "reference": 81.777778
+            },
+            "model_minus_mass_pp": -10.222222,
+            "participant_95_pp": [
+              -20.444444,
+              -2.666667
+            ],
+            "omission_pp": [
+              -12.380952,
+              -9.047619
+            ]
+          },
+          "group_1": {
+            "pairs": 105,
+            "twice_correct": {
+              "watch": 132,
+              "mass": 152,
+              "reference": 142
+            },
+            "agreement_pct": {
+              "watch": 62.857143,
+              "mass": 72.380952,
+              "reference": 67.619048
+            },
+            "model_minus_mass_pp": -4.761905,
+            "participant_95_pp": [
+              -21.649485,
+              13.131313
+            ],
+            "omission_pp": [
+              -7.692308,
+              0.0
+            ]
+          },
+          "group_2": {
+            "pairs": 105,
+            "twice_correct": {
+              "watch": 113,
+              "mass": 155,
+              "reference": 134
+            },
+            "agreement_pct": {
+              "watch": 53.809524,
+              "mass": 73.809524,
+              "reference": 63.809524
+            },
+            "model_minus_mass_pp": -10.0,
+            "participant_95_pp": [
+              -25.0,
+              3.125
+            ],
+            "omission_pp": [
+              -12.637363,
+              -6.043956
+            ]
+          },
+          "all": {
+            "pairs": 435,
+            "twice_correct": {
+              "watch": 644,
+              "mass": 721,
+              "reference": 644
+            },
+            "agreement_pct": {
+              "watch": 74.022989,
+              "mass": 82.873563,
+              "reference": 74.022989
+            },
+            "model_minus_mass_pp": -8.850575,
+            "participant_95_pp": [
+              -15.803091,
+              -2.415025
+            ],
+            "omission_pp": [
+              -10.46798,
+              -7.758621
+            ]
+          }
+        },
+        "tie_share": null
+      },
+      "Fitbit": {
+        "groups": {
+          "within": {
+            "pairs": 210,
+            "twice_correct": {
+              "watch": 239,
+              "mass": 307,
+              "reference": 286
+            },
+            "agreement_pct": {
+              "watch": 56.904762,
+              "mass": 73.095238,
+              "reference": 68.095238
+            },
+            "model_minus_mass_pp": -5.0,
+            "participant_95_pp": [
+              -17.098446,
+              6.122449
+            ],
+            "omission_pp": [
+              -6.887755,
+              -1.785714
+            ]
+          },
+          "between": {
+            "pairs": 225,
+            "twice_correct": {
+              "watch": 409,
+              "mass": 414,
+              "reference": 376
+            },
+            "agreement_pct": {
+              "watch": 90.888889,
+              "mass": 92.0,
+              "reference": 83.555556
+            },
+            "model_minus_mass_pp": -8.444444,
+            "participant_95_pp": [
+              -18.666667,
+              -0.444444
+            ],
+            "omission_pp": [
+              -10.47619,
+              -6.190476
+            ]
+          },
+          "group_1": {
+            "pairs": 105,
+            "twice_correct": {
+              "watch": 109,
+              "mass": 152,
+              "reference": 136
+            },
+            "agreement_pct": {
+              "watch": 51.904762,
+              "mass": 72.380952,
+              "reference": 64.761905
+            },
+            "model_minus_mass_pp": -7.619048,
+            "participant_95_pp": [
+              -27.835052,
+              11.578947
+            ],
+            "omission_pp": [
+              -10.989011,
+              -1.098901
+            ]
+          },
+          "group_2": {
+            "pairs": 105,
+            "twice_correct": {
+              "watch": 130,
+              "mass": 155,
+              "reference": 150
+            },
+            "agreement_pct": {
+              "watch": 61.904762,
+              "mass": 73.809524,
+              "reference": 71.428571
+            },
+            "model_minus_mass_pp": -2.380952,
+            "participant_95_pp": [
+              -16.165184,
+              10.002525
+            ],
+            "omission_pp": [
+              -6.043956,
+              0.549451
+            ]
+          },
+          "all": {
+            "pairs": 435,
+            "twice_correct": {
+              "watch": 648,
+              "mass": 721,
+              "reference": 662
+            },
+            "agreement_pct": {
+              "watch": 74.482759,
+              "mass": 82.873563,
+              "reference": 76.091954
+            },
+            "model_minus_mass_pp": -6.781609,
+            "participant_95_pp": [
+              -14.319824,
+              0.23753
+            ],
+            "omission_pp": [
+              -8.251232,
+              -5.541872
+            ]
+          }
+        },
+        "tie_share": null
+      }
+    }
+  }
+}

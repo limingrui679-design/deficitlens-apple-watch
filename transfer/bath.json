@@ -1,0 +1,538 @@
+{
+  "workbook_sha256": "ef9ef6dd4fe955cba15707411953e3d181573d468595697f273a0e936bbe8e4b",
+  "model_sha256": "2147c39bfd3bb1577eeec3f3e494efcf7bb57524afdbfd9e6d38fa5bc09a35d0",
+  "source": "https://doi.org/10.15125/BATH-00248",
+  "primary": "Cycling",
+  "seed": 2017248,
+  "participant_resamples": 4000,
+  "activities": {
+    "Typing": {
+      "people": 28,
+      "pairs": 378,
+      "Apple": {
+        "agreement_pct": {
+          "watch": 66.1376,
+          "mass": 78.1746,
+          "no_watch": 55.0265,
+          "reference": 68.5185,
+          "distilled": 55.291
+        },
+        "vs_watch": {
+          "gain_pp": 2.381,
+          "interval_95_pp": [
+            -7.618,
+            13.4458
+          ],
+          "deletion_range_pp": [
+            -0.2849,
+            3.8462
+          ]
+        },
+        "vs_mass": {
+          "gain_pp": -9.6561,
+          "interval_95_pp": [
+            -20.9366,
+            1.102
+          ],
+          "deletion_range_pp": [
+            -11.8234,
+            -7.8348
+          ]
+        }
+      },
+      "Fitbit": {
+        "agreement_pct": {
+          "watch": 65.7407,
+          "mass": 78.1746,
+          "no_watch": 55.0265,
+          "reference": 70.3704,
+          "distilled": 57.9365
+        },
+        "vs_watch": {
+          "gain_pp": 4.6296,
+          "interval_95_pp": [
+            -5.402,
+            15.8841
+          ],
+          "deletion_range_pp": [
+            1.567,
+            5.8405
+          ]
+        },
+        "vs_mass": {
+          "gain_pp": -7.8042,
+          "interval_95_pp": [
+            -15.6613,
+            1.3624
+          ],
+          "deletion_range_pp": [
+            -9.5442,
+            -5.9829
+          ]
+        }
+      }
+    },
+    "Dishwasher": {
+      "people": 30,
+      "pairs": 435,
+      "Apple": {
+        "agreement_pct": {
+          "watch": 65.4023,
+          "mass": 74.3678,
+          "no_watch": 51.7241,
+          "reference": 67.5862,
+          "distilled": 59.3103
+        },
+        "vs_watch": {
+          "gain_pp": 2.1839,
+          "interval_95_pp": [
+            -8.2153,
+            11.2984
+          ],
+          "deletion_range_pp": [
+            -0.4926,
+            4.3103
+          ]
+        },
+        "vs_mass": {
+          "gain_pp": -6.7816,
+          "interval_95_pp": [
+            -16.5061,
+            1.4151
+          ],
+          "deletion_range_pp": [
+            -8.2512,
+            -4.5567
+          ]
+        }
+      },
+      "Fitbit": {
+        "agreement_pct": {
+          "watch": 70.5747,
+          "mass": 74.3678,
+          "no_watch": 51.7241,
+          "reference": 67.5862,
+          "distilled": 59.5402
+        },
+        "vs_watch": {
+          "gain_pp": -2.9885,
+          "interval_95_pp": [
+            -11.3909,
+            7.8125
+          ],
+          "deletion_range_pp": [
+            -5.4187,
+            -0.4926
+          ]
+        },
+        "vs_mass": {
+          "gain_pp": -6.7816,
+          "interval_95_pp": [
+            -14.2857,
+            2.1327
+          ],
+          "deletion_range_pp": [
+            -8.4975,
+            -4.5567
+          ]
+        }
+      }
+    },
+    "Sweeping": {
+      "people": 30,
+      "pairs": 435,
+      "Apple": {
+        "agreement_pct": {
+          "watch": 73.908,
+          "mass": 71.3793,
+          "no_watch": 49.6552,
+          "reference": 67.8161,
+          "distilled": 62.069
+        },
+        "vs_watch": {
+          "gain_pp": -6.092,
+          "interval_95_pp": [
+            -14.9527,
+            3.8737
+          ],
+          "deletion_range_pp": [
+            -8.4975,
+            -4.4335
+          ]
+        },
+        "vs_mass": {
+          "gain_pp": -3.5632,
+          "interval_95_pp": [
+            -12.381,
+            6.01
+          ],
+          "deletion_range_pp": [
+            -5.2956,
+            -2.0936
+          ]
+        }
+      },
+      "Fitbit": {
+        "agreement_pct": {
+          "watch": 67.4713,
+          "mass": 71.3793,
+          "no_watch": 49.6552,
+          "reference": 66.2069,
+          "distilled": 56.7816
+        },
+        "vs_watch": {
+          "gain_pp": -1.2644,
+          "interval_95_pp": [
+            -10.6978,
+            6.8027
+          ],
+          "deletion_range_pp": [
+            -3.5714,
+            0.1232
+          ]
+        },
+        "vs_mass": {
+          "gain_pp": -5.1724,
+          "interval_95_pp": [
+            -16.1058,
+            4.1597
+          ],
+          "deletion_range_pp": [
+            -6.8966,
+            -2.5862
+          ]
+        }
+      }
+    },
+    "Stairs": {
+      "people": 30,
+      "pairs": 435,
+      "Apple": {
+        "agreement_pct": {
+          "watch": 62.6437,
+          "mass": 80.3448,
+          "no_watch": 59.3103,
+          "reference": 70.5747,
+          "distilled": 63.2184
+        },
+        "vs_watch": {
+          "gain_pp": 7.931,
+          "interval_95_pp": [
+            -2.1379,
+            17.9674
+          ],
+          "deletion_range_pp": [
+            6.2808,
+            10.3448
+          ]
+        },
+        "vs_mass": {
+          "gain_pp": -9.7701,
+          "interval_95_pp": [
+            -21.7184,
+            2.133
+          ],
+          "deletion_range_pp": [
+            -11.6995,
+            -6.2808
+          ]
+        }
+      },
+      "Fitbit": {
+        "agreement_pct": {
+          "watch": 80.5747,
+          "mass": 80.3448,
+          "no_watch": 59.3103,
+          "reference": 79.5402,
+          "distilled": 74.023
+        },
+        "vs_watch": {
+          "gain_pp": -1.0345,
+          "interval_95_pp": [
+            -9.4118,
+            8.7178
+          ],
+          "deletion_range_pp": [
+            -2.7094,
+            1.3547
+          ]
+        },
+        "vs_mass": {
+          "gain_pp": -0.8046,
+          "interval_95_pp": [
+            -8.0574,
+            6.8888
+          ],
+          "deletion_range_pp": [
+            -2.0936,
+            0.3695
+          ]
+        }
+      }
+    },
+    "Walking": {
+      "people": 30,
+      "pairs": 435,
+      "Apple": {
+        "agreement_pct": {
+          "watch": 74.2529,
+          "mass": 79.6552,
+          "no_watch": 52.6437,
+          "reference": 72.4138,
+          "distilled": 61.8391
+        },
+        "vs_watch": {
+          "gain_pp": -1.8391,
+          "interval_95_pp": [
+            -12.977,
+            9.4787
+          ],
+          "deletion_range_pp": [
+            -5.1724,
+            0.7389
+          ]
+        },
+        "vs_mass": {
+          "gain_pp": -7.2414,
+          "interval_95_pp": [
+            -14.9168,
+            0.4808
+          ],
+          "deletion_range_pp": [
+            -8.9901,
+            -6.2808
+          ]
+        }
+      },
+      "Fitbit": {
+        "agreement_pct": {
+          "watch": 77.1264,
+          "mass": 79.6552,
+          "no_watch": 52.6437,
+          "reference": 71.4943,
+          "distilled": 61.8391
+        },
+        "vs_watch": {
+          "gain_pp": -5.6322,
+          "interval_95_pp": [
+            -12.0567,
+            1.7987
+          ],
+          "deletion_range_pp": [
+            -6.8966,
+            -4.5567
+          ]
+        },
+        "vs_mass": {
+          "gain_pp": -8.1609,
+          "interval_95_pp": [
+            -16.5877,
+            2.3923
+          ],
+          "deletion_range_pp": [
+            -11.0837,
+            -6.2808
+          ]
+        }
+      }
+    },
+    "Load Carriage": {
+      "people": 27,
+      "pairs": 351,
+      "Apple": {
+        "agreement_pct": {
+          "watch": 80.4843,
+          "mass": 76.2108,
+          "no_watch": 49.8575,
+          "reference": 74.6439,
+          "distilled": 63.8177
+        },
+        "vs_watch": {
+          "gain_pp": -5.8405,
+          "interval_95_pp": [
+            -15.5325,
+            4.7478
+          ],
+          "deletion_range_pp": [
+            -9.6923,
+            -4.4615
+          ]
+        },
+        "vs_mass": {
+          "gain_pp": -1.567,
+          "interval_95_pp": [
+            -10.2374,
+            8.799
+          ],
+          "deletion_range_pp": [
+            -4.9231,
+            -0.4615
+          ]
+        }
+      },
+      "Fitbit": {
+        "agreement_pct": {
+          "watch": 80.057,
+          "mass": 76.2108,
+          "no_watch": 49.8575,
+          "reference": 72.0798,
+          "distilled": 60.9687
+        },
+        "vs_watch": {
+          "gain_pp": -7.9772,
+          "interval_95_pp": [
+            -14.5025,
+            -0.5864
+          ],
+          "deletion_range_pp": [
+            -8.9231,
+            -6.1538
+          ]
+        },
+        "vs_mass": {
+          "gain_pp": -4.1311,
+          "interval_95_pp": [
+            -12.2024,
+            6.3422
+          ],
+          "deletion_range_pp": [
+            -6.4615,
+            -2.0
+          ]
+        }
+      }
+    },
+    "Cycling": {
+      "people": 30,
+      "pairs": 435,
+      "Apple": {
+        "agreement_pct": {
+          "watch": 74.3678,
+          "mass": 78.046,
+          "no_watch": 55.6322,
+          "reference": 75.8621,
+          "distilled": 67.1264
+        },
+        "vs_watch": {
+          "gain_pp": 1.4943,
+          "interval_95_pp": [
+            -8.6523,
+            11.2032
+          ],
+          "deletion_range_pp": [
+            -0.8621,
+            3.5714
+          ]
+        },
+        "vs_mass": {
+          "gain_pp": -2.1839,
+          "interval_95_pp": [
+            -13.0955,
+            8.1146
+          ],
+          "deletion_range_pp": [
+            -4.064,
+            0.3695
+          ]
+        }
+      },
+      "Fitbit": {
+        "agreement_pct": {
+          "watch": 49.5402,
+          "mass": 78.046,
+          "no_watch": 55.6322,
+          "reference": 59.0805,
+          "distilled": 47.3563
+        },
+        "vs_watch": {
+          "gain_pp": 9.5402,
+          "interval_95_pp": [
+            -2.4944,
+            20.3798
+          ],
+          "deletion_range_pp": [
+            6.6502,
+            11.5764
+          ]
+        },
+        "vs_mass": {
+          "gain_pp": -18.9655,
+          "interval_95_pp": [
+            -35.3084,
+            -5.0116
+          ],
+          "deletion_range_pp": [
+            -21.9212,
+            -15.8867
+          ]
+        }
+      }
+    },
+    "Jogging": {
+      "people": 30,
+      "pairs": 435,
+      "Apple": {
+        "agreement_pct": {
+          "watch": 74.023,
+          "mass": 82.8736,
+          "no_watch": 57.2414,
+          "reference": 74.023,
+          "distilled": 65.977
+        },
+        "vs_watch": {
+          "gain_pp": 0.0,
+          "interval_95_pp": [
+            -7.9387,
+            7.8019
+          ],
+          "deletion_range_pp": [
+            -1.2315,
+            1.2315
+          ]
+        },
+        "vs_mass": {
+          "gain_pp": -8.8506,
+          "interval_95_pp": [
+            -16.3876,
+            -2.3865
+          ],
+          "deletion_range_pp": [
+            -10.468,
+            -7.7586
+          ]
+        }
+      },
+      "Fitbit": {
+        "agreement_pct": {
+          "watch": 74.4828,
+          "mass": 82.8736,
+          "no_watch": 57.2414,
+          "reference": 76.092,
+          "distilled": 66.8966
+        },
+        "vs_watch": {
+          "gain_pp": 1.6092,
+          "interval_95_pp": [
+            -7.6377,
+            10.9011
+          ],
+          "deletion_range_pp": [
+            -0.4926,
+            3.3251
+          ]
+        },
+        "vs_mass": {
+          "gain_pp": -6.7816,
+          "interval_95_pp": [
+            -14.6988,
+            0.3547
+          ],
+          "deletion_range_pp": [
+            -8.2512,
+            -5.5419
+          ]
+        }
+      }
+    }
+  }
+}

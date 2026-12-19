@@ -1,5 +1,7 @@
 # Can a watch correction travel between labs?
 
+[Third laboratory](bath.md) · Frozen rider rankings across eight activities at the University of Bath.
+
 [Cross-lab ranking](ranking.md) · 41 riders with four devices each · Which rider used more energy when the absolute scales differ?
 
 [Outdoor follow-up](outdoors.md) · 26 riders with both watches · What can be learned from published errors without knowing their direction?

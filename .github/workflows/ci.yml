@@ -32,6 +32,7 @@ jobs:
       - run: cmp validation/results.json showcase/stress.json
       - run: cmp transfer/results.json showcase/transfer.json
       - run: cmp transfer/rank_results.json showcase/rank-results.json
+      - run: cmp transfer/bath.json showcase/bath.json
       - run: python scripts/bout_totals.py
       - run: python -m ruff check .
       - run: python -m ruff format --check .

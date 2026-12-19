@@ -28,6 +28,8 @@ Using the same Apple-trained models on 17 held-out participants, substituting Ze
 
 The [paired ranking test](https://limingrui679-design.github.io/deficitlens-apple-watch/transfer.html#ordering) compares five methods across four watches on the same 41 riders. Body weight alone agreed with the laboratory on 552 of 812 pairs. The four-input model trained on laboratory measurements got 550 right with Apple. Changing the penalty could reverse their order. [See the resampling intervals and 656 paired omissions](transfer/ranking.md).
 
+In a [third laboratory](transfer/bath.md), we applied the same coefficients to 30 riders without refitting. Weight alone again led the Apple model, 78.05% to 75.86%. The lead can reverse when a single rider is omitted. [Explore eight activities](https://limingrui679-design.github.io/deficitlens-apple-watch/transfer.html#bath).
+
 ## Energy over a measured bout
 
 Of 811 assessed windows, 717 intervals had a following start that certified a full 30 seconds in the same activity. They provided 90 continuous bouts among 17 people. The mean absolute bout error, giving each person equal weight, was 5.56 kcal for the raw watch, 6.00 for the affine correction, 27.10 for the protocol MET comparator and 3.68 for the ensemble. The ensemble improved the person-average absolute bout error for 13 of the 17 people. These are laboratory-derived reference estimates over the supported spans.

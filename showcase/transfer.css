@@ -1,4 +1,8 @@
 *{box-sizing:border-box}
+#bath{margin-top:28px;scroll-margin-top:18px}
+#bath p:not(.kicker),#bath table{margin:15px 0}
+#bath tbody tr:first-child{background:#e6f4ee;font-weight:650}
+#bath .links{margin-bottom:0}
 .rank-link{margin:0 0 20px}
 #ordering{scroll-margin-top:18px;margin-top:28px}
 #ordering p:not(.kicker),#ordering label{margin:14px 0}

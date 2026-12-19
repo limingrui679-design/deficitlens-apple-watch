@@ -1,5 +1,13 @@
 # DeficitLens for Apple Watch
 
+How closely do Apple Watch energy estimates track measured oxygen uptake? Compare watch readings and model corrections for people held out of training, across six recorded activities.
+
+| Start here | What you can check |
+|---|---|
+| [Quick start](#reproduce) | Recompute the activity errors from the bundled predictions. The [source replay](PROJECT_GUIDE.md#quick-start) also explains installation and data access. |
+| [Case paths](docs/case-paths.md) | Choose a held-out prediction task, a device comparison, a private Apple Health audit or a planning scenario. |
+| [External evidence](transfer/sources/README.md) | Check which cohorts supply watch signals and reference measurements at the same time resolution. The [evidence guide](docs/evidence-levels.md) distinguishes device agreement from full-model validation. |
+
 [**What does the watch add?**](https://limingrui679-design.github.io/deficitlens-apple-watch/transfer.html?signalRef=median#signals) With 17 people held out one at a time, the full model reduced mean absolute error from 1.058 to 1.032 active kcal/min compared with an equally trained model using physical traits and activity. The training median for each activity did better at 0.964. On four later dates the full model led, 0.917 to 0.973. [Compare matched inputs, timing and the waist sensor](transfer/signal_value.md).
 
 [**Test the correction in a new lab**](https://limingrui679-design.github.io/deficitlens-apple-watch/transfer.html#north) · On 130 running windows at Northwestern, the direction of the change depended on how waist counts were converted to calories. Both paired intervals include zero. [See the missing inputs and exclusions](transfer/northwestern.md) or [swap watch signals on later dates](https://limingrui679-design.github.io/deficitlens-apple-watch/transfer.html#minute).
@@ -8,9 +16,9 @@
 
 [**Can a minute hide a reversal?**](https://limingrui679-design.github.io/deficitlens-apple-watch/transfer.html#envelope) On 376 held-out half-minutes, an even division of Fitbit energy gives model error of 0.906 against 0.991 with Apple inputs. Other divisions of the same observed minute totals can reverse that result. [The model error limits](transfer/split_envelope.md) span 0.820 to 1.056 active kcal/min, with the same ambiguity under a second coverage assumption.
 
-How closely do Apple Watch energy estimates track measured oxygen uptake? Compare watch readings and model corrections for people held out of training, across six recorded activities.
-
 **What happens on later dates?** For ten new participants at the same lab, the [window-close model](transfer/forward.md) cut average absolute error from 1.793 to 0.917 kcal/min. A lookup by activity reached 0.973. Leaving out one date could switch their order.
+
+**[Can a new data source reconstruct BMI?](transfer/profile/README.md)** For 2 of 17 participants, BMI calculated from height and weight differed from the supplied value by more than 0.5 kg/m². Recalculating BMI during both training and scoring lowered the error in leave-one-person-out tests but raised it on later dates. On a separate clock built from activity times, the refitted model with recalculated BMI scored 0.919 kcal/min against 1.797 for raw Watch energy.
 
 In [Dublin](transfer/sources/calendar_replay.md), a separate test of whole-session energy favored keeping the Pixel Watch 3 reading. Daily recalibration increased error at all three starting points. [Compare the same eight runners across starting dates](https://limingrui679-design.github.io/deficitlens-apple-watch/transfer.html?testset=common_tail_mae#calendar).
 
@@ -18,7 +26,7 @@ In [Dublin](transfer/sources/calendar_replay.md), a separate test of whole-sessi
 
 ![Raw-watch and held-out ensemble errors across six WEEE laboratory activities](showcase/activity-errors.png)
 
-Across 811 paired windows from 17 participants, mean absolute error fell from 1.65 to 1.08 kcal/min. At higher-intensity running, the gap was much smaller: 2.60 versus 2.53 across 65 windows from 13 people. Switch between equal weighting per window and per participant to see where the average changes. The explorer also compares observed coverage and width for two prediction intervals.
+Giving equal weight to each of 811 paired windows from 17 participants, mean absolute error fell from 1.65 to 1.08 kcal/min. At higher-intensity running, the gap was much smaller: 2.60 versus 2.53 across 65 windows from 13 people. Switch between equal weighting per window and per participant to see where the average changes. The explorer also compares observed coverage and width for two prediction intervals.
 
 **[Bound missing time ↗](https://limingrui679-design.github.io/deficitlens-apple-watch/stress.html)** · 17 people · 811 windows · 94 unknown tails
 

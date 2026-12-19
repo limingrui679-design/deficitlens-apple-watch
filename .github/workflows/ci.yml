@@ -49,6 +49,7 @@ jobs:
       - run: cmp transfer/sources/calendar_replay.json showcase/calendar_replay.json
       - run: python -m pytest -q transfer/sources/test_calendar_replay.py
       - run: python -m pytest -q transfer/load_steps/test_replay.py
+      - run: python -m pytest -q transfer/profile/test_profile.py
       - run: python scripts/bout_totals.py
       - run: python -m ruff check .
       - run: python -m ruff format --check .

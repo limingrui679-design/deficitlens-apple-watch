@@ -1,0 +1,404 @@
+{
+  "workbook_sha256": "7a9efa3df497f49d2fbace434f0e2a4987b61208933465de03560f255970a717",
+  "test_people": 41,
+  "pairs": 812,
+  "excluded_reference_ties": 8,
+  "paired_resamples": 2000,
+  "double_deletions": 656,
+  "methods": {
+    "Apple": {
+      "watch": {
+        "concordance": 66.4409,
+        "vs_watch_pp": 0.0,
+        "target_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "vs_mass_pp": -1.5394,
+        "mass_bootstrap_95": [
+          -11.7098,
+          9.1038
+        ],
+        "one_from_each_lab": [
+          0.0,
+          0.0
+        ]
+      },
+      "mass": {
+        "concordance": 67.9803,
+        "vs_watch_pp": 1.5394,
+        "target_bootstrap_95": [
+          -9.1038,
+          11.7098
+        ],
+        "vs_mass_pp": 0.0,
+        "mass_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "one_from_each_lab": [
+          -0.5829,
+          3.9508
+        ]
+      },
+      "no_watch": {
+        "concordance": 55.665,
+        "vs_watch_pp": -10.7759,
+        "target_bootstrap_95": [
+          -26.5824,
+          3.9795
+        ],
+        "vs_mass_pp": -12.3153,
+        "mass_bootstrap_95": [
+          -26.4595,
+          2.3968
+        ],
+        "one_from_each_lab": [
+          -20.6339,
+          11.7076
+        ]
+      },
+      "reference": {
+        "concordance": 67.734,
+        "vs_watch_pp": 1.2931,
+        "target_bootstrap_95": [
+          -6.1632,
+          8.5878
+        ],
+        "vs_mass_pp": -0.2463,
+        "mass_bootstrap_95": [
+          -10.0276,
+          9.8609
+        ],
+        "one_from_each_lab": [
+          -3.6269,
+          6.0233
+        ]
+      },
+      "distilled": {
+        "concordance": 56.7734,
+        "vs_watch_pp": -9.6675,
+        "target_bootstrap_95": [
+          -19.9498,
+          1.0788
+        ],
+        "vs_mass_pp": -11.2069,
+        "mass_bootstrap_95": [
+          -21.4925,
+          0.6298
+        ],
+        "one_from_each_lab": [
+          -22.0855,
+          2.7814
+        ]
+      }
+    },
+    "Garmin": {
+      "watch": {
+        "concordance": 56.7118,
+        "vs_watch_pp": 0.0,
+        "target_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "vs_mass_pp": -11.2685,
+        "mass_bootstrap_95": [
+          -23.3842,
+          1.2799
+        ],
+        "one_from_each_lab": [
+          0.0,
+          0.0
+        ]
+      },
+      "mass": {
+        "concordance": 67.9803,
+        "vs_watch_pp": 11.2685,
+        "target_bootstrap_95": [
+          -1.2799,
+          23.3842
+        ],
+        "vs_mass_pp": 0.0,
+        "mass_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "one_from_each_lab": [
+          7.8368,
+          13.8889
+        ]
+      },
+      "no_watch": {
+        "concordance": 55.665,
+        "vs_watch_pp": -1.0468,
+        "target_bootstrap_95": [
+          -15.1693,
+          13.7111
+        ],
+        "vs_mass_pp": -12.3153,
+        "mass_bootstrap_95": [
+          -26.4595,
+          2.3968
+        ],
+        "one_from_each_lab": [
+          -11.2047,
+          19.9612
+        ]
+      },
+      "reference": {
+        "concordance": 59.1133,
+        "vs_watch_pp": 2.4015,
+        "target_bootstrap_95": [
+          -4.6779,
+          10.2929
+        ],
+        "vs_mass_pp": -8.867,
+        "mass_bootstrap_95": [
+          -19.5474,
+          3.2557
+        ],
+        "one_from_each_lab": [
+          -2.2668,
+          9.9741
+        ]
+      },
+      "distilled": {
+        "concordance": 50.6158,
+        "vs_watch_pp": -6.0961,
+        "target_bootstrap_95": [
+          -14.6298,
+          3.238
+        ],
+        "vs_mass_pp": -17.3645,
+        "mass_bootstrap_95": [
+          -29.4132,
+          -3.9274
+        ],
+        "one_from_each_lab": [
+          -16.1269,
+          2.3933
+        ]
+      }
+    },
+    "Samsung": {
+      "watch": {
+        "concordance": 53.3251,
+        "vs_watch_pp": 0.0,
+        "target_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "vs_mass_pp": -14.6552,
+        "mass_bootstrap_95": [
+          -25.1279,
+          -5.8128
+        ],
+        "one_from_each_lab": [
+          0.0,
+          0.0
+        ]
+      },
+      "mass": {
+        "concordance": 67.9803,
+        "vs_watch_pp": 14.6552,
+        "target_bootstrap_95": [
+          5.8128,
+          25.1279
+        ],
+        "vs_mass_pp": 0.0,
+        "mass_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "one_from_each_lab": [
+          11.7876,
+          15.7827
+        ]
+      },
+      "no_watch": {
+        "concordance": 55.665,
+        "vs_watch_pp": 2.3399,
+        "target_bootstrap_95": [
+          -11.8246,
+          16.2224
+        ],
+        "vs_mass_pp": -12.3153,
+        "mass_bootstrap_95": [
+          -26.4595,
+          2.3968
+        ],
+        "one_from_each_lab": [
+          -8.0103,
+          24.3523
+        ]
+      },
+      "reference": {
+        "concordance": 58.7438,
+        "vs_watch_pp": 5.4187,
+        "target_bootstrap_95": [
+          -1.3874,
+          12.9731
+        ],
+        "vs_mass_pp": -9.2365,
+        "mass_bootstrap_95": [
+          -19.7278,
+          0.7617
+        ],
+        "one_from_each_lab": [
+          0.3886,
+          11.399
+        ]
+      },
+      "distilled": {
+        "concordance": 48.2759,
+        "vs_watch_pp": -5.0493,
+        "target_bootstrap_95": [
+          -13.0491,
+          4.1564
+        ],
+        "vs_mass_pp": -19.7044,
+        "mass_bootstrap_95": [
+          -29.8868,
+          -8.4447
+        ],
+        "one_from_each_lab": [
+          -14.2487,
+          4.7927
+        ]
+      }
+    },
+    "Fitbit": {
+      "watch": {
+        "concordance": 64.7783,
+        "vs_watch_pp": 0.0,
+        "target_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "vs_mass_pp": -3.202,
+        "mass_bootstrap_95": [
+          -13.8651,
+          7.1536
+        ],
+        "one_from_each_lab": [
+          0.0,
+          0.0
+        ]
+      },
+      "mass": {
+        "concordance": 67.9803,
+        "vs_watch_pp": 3.202,
+        "target_bootstrap_95": [
+          -7.1536,
+          13.8651
+        ],
+        "vs_mass_pp": 0.0,
+        "mass_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "one_from_each_lab": [
+          0.1943,
+          5.0518
+        ]
+      },
+      "no_watch": {
+        "concordance": 55.665,
+        "vs_watch_pp": -9.1133,
+        "target_bootstrap_95": [
+          -21.8728,
+          3.042
+        ],
+        "vs_mass_pp": -12.3153,
+        "mass_bootstrap_95": [
+          -26.4595,
+          2.3968
+        ],
+        "one_from_each_lab": [
+          -19.1462,
+          12.5648
+        ]
+      },
+      "reference": {
+        "concordance": 64.4089,
+        "vs_watch_pp": -0.3695,
+        "target_bootstrap_95": [
+          -6.1947,
+          6.4625
+        ],
+        "vs_mass_pp": -3.5714,
+        "mass_bootstrap_95": [
+          -14.0898,
+          7.5364
+        ],
+        "one_from_each_lab": [
+          -5.5627,
+          6.5977
+        ]
+      },
+      "distilled": {
+        "concordance": 55.9113,
+        "vs_watch_pp": -8.867,
+        "target_bootstrap_95": [
+          -16.7098,
+          -1.5021
+        ],
+        "vs_mass_pp": -12.069,
+        "mass_bootstrap_95": [
+          -23.1876,
+          -0.8859
+        ],
+        "one_from_each_lab": [
+          -19.4301,
+          -0.1295
+        ]
+      }
+    }
+  },
+  "penalty_checks": {
+    "0.005": [
+      [
+        55.2956,
+        65.8867,
+        55.9113
+      ],
+      [
+        55.2956,
+        58.7438,
+        51.1084
+      ],
+      [
+        55.2956,
+        58.0049,
+        50.1232
+      ],
+      [
+        55.2956,
+        63.0542,
+        55.2956
+      ]
+    ],
+    "0.08": [
+      [
+        54.6798,
+        69.5813,
+        56.2808
+      ],
+      [
+        54.6798,
+        59.4828,
+        48.7685
+      ],
+      [
+        54.6798,
+        58.3744,
+        45.6897
+      ],
+      [
+        54.6798,
+        66.0099,
+        54.1872
+      ]
+    ]
+  }
+}

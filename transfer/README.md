@@ -1,5 +1,7 @@
 # Can a watch correction travel between labs?
 
+[Cross-lab ranking](ranking.md) · 41 riders with four devices each · Which rider used more energy when the absolute scales differ?
+
 [Outdoor follow-up](outdoors.md) · 26 riders with both watches · What can be learned from published errors without knowing their direction?
 
 2 laboratories · 4 watch brands · 41 matched sessions

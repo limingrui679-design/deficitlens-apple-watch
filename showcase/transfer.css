@@ -1,4 +1,18 @@
 *{box-sizing:border-box}
+.rank-link{margin:0 0 20px}
+#ordering{scroll-margin-top:18px;margin-top:28px}
+#ordering p:not(.kicker),#ordering label{margin:14px 0}
+#rank-status{font-weight:600;color:#154d49}
+.rank-item{display:grid;grid-template-columns:216px 1fr 68px 250px;align-items:center;gap:14px;padding:14px 0;border-top:1px solid #dde3df;font-size:16px;font-variant-numeric:tabular-nums}
+.rank-track{position:relative;background:#edf1ef;height:12px;border-radius:3px}
+.rank-track i{display:block;background:#006258;height:100%;border-radius:3px}
+.rank-item:first-child .rank-track i{background:#354d60}
+.rank-item b,.rank-delta{text-align:right}
+.rank-note,.rank-delta{font-size:15px;color:#39535c}
+@media(max-width:890px){
+.rank-item{grid-template-columns:minmax(0,1fr) auto;gap:6px 10px}
+.rank-track{grid-area:2/1/3/3}.rank-delta{grid-column:1/-1;text-align:left}
+}
 body{margin:0;background:#f6f6f2;color:#142b35;font:17px/1.5 ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;border-top:5px solid var(--ink)}
 main,header,footer{width:min(1120px,92%);margin:auto}
 header,footer,.links,.meta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}

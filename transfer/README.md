@@ -1,5 +1,9 @@
 # Can a watch correction travel between labs?
 
+[Independent 30-second test at Northwestern](northwestern.md) · Same target, new people and a waist accelerometer. During running, changing the count formula reverses the average effect of correction. [Compare assumptions](https://limingrui679-design.github.io/deficitlens-apple-watch/transfer.html#north).
+
+[Paired watch inputs on later dates](minute.md) · Separate the contribution of heart rate, energy and coverage. Bound the possible 30-second errors when a watch reports only minute totals.
+
 [Stanford paired watches](slade.md) · Compare the same participants across walking and cycling, change the time mix and check a frozen WEEE rule against two baselines on another watch generation.
 
 [Later WEEE dates](forward.md) · Restrict heart rate readings at prediction time and score the next four recording dates against activity-only estimates.

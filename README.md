@@ -1,5 +1,7 @@
 # DeficitLens for Apple Watch
 
+[**Test the correction in a new lab**](https://limingrui679-design.github.io/deficitlens-apple-watch/transfer.html#north) · On 130 running windows at Northwestern, the direction of the change depended on how waist counts were converted to calories. Both paired intervals include zero. [See the missing inputs and exclusions](transfer/northwestern.md) or [swap watch signals on later dates](https://limingrui679-design.github.io/deficitlens-apple-watch/transfer.html#minute).
+
 [**Compare two watch settings at Stanford**](https://limingrui679-design.github.io/deficitlens-apple-watch/transfer.html#slade) · Selecting the activity reduced mean error for cycling and increased it for walking. In a scenario with 25% cycling, 14 of 24 people saw smaller errors, yet the group mean rose by 8.36 W. [Inspect the paired analysis](transfer/slade.md).
 
 How closely do Apple Watch energy estimates track measured oxygen uptake? Compare watch readings and model corrections for people held out of training, across six recorded activities.

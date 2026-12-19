@@ -106,4 +106,59 @@
           (100 * mix.cycling_share).toFixed(1) + "% cycling." :
         row.trials + " measured trials, split into " + row.windows + " windows.");
   });
+  connect("minute", "minute.json", ["panel"], (data, panel) => {
+    const experiment = data.minutes;
+    if (panel === "halves") {
+      const row = data.halves;
+      bars("minute", row.mae, {apple: "Apple model", heart: "Fitbit HR only",
+        apple_raw: "Apple reading", min_fitbit_raw: "Fitbit minimum", max_fitbit_raw: "Fitbit maximum"}, 3.2);
+      byId("minute-size").textContent = row.rows + " half-minutes · " + row.people + " people";
+      byId("minute-note").textContent = "Fitbit reading error can range from " +
+        row.mae.min_fitbit_raw.toFixed(3) + " to " + row.mae.max_fitbit_raw.toFixed(3) +
+        " kcal/min. Even its smallest possible mean error exceeds the Apple model on this sample.";
+      byId("minute-detail").textContent = "Each minute total can be divided between two halves in many ways. " +
+        "The two bounds cover all nonnegative divisions after subtracting estimated rest. " +
+        "The model here was trained on complete 30-second pairs. Only the heart rate channel can be swapped at this resolution.";
+      return;
+    }
+    const scenario = experiment.sensitivity[panel];
+    const r = scenario || (panel === "flags" ? experiment.all : experiment[panel]);
+    const notes = {
+      all: "Fitbit energy excludes estimated rest. The energy-only swap keeps Apple coverage. Switching both signals also changes the availability flag. The last row refits on earlier Fitbit data.",
+      above_floor: "Exclude all minutes at the early minimum of 0.98 kcal. This also removes one test participant. Low expenditure can be genuine.",
+      with_heart: "Require at least one aligned Fitbit heart rate value. Six minutes have none. This check cannot establish continuous wear.",
+      flags: "The primary swap treats a reported minute as fully available. Compare it with keeping the original Apple coverage fraction or changing only that fraction.",
+      floor: "Subtract the early minimum of 0.98 kcal/min instead of the participant’s estimated resting rate. This tests a common offset.",
+      none: "Treat the published calorie value as active energy. The difference shows how much the resting convention matters.",
+      minute_end: "Interpret the timestamp as the end of its minute. The main estimate uses the beginning. The heart rate clock stays fixed."
+    };
+    const labels = panel === "flags" ? {apple: "Apple model", flag_only: "Flag only",
+        heart: "HR only", heart_flag: "HR + flag", amount: "Energy only", energy: "Energy + flag",
+        fixed_mask: "HR + energy", both: "All three"} :
+      scenario ? {apple: "Apple model", activity: "Activity median", fitbit_raw: "Fitbit reading", both: "Both signals"} :
+      {activity: "Activity median", apple: "Apple model", heart: "Fitbit HR only", amount: "Fitbit energy only",
+       both: "Both signals", apple_raw: "Apple reading", fitbit_raw: "Fitbit reading", retrained: "Refit on Fitbit"};
+    bars("minute", r.mae, labels, 2.6);
+    const diff = r.vs_apple.both;
+    byId("minute-size").textContent = r.rows + " minutes · " + r.people + " people · " +
+      diff.better + " had lower error with both signals switched";
+    byId("minute-note").textContent = "Full swap minus Apple model: " + signed(diff.delta) +
+      " kcal/min. Leaving out each scoring date in turn gives " + diff.omit_date.map(signed).join(" to ") + ".";
+    byId("minute-detail").textContent = notes[panel];
+  });
+  connect("north", "northwestern.json", ["formula", "phase", "rule"], (data, formula, phase, rule) => {
+    const suite = data.device_scores[formula];
+    const row = (rule === "primary" ? suite.primary : suite.checks[rule])[phase];
+    bars("north", row.mae, {raw: "ActiGraph", original: "Source model",
+      reduced: "Nine inputs", activity_median: "Activity median"}, 4.1);
+    const effect = row.paired?.original_minus_raw;
+    const delta = effect ? effect.mae_delta : row.mae.original - row.mae.raw;
+    byId("north-size").textContent = row.people + " people · " + row.windows + " " +
+      (phase === "rest" ? "recovery" : "running") + " windows";
+    byId("north-note").textContent = "Source model minus ActiGraph: " + signed(delta) + " kcal/min. " +
+      (effect ? "Paired 95% interval: " + effect.interval_95.map(signed).join(" to ") +
+         ". Error fell for " + effect.people_lower + " of " + row.people + " people." :
+       rule.startsWith("offset_") ? "All three time shifts use the same interior windows for this phase." :
+       "This check uses its own eligible windows. Compare the two formulas before switching rules.");
+  });
 })();

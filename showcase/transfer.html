@@ -5,7 +5,7 @@
 <body style="--ink:#006258;--zero:0.000000%">
 <header><strong>DeficitLens</strong><a href="./">← Overview</a></header>
 <main><div class="hero"><div><p class="kicker">2 laboratories · 4 watch brands · 41 matched sessions</p><h1>Can a watch correction travel between labs?</h1></div><p>The frozen cycling correction increases error for all four watches. With ten local reference sessions, a selector avoids that correction in all 300 splits per device. The local median alone still performs best on average.</p></div>
-<nav class="links" aria-label="Explore the evidence"><a href="#ordering">Rank riders</a><a href="#bath">Repeat at Bath</a><a href="#protocol">Compare equal workloads</a><a href="#wrist">Swap heart rate sensors</a><a href="#forward">Test later dates</a><a href="#calendar">Run in Dublin</a><a href="#slade">Compare watch settings</a></nav>
+<nav class="links" aria-label="Explore the evidence"><a href="#north">Test another lab</a><a href="#ordering">Rank riders</a><a href="#bath">Repeat at Bath</a><a href="#protocol">Compare equal workloads</a><a href="#wrist">Swap heart rate sensors</a><a href="#forward">Test later dates</a><a href="#calendar">Run in Dublin</a><a href="#slade">Compare watch settings</a><a href="#minute">Swap watch inputs</a></nav>
 <section class="card" aria-labelledby="comparison"><div class="meta"><h2 id="comparison">Mean error on held-out sessions</h2>
 <label for="view">Compare<select id="view"><option value="v1">Apple · 10 labels</option><option value="v2">Garmin · 10 labels</option><option value="v3">Samsung · 10 labels</option><option value="v4">Fitbit · 10 labels</option><option value="v5">Apple · 5 labels</option><option value="v6">Garmin · 5 labels</option><option value="v7">Samsung · 5 labels</option><option value="v8">Fitbit · 5 labels</option><option value="v9">Apple · 20 labels</option><option value="v10">Garmin · 20 labels</option><option value="v11">Samsung · 20 labels</option><option value="v12">Fitbit · 20 labels</option><option value="v13">Apple · frozen</option><option value="v14">Garmin · frozen</option><option value="v15">Samsung · frozen</option><option value="v16">Fitbit · frozen</option></select></label></div>
 <span id="status" role="status" style="position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden"></span>
@@ -219,6 +219,48 @@
   <div class="finding" role="status"><strong id="slade-size">14 of 24 people had less error with the activity selected.</strong><p id="slade-note">For the 25% cycling scenario, the average error increased by 8.36 W.</p></div>
   <p class="rank-note">The scenarios reweight measured walking and cycling trials for the same 24 people. Each person gets equal weight. The two watches also differed in wrist and update rate. The comparison captures all three differences.</p>
   <nav class="links" aria-label="Stanford evidence"><a href="slade.json" download>Paired results (JSON)</a><a href="https://github.com/limingrui679-design/deficitlens-apple-watch/blob/main/transfer/slade.md">Reproduce this analysis ↗</a><a href="https://doi.org/10.1038/s41467-021-24173-x">Stanford study ↗</a></nav>
+</section>
+<section id="north" class="card experiment" aria-labelledby="north-title">
+  <p class="kicker">Northwestern · Independent 30-second measurements</p>
+  <h2 id="north-title">Does the same calibration help in a different lab?</h2>
+  <p>The answer changes with the scoring formula. Apply a model trained only on WEEE to a waist accelerometer. Compare two formulas on the same running windows, then skip the first two minutes of each bout. On the remaining windows both corrections increase average error.</p>
+  <fieldset><legend>Change one part of the comparison</legend>
+    <label for="formula">ActiGraph formula<select id="formula" disabled><option value="freedson">Freedson</option><option value="vm3">VM3</option></select></label>
+    <label for="phase">Phase<select id="phase" disabled><option value="running">Running</option><option value="rest">Recovery</option></select></label>
+    <label for="rule">Measurement rule<select id="rule" disabled>
+      <option value="primary">All eligible windows</option><option value="elapsed_120s">Skip first 2 minutes</option>
+      <option value="all_30_seconds">All 30 seconds covered</option><option value="gap_4s">4-second maximum gap</option>
+      <option value="absolute_litres">Absolute oxygen uptake</option><option value="dated_log">Dated activity logs</option>
+      <option value="subtract_rest_once">Subtract rest once</option>
+      <optgroup label="Same interior windows"><option value="offset_-15s">15 seconds earlier</option>
+        <option value="offset_0s">Unshifted clock</option><option value="offset_15s">15 seconds later</option></optgroup>
+    </select></label>
+  </fieldset>
+  <figure><figcaption>Mean absolute error · active kcal/min · lower is better</figcaption><div id="north-bars"></div></figure>
+  <div class="finding" role="status"><strong id="north-size">15 people · 130 running windows</strong><p id="north-note">With the Freedson formula, the error fell by 0.176 kcal/min. The paired interval includes zero.</p></div>
+  <p class="rank-note">21 people contributed 2,284 windows. We give each person equal weight within a phase. The source model fills missing heart rate summaries and body fat with training medians. The nine-input model drops these channels. Twenty participants had a BMI outside the training range.</p>
+  <nav class="links" aria-label="Northwestern evidence"><a href="northwestern.json" download>All estimates (JSON)</a><a href="https://github.com/limingrui679-design/deficitlens-apple-watch/blob/main/transfer/northwestern.md">Inclusion rules and methods</a><a href="https://doi.org/10.5281/zenodo.14858226">Northwestern data</a></nav>
+</section>
+<section id="minute" class="card experiment" aria-labelledby="minute-title">
+  <p class="kicker">WEEE · Two watches on the same people · Four later dates</p>
+  <h2 id="minute-title">Which signal explains the change in error?</h2>
+  <p>Train on the first seven people using Apple Watch readings. On the next ten, change one input at a time. Energy accounts for most of the difference. Removing minutes at the lowest recorded calorie value makes the comparison sensitive to a single test date.</p>
+  <fieldset><legend>Hold the test rows fixed within each comparison</legend>
+    <label for="panel">Comparison<select id="panel" disabled>
+      <option value="all">All complete minutes</option>
+      <option value="above_floor">Above the calorie floor</option>
+      <option value="with_heart">Fitbit heart rate available</option>
+      <option value="flags">Coverage assumption</option>
+      <option value="floor">Common resting rate</option>
+      <option value="none">No resting subtraction</option>
+      <option value="minute_end">Timestamp at minute end</option>
+      <option value="halves">30-second error bounds</option>
+    </select></label>
+  </fieldset>
+  <figure><figcaption>Mean absolute error · active kcal/min · lower is better</figcaption><div id="minute-bars"></div></figure>
+  <div class="finding" role="status"><strong id="minute-size">188 held-out minutes from 10 people</strong><p id="minute-note">With both signals switched, mean error fell by 0.104 kcal/min.</p></div>
+  <p id="minute-detail" class="rank-note">Fitbit exports one calorie value per minute. The half-minute view shows the full range of errors consistent with that value.</p>
+  <nav class="links" aria-label="Minute comparison evidence"><a href="minute.json" download>Paired estimates (JSON)</a><a href="https://github.com/limingrui679-design/deficitlens-apple-watch/blob/main/transfer/minute.md">Methods and checks</a><a href="https://doi.org/10.5281/zenodo.6420886">WEEE data</a></nav>
 </section>
 <script defer src="forward.js"></script>
 <script defer src="protocol.js"></script>

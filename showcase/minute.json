@@ -1,0 +1,588 @@
+{
+  "source_md5": "23e411c566f1c734e74e23fa76bd1ab0",
+  "minutes": {
+    "training_floor": 0.98,
+    "all": {
+      "people": 10,
+      "dates": 4,
+      "rows": 188,
+      "mae": {
+        "activity": 1.012965,
+        "apple_raw": 1.727898,
+        "apple": 0.997638,
+        "heart": 0.996063,
+        "amount": 0.89294,
+        "heart_flag": 0.994214,
+        "energy": 0.889849,
+        "both": 0.894021,
+        "fixed_mask": 0.897614,
+        "flag_only": 0.997679,
+        "fitbit_raw": 1.088997,
+        "retrained": 0.987433
+      },
+      "vs_apple": {
+        "activity": {
+          "delta": 0.015326,
+          "better": 6,
+          "tied": 0,
+          "omit_date": [
+            -0.084778,
+            0.107286
+          ]
+        },
+        "apple_raw": {
+          "delta": 0.730259,
+          "better": 1,
+          "tied": 0,
+          "omit_date": [
+            0.540468,
+            0.926279
+          ]
+        },
+        "heart": {
+          "delta": -0.001575,
+          "better": 5,
+          "tied": 0,
+          "omit_date": [
+            -0.006162,
+            0.000407
+          ]
+        },
+        "amount": {
+          "delta": -0.104699,
+          "better": 6,
+          "tied": 0,
+          "omit_date": [
+            -0.145466,
+            -0.045412
+          ]
+        },
+        "heart_flag": {
+          "delta": -0.003424,
+          "better": 5,
+          "tied": 0,
+          "omit_date": [
+            -0.008473,
+            -0.00058
+          ]
+        },
+        "energy": {
+          "delta": -0.10779,
+          "better": 7,
+          "tied": 0,
+          "omit_date": [
+            -0.149784,
+            -0.049275
+          ]
+        },
+        "both": {
+          "delta": -0.103617,
+          "better": 6,
+          "tied": 0,
+          "omit_date": [
+            -0.14134,
+            -0.048866
+          ]
+        },
+        "fixed_mask": {
+          "delta": -0.100024,
+          "better": 6,
+          "tied": 0,
+          "omit_date": [
+            -0.137031,
+            -0.044375
+          ]
+        },
+        "flag_only": {
+          "delta": 4.1e-05,
+          "better": 3,
+          "tied": 3,
+          "omit_date": [
+            -0.001344,
+            0.001636
+          ]
+        },
+        "fitbit_raw": {
+          "delta": 0.091359,
+          "better": 5,
+          "tied": 0,
+          "omit_date": [
+            -0.139465,
+            0.266083
+          ]
+        },
+        "retrained": {
+          "delta": -0.010206,
+          "better": 4,
+          "tied": 0,
+          "omit_date": [
+            -0.053052,
+            0.065224
+          ]
+        }
+      }
+    },
+    "above_floor": {
+      "people": 9,
+      "dates": 4,
+      "rows": 121,
+      "mae": {
+        "activity": 1.695095,
+        "apple_raw": 2.4165,
+        "apple": 1.495599,
+        "heart": 1.500293,
+        "amount": 1.43372,
+        "heart_flag": 1.49755,
+        "energy": 1.427904,
+        "both": 1.441676,
+        "fixed_mask": 1.447492,
+        "flag_only": 1.495686,
+        "fitbit_raw": 1.646091,
+        "retrained": 1.556557
+      },
+      "vs_apple": {
+        "activity": {
+          "delta": 0.199496,
+          "better": 4,
+          "tied": 0,
+          "omit_date": [
+            0.044218,
+            0.446388
+          ]
+        },
+        "apple_raw": {
+          "delta": 0.9209,
+          "better": 1,
+          "tied": 0,
+          "omit_date": [
+            0.704563,
+            1.0306
+          ]
+        },
+        "heart": {
+          "delta": 0.004694,
+          "better": 5,
+          "tied": 0,
+          "omit_date": [
+            -0.002685,
+            0.010312
+          ]
+        },
+        "amount": {
+          "delta": -0.061879,
+          "better": 6,
+          "tied": 0,
+          "omit_date": [
+            -0.094567,
+            -0.001566
+          ]
+        },
+        "heart_flag": {
+          "delta": 0.001951,
+          "better": 4,
+          "tied": 0,
+          "omit_date": [
+            -0.006211,
+            0.008326
+          ]
+        },
+        "energy": {
+          "delta": -0.067695,
+          "better": 7,
+          "tied": 0,
+          "omit_date": [
+            -0.101111,
+            -0.004274
+          ]
+        },
+        "both": {
+          "delta": -0.053924,
+          "better": 5,
+          "tied": 0,
+          "omit_date": [
+            -0.08679,
+            0.008104
+          ]
+        },
+        "fixed_mask": {
+          "delta": -0.048107,
+          "better": 5,
+          "tied": 0,
+          "omit_date": [
+            -0.080246,
+            0.010812
+          ]
+        },
+        "flag_only": {
+          "delta": 8.7e-05,
+          "better": 3,
+          "tied": 3,
+          "omit_date": [
+            -0.001031,
+            0.0016
+          ]
+        },
+        "fitbit_raw": {
+          "delta": 0.150491,
+          "better": 3,
+          "tied": 0,
+          "omit_date": [
+            -0.141887,
+            0.410751
+          ]
+        },
+        "retrained": {
+          "delta": 0.060958,
+          "better": 4,
+          "tied": 0,
+          "omit_date": [
+            0.000186,
+            0.176091
+          ]
+        }
+      }
+    },
+    "with_heart": {
+      "people": 10,
+      "dates": 4,
+      "rows": 182,
+      "mae": {
+        "activity": 1.037899,
+        "apple_raw": 1.793495,
+        "apple": 1.02205,
+        "heart": 1.020926,
+        "amount": 0.91588,
+        "heart_flag": 1.018855,
+        "energy": 0.912312,
+        "both": 0.917333,
+        "fixed_mask": 0.921403,
+        "flag_only": 1.021975,
+        "fitbit_raw": 1.127583,
+        "retrained": 0.995883
+      },
+      "vs_apple": {
+        "activity": {
+          "delta": 0.015849,
+          "better": 6,
+          "tied": 0,
+          "omit_date": [
+            -0.084198,
+            0.107286
+          ]
+        },
+        "apple_raw": {
+          "delta": 0.771445,
+          "better": 1,
+          "tied": 0,
+          "omit_date": [
+            0.59195,
+            0.985115
+          ]
+        },
+        "heart": {
+          "delta": -0.001124,
+          "better": 5,
+          "tied": 0,
+          "omit_date": [
+            -0.005598,
+            0.001052
+          ]
+        },
+        "amount": {
+          "delta": -0.10617,
+          "better": 6,
+          "tied": 0,
+          "omit_date": [
+            -0.147568,
+            -0.047251
+          ]
+        },
+        "heart_flag": {
+          "delta": -0.003195,
+          "better": 5,
+          "tied": 0,
+          "omit_date": [
+            -0.008186,
+            -0.00058
+          ]
+        },
+        "energy": {
+          "delta": -0.109738,
+          "better": 7,
+          "tied": 0,
+          "omit_date": [
+            -0.152568,
+            -0.051711
+          ]
+        },
+        "both": {
+          "delta": -0.104718,
+          "better": 6,
+          "tied": 0,
+          "omit_date": [
+            -0.142913,
+            -0.050242
+          ]
+        },
+        "fixed_mask": {
+          "delta": -0.100647,
+          "better": 6,
+          "tied": 0,
+          "omit_date": [
+            -0.137921,
+            -0.045154
+          ]
+        },
+        "flag_only": {
+          "delta": -7.5e-05,
+          "better": 3,
+          "tied": 3,
+          "omit_date": [
+            -0.001509,
+            0.001636
+          ]
+        },
+        "fitbit_raw": {
+          "delta": 0.105533,
+          "better": 5,
+          "tied": 0,
+          "omit_date": [
+            -0.139465,
+            0.286331
+          ]
+        },
+        "retrained": {
+          "delta": -0.026167,
+          "better": 4,
+          "tied": 0,
+          "omit_date": [
+            -0.075854,
+            0.045272
+          ]
+        }
+      }
+    },
+    "sensitivity": {
+      "individual": {
+        "people": 10,
+        "dates": 4,
+        "rows": 188,
+        "mae": {
+          "apple": 0.997638,
+          "activity": 1.012965,
+          "both": 0.894021,
+          "fitbit_raw": 1.088997
+        },
+        "vs_apple": {
+          "activity": {
+            "delta": 0.015326,
+            "better": 6,
+            "tied": 0,
+            "omit_date": [
+              -0.084778,
+              0.107286
+            ]
+          },
+          "both": {
+            "delta": -0.103617,
+            "better": 6,
+            "tied": 0,
+            "omit_date": [
+              -0.14134,
+              -0.048866
+            ]
+          },
+          "fitbit_raw": {
+            "delta": 0.091359,
+            "better": 5,
+            "tied": 0,
+            "omit_date": [
+              -0.139465,
+              0.266083
+            ]
+          }
+        }
+      },
+      "floor": {
+        "people": 10,
+        "dates": 4,
+        "rows": 188,
+        "mae": {
+          "apple": 0.997638,
+          "activity": 1.012965,
+          "both": 0.887216,
+          "fitbit_raw": 1.114785
+        },
+        "vs_apple": {
+          "activity": {
+            "delta": 0.015326,
+            "better": 6,
+            "tied": 0,
+            "omit_date": [
+              -0.084778,
+              0.107286
+            ]
+          },
+          "both": {
+            "delta": -0.110423,
+            "better": 6,
+            "tied": 0,
+            "omit_date": [
+              -0.149924,
+              -0.057313
+            ]
+          },
+          "fitbit_raw": {
+            "delta": 0.117146,
+            "better": 5,
+            "tied": 0,
+            "omit_date": [
+              -0.131714,
+              0.292928
+            ]
+          }
+        }
+      },
+      "none": {
+        "people": 10,
+        "dates": 4,
+        "rows": 188,
+        "mae": {
+          "apple": 0.997638,
+          "activity": 1.012965,
+          "both": 0.966697,
+          "fitbit_raw": 1.648381
+        },
+        "vs_apple": {
+          "activity": {
+            "delta": 0.015326,
+            "better": 6,
+            "tied": 0,
+            "omit_date": [
+              -0.084778,
+              0.107286
+            ]
+          },
+          "both": {
+            "delta": -0.030941,
+            "better": 5,
+            "tied": 0,
+            "omit_date": [
+              -0.066901,
+              0.025936
+            ]
+          },
+          "fitbit_raw": {
+            "delta": 0.650742,
+            "better": 1,
+            "tied": 0,
+            "omit_date": [
+              0.359725,
+              0.809855
+            ]
+          }
+        }
+      },
+      "minute_end": {
+        "people": 10,
+        "dates": 4,
+        "rows": 188,
+        "mae": {
+          "apple": 0.997638,
+          "activity": 1.012965,
+          "both": 0.904845,
+          "fitbit_raw": 1.195538
+        },
+        "vs_apple": {
+          "activity": {
+            "delta": 0.015326,
+            "better": 6,
+            "tied": 0,
+            "omit_date": [
+              -0.084778,
+              0.107286
+            ]
+          },
+          "both": {
+            "delta": -0.092794,
+            "better": 6,
+            "tied": 0,
+            "omit_date": [
+              -0.12891,
+              -0.035381
+            ]
+          },
+          "fitbit_raw": {
+            "delta": 0.1979,
+            "better": 5,
+            "tied": 0,
+            "omit_date": [
+              -0.044761,
+              0.415166
+            ]
+          }
+        }
+      }
+    },
+    "train": {
+      "people": 7,
+      "rows": 146,
+      "dates": 3
+    },
+    "coverage": {
+      "apple_no_hr": 82,
+      "fitbit_no_hr": 6,
+      "test_at_floor": 67
+    }
+  },
+  "halves": {
+    "people": 10,
+    "dates": 4,
+    "rows": 376,
+    "mae": {
+      "apple": 0.991152,
+      "heart": 0.98748,
+      "apple_raw": 1.799003,
+      "min_fitbit_raw": 1.088997,
+      "max_fitbit_raw": 3.020844
+    },
+    "vs_apple": {
+      "heart": {
+        "delta": -0.003672,
+        "better": 4,
+        "tied": 0,
+        "omit_date": [
+          -0.010696,
+          0.003819
+        ]
+      },
+      "apple_raw": {
+        "delta": 0.807852,
+        "better": 0,
+        "tied": 0,
+        "omit_date": [
+          0.611337,
+          1.037936
+        ]
+      },
+      "min_fitbit_raw": {
+        "delta": 0.097845,
+        "better": 5,
+        "tied": 0,
+        "omit_date": [
+          -0.133149,
+          0.293254
+        ]
+      },
+      "max_fitbit_raw": {
+        "delta": 2.029692,
+        "better": 0,
+        "tied": 0,
+        "omit_date": [
+          1.691807,
+          2.578755
+        ]
+      }
+    }
+  }
+}

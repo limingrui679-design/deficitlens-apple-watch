@@ -37,6 +37,12 @@ leave-one-subject-out fold. Within each outer fold, participant-disjoint develop
 conformal-calibration sets are created. Stack weights are learned from inner group-cross-fitted
 predictions.
 
+The [Northwestern comparison](../transfer/northwestern.md) uses an independent 30-second
+active-energy reference. It fits only on WEEE and scores waist ActiGraph data with
+missing channels. A second fit drops unavailable fields. During running, either model
+can do worse than the raw device. The [paired minute study](../transfer/minute.md)
+isolates the signal change on later people within WEEE.
+
 The [Stanford paired replay](../transfer/slade.md) evaluates total power and a separate
 change estimator on another watch generation. Its 24 participants lack the full input
 panel for the primary estimator. The replay therefore supports a narrower claim.

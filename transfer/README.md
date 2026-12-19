@@ -4,6 +4,8 @@
 
 The frozen cycling correction increases error for all four watches. With ten local reference sessions, a selector avoids that correction in all 300 splits per device. The local median alone still performs best on average.
 
+[How sensitive is that failure to participant selection?](frontier.md) Refitting the correction and reselecting the external panel together gives an exact lower bound on the error increase for each exclusion budget.
+
 ![Mean error on held-out sessions, MAE (kcal)](comparison.svg)
 
 The first laboratory estimates active energy in windows. The second reports session energy. Differences in endpoints, protocols and devices can all affect transfer. The second workbook lacks part of the 16-input contract (14 numeric, 2 categorical). [The paired sensor replay](sensors.md) tests the complete estimator inside the first laboratory. Each chart uses its own scale.

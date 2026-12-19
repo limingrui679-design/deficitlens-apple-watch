@@ -58,6 +58,23 @@
 <div class="split"><figure><figcaption>MAE (kcal)</figcaption><div class="line"><span>Raw</span><span aria-hidden="true" class="track"><i class="pos" style="left:0.000000%;width:7.088567%"></i></span><b>30.51</b></div><div class="line"><span>Combined</span><span aria-hidden="true" class="track"><i class="pos" style="left:0.000000%;width:74.920946%"></i></span><b>322.49</b></div><div class="line"><span>Low effort</span><span aria-hidden="true" class="track"><i class="pos" style="left:0.000000%;width:67.267985%"></i></span><b>289.55</b></div><div class="line"><span>High effort</span><span aria-hidden="true" class="track"><i class="pos" style="left:0.000000%;width:100.000000%"></i></span><b>430.44</b></div><div class="line"><span>Consensus</span><span aria-hidden="true" class="track"><i class="pos" style="left:0.000000%;width:67.267985%"></i></span><b>289.55</b></div><div class="line"><span>Local offset</span><span aria-hidden="true" class="track"><i class="pos" style="left:0.000000%;width:7.595702%"></i></span><b>32.70</b></div><div class="line"><span>Local median</span><span aria-hidden="true" class="track"><i class="pos" style="left:0.000000%;width:4.887202%"></i></span><b>21.04</b></div></figure>
 <table><caption>Fitbit · frozen · Paired results</caption><thead><tr><th scope="col">Comparison</th><th scope="col">Mean absolute</th><th scope="col">Median absolute</th></tr></thead><tbody><tr><th scope="row">Raw</th><td data-name="Mean absolute">30.51</td><td data-name="Median absolute">25.00</td></tr><tr><th scope="row">Combined</th><td data-name="Mean absolute">322.49</td><td data-name="Median absolute">275.31</td></tr><tr><th scope="row">Low effort</th><td data-name="Mean absolute">289.55</td><td data-name="Median absolute">246.29</td></tr><tr><th scope="row">High effort</th><td data-name="Mean absolute">430.44</td><td data-name="Median absolute">377.42</td></tr><tr><th scope="row">Consensus</th><td data-name="Mean absolute">289.55</td><td data-name="Median absolute">246.29</td></tr><tr><th scope="row">Local offset</th><td data-name="Mean absolute">32.70</td><td data-name="Median absolute">26.00</td></tr><tr><th scope="row">Local median</th><td data-name="Mean absolute">21.04</td><td data-name="Median absolute">20.50</td></tr></tbody></table></div></article>
 <aside><b>Interpretation</b>The first lab estimates active energy over 30 seconds. The second reports session totals and lacks some of the model’s 16 inputs. Endpoint, protocol and device differences can all affect transfer. Each chart uses its own scale.</aside></section>
+<section class="card" style="margin-top:20px" aria-labelledby="case-deletion">
+<p class="kicker">Two-lab sensitivity · 16 source and 41 target participants</p>
+<h2 id="case-deletion">Could a different mix of participants rescue the correction?</h2>
+<p class="hint">Refit after excluding up to 8 people from the first lab. Then remove up to 10 sessions from the second lab. Even choosing both groups to favour the correction, raw readings still win on every watch.</p>
+<div class="split">
+<table><caption>Smallest possible increase in mean absolute error · kcal/session</caption>
+<thead><tr><th scope="col">Watch</th><th scope="col">Extra error</th><th scope="col">First win after removing</th></tr></thead>
+<tbody>
+<tr><th scope="row">Apple</th><td data-name="Extra error">+48.70</td><td data-name="First win after removing">36 of 41</td></tr>
+<tr><th scope="row">Garmin</th><td data-name="Extra error">+77.71</td><td data-name="First win after removing">39 of 41</td></tr>
+<tr><th scope="row">Samsung</th><td data-name="Extra error">+80.61</td><td data-name="First win after removing">No win</td></tr>
+<tr><th scope="row">Fitbit</th><td data-name="Extra error">+14.83</td><td data-name="First win after removing">18 of 41</td></tr>
+</tbody></table>
+<div><p>What if we allow more exclusions in the second lab? Fitbit flips first. With 17 sessions removed, the correction still adds at least 1.50 kcal to mean error. At 18, a deliberately selected subset favours it by 0.62 kcal.</p>
+<p style="margin-top:12px">Each watch gets its own most favourable subset. This tests how fragile the result is, not how to select future users.</p>
+<p style="margin-top:12px"><a href="https://github.com/limingrui679-design/deficitlens-apple-watch/blob/main/transfer/frontier.md">Explore all exclusion thresholds ↗</a></p></div>
+</div></section>
 <section class="card" style="margin-top:20px" aria-labelledby="sensor-heading">
 <p class="kicker">Within one lab · 17 people · 811 windows</p>
 <h2 id="sensor-heading">Does a chest strap help when the watch misses readings?</h2>

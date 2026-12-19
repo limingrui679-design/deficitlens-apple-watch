@@ -2,6 +2,10 @@
 
 How closely do Apple Watch energy estimates track measured oxygen uptake? Compare watch readings and model corrections for people held out of training, across six recorded activities.
 
+**What happens on later dates?** For ten new participants at the same lab, the [window-close model](transfer/forward.md) cut average absolute error from 1.793 to 0.917 kcal/min. A lookup by activity reached 0.973. Leaving out one date could switch their order.
+
+In [Dublin](transfer/sources/calendar_replay.md), a separate test of whole-session energy favored keeping the Pixel Watch 3 reading. Daily recalibration increased error at all three starting points. [Compare the same eight runners across starting dates](https://limingrui679-design.github.io/deficitlens-apple-watch/transfer.html?testset=common_tail_mae#calendar).
+
 [**Explore activity and interval coverage**](https://limingrui679-design.github.io/deficitlens-apple-watch/) · [Verified report](artifacts/verified/report.html) · [Project guide](PROJECT_GUIDE.md)
 
 ![Raw-watch and held-out ensemble errors across six WEEE laboratory activities](showcase/activity-errors.png)

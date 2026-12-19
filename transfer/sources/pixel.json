@@ -1,0 +1,37 @@
+{
+  "doi": "10.1371/journal.pone.0356808",
+  "source": "https://raw.githubusercontent.com/rorylambe/googlepixelwatch-validation/f40a19c56166bec0b5f93c5d9cee96b64483f430/VO2max_EnergyExpenditure_data.csv",
+  "sha256": "36941fc5f630956e644fa80fe0d9907ded1880ddad9d2617af9481bbb440b864",
+  "enrolled": 34,
+  "pairs": 30,
+  "incomplete_energy_pairs": 4,
+  "session_totals": {
+    "bias_kcal": -8.433333,
+    "loa_lower_kcal": -72.750182,
+    "loa_upper_kcal": 55.883515,
+    "mae_kcal": 26.1,
+    "mape_pct": 15.016469
+  },
+  "leave_one_person_out_range": {
+    "bias_kcal": [
+      -10.586207,
+      -5.586207
+    ],
+    "loa_lower_kcal": [
+      -74.162054,
+      -63.178001
+    ],
+    "loa_upper_kcal": [
+      50.497005,
+      57.295486
+    ],
+    "mae_kcal": [
+      23.862069,
+      26.896552
+    ],
+    "mape_pct": [
+      13.831425,
+      15.46438
+    ]
+  }
+}

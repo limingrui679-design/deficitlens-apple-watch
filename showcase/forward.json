@@ -1,0 +1,287 @@
+{
+  "source_md5": "23e411c566f1c734e74e23fa76bd1ab0",
+  "timing": {
+    "seconds": 24275,
+    "windows": 811,
+    "after_sample": 3269,
+    "outside_seconds": 398,
+    "outside_windows": 136,
+    "recovered_by_fallback": 177,
+    "clocks": {
+      "retrospective": {
+        "available_seconds": 8447,
+        "empty_windows": 469
+      },
+      "close": {
+        "available_seconds": 8226,
+        "empty_windows": 501
+      },
+      "backward": {
+        "available_seconds": 7449,
+        "empty_windows": 501
+      }
+    }
+  },
+  "frozen": {
+    "train": [
+      {
+        "people": 7,
+        "windows": 362
+      },
+      {
+        "people": 7,
+        "windows": 362
+      },
+      {
+        "people": 7,
+        "windows": 362
+      },
+      {
+        "people": 7,
+        "windows": 362
+      }
+    ],
+    "test_days": 4,
+    "test_people": 10,
+    "test_windows": 449,
+    "person_mae": {
+      "raw": 1.792774,
+      "met": 6.613746,
+      "affine": 1.666524,
+      "activity_only": 0.972821,
+      "activity_affine": 1.083447,
+      "retrospective": 0.943114,
+      "retrospective_fill": 0.935576,
+      "close": 0.916522,
+      "close_fill": 0.908551,
+      "backward": 0.908554,
+      "backward_fill": 0.900145
+    },
+    "window_mae": {
+      "raw": 1.951868,
+      "met": 6.755783,
+      "affine": 1.755572,
+      "activity_only": 1.029935,
+      "activity_affine": 1.15764,
+      "retrospective": 0.992866,
+      "retrospective_fill": 0.984767,
+      "close": 0.965753,
+      "close_fill": 0.957408,
+      "backward": 0.964785,
+      "backward_fill": 0.956089
+    },
+    "contrasts": {
+      "close_minus_raw": {
+        "delta": -0.876252,
+        "better": 10,
+        "tied": 0,
+        "worse": 0,
+        "omit_one_scoring_date": [
+          -1.131004,
+          -0.656579
+        ]
+      },
+      "close_minus_affine": {
+        "delta": -0.750002,
+        "better": 10,
+        "tied": 0,
+        "worse": 0,
+        "omit_one_scoring_date": [
+          -0.85191,
+          -0.620887
+        ]
+      },
+      "close_minus_activity_only": {
+        "delta": -0.056299,
+        "better": 6,
+        "tied": 0,
+        "worse": 4,
+        "omit_one_scoring_date": [
+          -0.131514,
+          0.015279
+        ]
+      },
+      "close_minus_activity_affine": {
+        "delta": -0.166925,
+        "better": 8,
+        "tied": 0,
+        "worse": 2,
+        "omit_one_scoring_date": [
+          -0.257285,
+          -0.109832
+        ]
+      },
+      "close_minus_retrospective": {
+        "delta": -0.026592,
+        "better": 5,
+        "tied": 0,
+        "worse": 5,
+        "omit_one_scoring_date": [
+          -0.041336,
+          0.000916
+        ]
+      },
+      "close_fill_minus_close": {
+        "delta": -0.007971,
+        "better": 5,
+        "tied": 3,
+        "worse": 2,
+        "omit_one_scoring_date": [
+          -0.011357,
+          -3.5e-05
+        ]
+      },
+      "backward_minus_close": {
+        "delta": -0.007969,
+        "better": 6,
+        "tied": 0,
+        "worse": 4,
+        "omit_one_scoring_date": [
+          -0.01112,
+          -0.005318
+        ]
+      },
+      "backward_fill_minus_backward": {
+        "delta": -0.008408,
+        "better": 4,
+        "tied": 3,
+        "worse": 3,
+        "omit_one_scoring_date": [
+          -0.012239,
+          0.000265
+        ]
+      }
+    }
+  },
+  "expanding": {
+    "train": [
+      {
+        "people": 7,
+        "windows": 362
+      },
+      {
+        "people": 11,
+        "windows": 546
+      },
+      {
+        "people": 14,
+        "windows": 646
+      },
+      {
+        "people": 15,
+        "windows": 697
+      }
+    ],
+    "test_days": 4,
+    "test_people": 10,
+    "test_windows": 449,
+    "person_mae": {
+      "raw": 1.792774,
+      "met": 6.613746,
+      "affine": 1.708282,
+      "activity_only": 0.95492,
+      "activity_affine": 1.018007,
+      "retrospective": 0.985412,
+      "retrospective_fill": 0.976632,
+      "close": 0.943254,
+      "close_fill": 0.934333,
+      "backward": 0.942624,
+      "backward_fill": 0.932854
+    },
+    "window_mae": {
+      "raw": 1.951868,
+      "met": 6.755783,
+      "affine": 1.786621,
+      "activity_only": 1.010535,
+      "activity_affine": 1.096076,
+      "retrospective": 1.046102,
+      "retrospective_fill": 1.036704,
+      "close": 1.004746,
+      "close_fill": 0.995397,
+      "backward": 1.012423,
+      "backward_fill": 1.002173
+    },
+    "contrasts": {
+      "close_minus_raw": {
+        "delta": -0.849521,
+        "better": 10,
+        "tied": 0,
+        "worse": 0,
+        "omit_one_scoring_date": [
+          -1.085365,
+          -0.688061
+        ]
+      },
+      "close_minus_affine": {
+        "delta": -0.765029,
+        "better": 10,
+        "tied": 0,
+        "worse": 0,
+        "omit_one_scoring_date": [
+          -0.876955,
+          -0.704426
+        ]
+      },
+      "close_minus_activity_only": {
+        "delta": -0.011666,
+        "better": 6,
+        "tied": 0,
+        "worse": 4,
+        "omit_one_scoring_date": [
+          -0.102776,
+          0.07482
+        ]
+      },
+      "close_minus_activity_affine": {
+        "delta": -0.074753,
+        "better": 7,
+        "tied": 0,
+        "worse": 3,
+        "omit_one_scoring_date": [
+          -0.104149,
+          -0.025748
+        ]
+      },
+      "close_minus_retrospective": {
+        "delta": -0.042158,
+        "better": 8,
+        "tied": 0,
+        "worse": 2,
+        "omit_one_scoring_date": [
+          -0.050354,
+          -0.025028
+        ]
+      },
+      "close_fill_minus_close": {
+        "delta": -0.00892,
+        "better": 5,
+        "tied": 3,
+        "worse": 2,
+        "omit_one_scoring_date": [
+          -0.011357,
+          -0.001617
+        ]
+      },
+      "backward_minus_close": {
+        "delta": -0.000629,
+        "better": 3,
+        "tied": 0,
+        "worse": 7,
+        "omit_one_scoring_date": [
+          -0.006338,
+          0.006914
+        ]
+      },
+      "backward_fill_minus_backward": {
+        "delta": -0.00977,
+        "better": 4,
+        "tied": 3,
+        "worse": 3,
+        "omit_one_scoring_date": [
+          -0.012239,
+          -0.002005
+        ]
+      }
+    }
+  }
+}

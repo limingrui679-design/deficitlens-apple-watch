@@ -35,6 +35,9 @@ jobs:
       - run: cmp transfer/bath.json showcase/bath.json
       - run: cmp transfer/protocol.json showcase/protocol.json
       - run: cmp transfer/e4.json showcase/e4.json
+      - run: cmp transfer/forward.json showcase/forward.json
+      - run: cmp transfer/sources/calendar_replay.json showcase/calendar_replay.json
+      - run: python -m pytest -q transfer/sources/test_calendar_replay.py
       - run: python scripts/bout_totals.py
       - run: python -m ruff check .
       - run: python -m ruff format --check .

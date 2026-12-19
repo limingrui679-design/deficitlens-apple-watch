@@ -1,5 +1,9 @@
 # Can a watch correction travel between labs?
 
+[Later WEEE dates](forward.md) · Restrict heart rate readings at prediction time and score the next four recording dates against activity-only estimates.
+
+[Dublin treadmill replay](sources/calendar_replay.md) · Leave each new date intact when deciding whether to adjust the Pixel Watch 3. [Data compatibility across studies](sources/README.md)
+
 [Wrist sensor replay](e4.md) · Hold Apple energy fixed and change the availability of heart rate.
 
 [Workload check](protocol.md) · Does the ranking change when cyclists receive the same power setting?

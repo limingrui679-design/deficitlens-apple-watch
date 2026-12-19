@@ -5,7 +5,7 @@
 <body style="--ink:#006258;--zero:0.000000%">
 <header><strong>DeficitLens</strong><a href="./">← Overview</a></header>
 <main><div class="hero"><div><p class="kicker">2 laboratories · 4 watch brands · 41 matched sessions</p><h1>Can a watch correction travel between labs?</h1></div><p>The frozen cycling correction increases error for all four watches. With ten local reference sessions, a selector avoids that correction in all 300 splits per device. The local median alone still performs best on average.</p></div>
-<nav class="links" aria-label="Explore the evidence"><a href="#ordering">Rank riders</a><a href="#bath">Repeat at Bath</a><a href="#protocol">Compare equal workloads</a><a href="#wrist">Swap heart rate sensors</a></nav>
+<nav class="links" aria-label="Explore the evidence"><a href="#ordering">Rank riders</a><a href="#bath">Repeat at Bath</a><a href="#protocol">Compare equal workloads</a><a href="#wrist">Swap heart rate sensors</a><a href="#forward">Test later dates</a><a href="#calendar">Run in Dublin</a></nav>
 <section class="card" aria-labelledby="comparison"><div class="meta"><h2 id="comparison">Mean error on held-out sessions</h2>
 <label for="view">Compare<select id="view"><option value="v1">Apple · 10 labels</option><option value="v2">Garmin · 10 labels</option><option value="v3">Samsung · 10 labels</option><option value="v4">Fitbit · 10 labels</option><option value="v5">Apple · 5 labels</option><option value="v6">Garmin · 5 labels</option><option value="v7">Samsung · 5 labels</option><option value="v8">Fitbit · 5 labels</option><option value="v9">Apple · 20 labels</option><option value="v10">Garmin · 20 labels</option><option value="v11">Samsung · 20 labels</option><option value="v12">Fitbit · 20 labels</option><option value="v13">Apple · frozen</option><option value="v14">Garmin · frozen</option><option value="v15">Samsung · frozen</option><option value="v16">Fitbit · frozen</option></select></label></div>
 <span id="status" role="status" style="position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden"></span>
@@ -181,6 +181,30 @@
   <p class="rank-note">Every person gets equal weight. “Same seconds” keeps the original missingness pattern. “Fill gaps” keeps Apple readings wherever available. With complete Apple coverage, switching to E4 increased error. The groups differ in activity mix.</p>
   <nav class="links" aria-label="Heart rate evidence"><a href="e4.json" download>Sensor results (JSON)</a><a href="https://github.com/limingrui679-design/deficitlens-apple-watch/blob/main/transfer/e4.md">Paired intervals and protocol ↗</a><a href="https://doi.org/10.5281/zenodo.6420886">WEEE data ↗</a></nav>
 </section>
+<section id="forward" class="card experiment" aria-labelledby="forward-title">
+  <p class="kicker">WEEE · 4 later dates · 10 new participants</p>
+  <h2 id="forward-title">Can the model beat a lookup by activity?</h2>
+  <p>Train on the first three dates and predict 449 later windows. At each 30-second cutoff, the model can use heart rate readings timestamped before the window ends. A simple alternative looks up the typical energy rate for the activity, without any watch data.</p>
+  <label for="schedule">Training schedule<select id="schedule" disabled><option value="frozen">First three dates only</option><option value="expanding">Add earlier dates daily</option></select></label>
+  <figure><figcaption>Average participant error · kcal/min · lower is better</figcaption><div id="forward-bars"></div></figure>
+  <div class="finding" role="status"><strong id="forward-size">The first fit uses 7 people and 362 windows.</strong><p id="forward-note">Omitting one test date can reverse the comparison with the activity median.</p></div>
+  <p class="rank-note">The original nearest-reading analysis could draw on readings beyond 136 window boundaries. The cutoff here prevents that. The last two rows further require a prior or current reading at each second. E4 fills gaps only. Daily refits assume earlier reference labels are already available.</p>
+  <nav class="links" aria-label="Forward validation"><a href="forward.json" download>All timing rules (JSON)</a><a href="https://github.com/limingrui679-design/deficitlens-apple-watch/blob/main/transfer/forward.md">Timing audit and code ↗</a></nav>
+</section>
+<section id="calendar" class="card experiment" aria-labelledby="calendar-title">
+  <p class="kicker">Dublin · Pixel Watch 3 · 19 dates in 2025</p>
+  <h2 id="calendar-title">Does recalibrating each day help the next runners?</h2>
+  <p>Thirty runners had both watch and lab totals. Choose a correction using earlier sessions, then keep that choice or select again at the start of each test date. The unadjusted watch ties or beats both strategies at every starting point.</p>
+  <fieldset><legend>Set the comparison</legend>
+    <label for="minimum">Minimum labels<select id="minimum" disabled><option value="5">5 sessions</option><option value="10">10 sessions</option><option value="20">20 sessions</option></select></label>
+    <label for="testset">Score on<select id="testset" disabled><option value="mae">All later runners</option><option value="common_tail_mae">Same last 8 runners</option><option value="day_weighted">Equal weight per day</option></select></label>
+  </fieldset>
+  <figure><figcaption>Mean absolute error · kcal per treadmill session · lower is better</figcaption><div id="calendar-bars"></div></figure>
+  <div class="finding" role="status"><strong id="calendar-size">Five initial labels led to a constant prediction.</strong><p id="calendar-note">Daily updates reduced its error but still trailed the watch.</p></div>
+  <p class="rank-note">We keep each day intact, so a minimum of 20 includes 22 people. Compare the last eight runners to hold the test group fixed. This tests the session-level choice of correction. The Dublin study reports total energy, so it cannot validate the 30-second active energy model.</p>
+  <nav class="links" aria-label="Dublin evidence"><a href="calendar_replay.json" download>Calendar results (JSON)</a><a href="https://github.com/limingrui679-design/deficitlens-apple-watch/blob/main/transfer/sources/calendar_replay.md">Selection and sensitivity ↗</a><a href="https://doi.org/10.1371/journal.pone.0356808">Dublin study ↗</a></nav>
+</section>
+<script defer src="forward.js"></script>
 <script defer src="protocol.js"></script>
 <script defer src="wrist.js"></script>
 <script defer src="ordering.js"></script>

@@ -1,5 +1,7 @@
 # Methodology
 
+The original participant holdout reconstructs heart rate offline using the nearest reading within 15 seconds. For use at the end of a window, see the [time-ordered replay](../transfer/forward.md). It restricts readings by timestamp, trains on earlier dates and adds an activity-only benchmark. The [Dublin study](../transfer/sources/calendar_replay.md) tests a separate decision about session totals.
+
 ## Estimand
 
 The primary estimand is the error of an Apple Watch-informed estimate of **active energy rate**

@@ -1,5 +1,7 @@
 # Can a watch correction travel between labs?
 
+[Outdoor follow-up](outdoors.md) · 26 riders with both watches · What can be learned from published errors without knowing their direction?
+
 2 laboratories · 4 watch brands · 41 matched sessions
 
 The frozen cycling correction increases error for all four watches. With ten local reference sessions, a selector avoids that correction in all 300 splits per device. The local median alone still performs best on average.

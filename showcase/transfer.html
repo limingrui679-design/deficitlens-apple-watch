@@ -75,6 +75,21 @@
 <p style="margin-top:12px">Each watch gets its own most favourable subset. This tests how fragile the result is, not how to select future users.</p>
 <p style="margin-top:12px"><a href="https://github.com/limingrui679-design/deficitlens-apple-watch/blob/main/transfer/frontier.md">Explore all exclusion thresholds ↗</a></p></div>
 </div></section>
+<section class="card" style="margin-top:20px" aria-labelledby="outdoors">
+<p class="kicker">Outdoor cycling · 26 riders with both watches</p>
+<h2 id="outdoors">Could unknown error directions change the decision?</h2>
+<p class="hint">Keep the raw readings. The outdoor data show how far each estimate was off but omit the direction. Even the most favourable directions leave the original multiplier worse on average for both watches.</p>
+<div class="split">
+<table><caption>Mean absolute percentage error · lower is better</caption>
+<thead><tr><th scope="col">Watch</th><th scope="col">Raw</th><th scope="col">Possible after scaling</th></tr></thead>
+<tbody>
+<tr><th scope="row">Apple</th><td data-name="Raw">35.33%</td><td data-name="Possible after scaling">182.88–475.97%</td></tr>
+<tr><th scope="row">Fitbit</th><td data-name="Raw">47.86%</td><td data-name="Possible after scaling">139.76–529.29%</td></tr>
+</tbody></table>
+<div><p>The ranges describe what the reported errors allow. At a fixed multiplier of 4.256, at least 23 Apple and 18 Fitbit readings would get worse.</p>
+<p style="margin-top:12px">Refitting after excluding six of the original 16 people makes the Fitbit result uncertain. Apple reaches that point at seven.</p>
+<p style="margin-top:12px"><a href="https://github.com/limingrui679-design/deficitlens-apple-watch/blob/main/transfer/outdoors.md">Check the calculation and missing rides ↗</a></p></div>
+</div></section>
 <section class="card" style="margin-top:20px" aria-labelledby="sensor-heading">
 <p class="kicker">Within one lab · 17 people · 811 windows</p>
 <h2 id="sensor-heading">Does a chest strap help when the watch misses readings?</h2>

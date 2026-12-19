@@ -34,4 +34,6 @@ jobs:
           export DEFICITLENS_PAIRED_WORKBOOK="$RUNNER_TEMP/paee.xlsx"
           python transfer/replay.py --check
           python -m transfer.frontier --check
+          curl --retry 3 -fsSL https://codeload.github.com/Harvard-Slade-Lab/Activity-specific-tracking-estimates-energy-expenditure-with-best-performance-outdoors/zip/90e00c2bcc1660ab7d608d70e5dbc56dfe04b810 -o "$RUNNER_TEMP/outdoor.zip"
+          python -m transfer.outdoors "$RUNNER_TEMP/outdoor.zip" --check
           python -m pytest -q tests/test_device_switch.py tests/test_transfer_frontier.py

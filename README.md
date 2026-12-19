@@ -18,6 +18,8 @@ The frozen cycling correction increases error for all four watches. With ten loc
 
 **[How many exclusions would reverse that result?](transfer/frontier.md)** Even refitting on the most favourable 8 or more of 16 source participants and scoring on the most favourable 31 or more of 41 external sessions, the correction adds at least 48.70 kcal of mean absolute error on Apple. Fitbit is the first watch for which a reversal becomes possible, after excluding 18 external sessions.
 
+**[Would the calibration travel outdoors?](transfer/outdoors.md)** The outdoor study releases percentage errors without their signs. Even the most favourable directions leave the fixed correction worse on both devices across 26 paired rides. The conclusion becomes uncertain after refitting on selected source subsets.
+
 ## What changes when only the heart-rate sensor changes?
 
 Using the same Apple-trained models on 17 held-out participants, substituting Zephyr chest readings reduced person-weighted error from 1.032 to 0.981 kcal/min. When both inputs covered the same seconds, Zephyr's error rose to 1.037. [See how Wahoo compared across six activities](transfer/sensors.md) · [Replay the paired test](transfer/sensors.py)

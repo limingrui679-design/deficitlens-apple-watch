@@ -1,0 +1,79 @@
+{
+  "outdoor_commit": "90e00c2bcc1660ab7d608d70e5dbc56dfe04b810",
+  "ordered_payloads_sha256": "af81fa7be12fccd2a194c707d6aa9895fcd4ce9576946a95a09c7036808edcf1",
+  "weee_sha256": "e5fa5c9014cd59eed859a47b63cd9a856a617f5ae8060f47a60c5cdfcece9cd1",
+  "paee_sha256": "7a9efa3df497f49d2fbace434f0e2a4987b61208933465de03560f255970a717",
+  "devices": {
+    "Apple": {
+      "paired_min_delta_by_source_exclusions_0_to_8": [
+        147.54706,
+        127.80208,
+        115.74074,
+        104.76708,
+        69.09628,
+        44.51162,
+        12.13003,
+        -7.28876,
+        -11.94942
+      ],
+      "available": 26,
+      "paired_raw": 35.32742,
+      "paired_bounds": [
+        182.87708,
+        475.97303
+      ],
+      "paired_min_delta_pp": 147.54706,
+      "all_available_min_delta_pp": 147.54706,
+      "all_30_min_delta_pp": 117.67352,
+      "paired_best_refit_floor_pp": -11.94942,
+      "individual_raw_wins_guaranteed": 23,
+      "prior_lab_unmask": {
+        "n": 52,
+        "lower_actual_upper": [
+          186.82914,
+          430.83793,
+          477.74561
+        ]
+      }
+    },
+    "Fitbit": {
+      "paired_min_delta_by_source_exclusions_0_to_8": [
+        91.89767,
+        78.55463,
+        70.40645,
+        62.99305,
+        38.89521,
+        21.64454,
+        -0.93742,
+        -9.89462,
+        -10.95326
+      ],
+      "available": 29,
+      "paired_raw": 47.85531,
+      "paired_bounds": [
+        139.75537,
+        529.29351
+      ],
+      "paired_min_delta_pp": 91.89767,
+      "all_available_min_delta_pp": 83.63856,
+      "all_30_min_delta_pp": 78.30045,
+      "paired_best_refit_floor_pp": -10.95326,
+      "individual_raw_wins_guaranteed": 18,
+      "prior_lab_unmask": {
+        "n": 44,
+        "lower_actual_upper": [
+          207.32988,
+          348.17213,
+          460.38625
+        ]
+      }
+    }
+  },
+  "input_participants": 30,
+  "cycling_rows": 29,
+  "paired": 26,
+  "multiplier": 4.25614422,
+  "distinct_source_refits": 53,
+  "source_min_retained": 8,
+  "units": "MAPE in percent, differences in percentage points"
+}

@@ -1,11 +1,11 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Can a watch correction travel between labs? · DeficitLens</title><meta name="description" content="The frozen cycling correction increases error for all four watches. With ten local reference sessions, a selector avoids that correction in all 300 splits per device. The local median alone still performs best on average.">
-<link rel="stylesheet" href="transfer.css"><script defer src="transfer.js"></script><link rel="stylesheet" href="envelope.css"><script type="module" src="envelope.mjs"></script></head>
+<link rel="stylesheet" href="transfer.css"><script defer src="transfer.js"></script><link rel="stylesheet" href="envelope.css"><script type="module" src="envelope.mjs"></script><script type="module" src="signal-value.mjs"></script></head>
 <body style="--ink:#006258;--zero:0.000000%">
 <header><strong>DeficitLens</strong><a href="./">← Overview</a></header>
 <main><div class="hero"><div><p class="kicker">2 laboratories · 4 watch brands · 41 matched sessions</p><h1>Can a watch correction travel between labs?</h1></div><p>The frozen cycling correction increases error for all four watches. With ten local reference sessions, a selector avoids that correction in all 300 splits per device. The local median alone still performs best on average.</p></div>
-<nav class="links" aria-label="Explore the evidence"><a href="#north">Test another lab</a><a href="#ordering">Rank riders</a><a href="#bath">Repeat at Bath</a><a href="#protocol">Compare equal workloads</a><a href="#wrist">Swap heart rate sensors</a><a href="#forward">Test later dates</a><a href="#calendar">Run in Dublin</a><a href="#slade">Compare watch settings</a><a href="#minute">Swap watch inputs</a><a href="#envelope">Bound 30-second errors</a></nav>
+<nav class="links" aria-label="Explore the evidence"><a href="#signals">Separate watch data from personal traits</a><a href="#north">Test another lab</a><a href="#ordering">Rank riders</a><a href="#bath">Repeat at Bath</a><a href="#protocol">Compare equal workloads</a><a href="#wrist">Swap heart rate sensors</a><a href="#forward">Test later dates</a><a href="#calendar">Run in Dublin</a><a href="#slade">Compare watch settings</a><a href="#minute">Swap watch inputs</a><a href="#envelope">Bound 30-second errors</a></nav>
 <section class="card" aria-labelledby="comparison"><div class="meta"><h2 id="comparison">Mean error on held-out sessions</h2>
 <label for="view">Compare<select id="view"><option value="v1">Apple · 10 labels</option><option value="v2">Garmin · 10 labels</option><option value="v3">Samsung · 10 labels</option><option value="v4">Fitbit · 10 labels</option><option value="v5">Apple · 5 labels</option><option value="v6">Garmin · 5 labels</option><option value="v7">Samsung · 5 labels</option><option value="v8">Fitbit · 5 labels</option><option value="v9">Apple · 20 labels</option><option value="v10">Garmin · 20 labels</option><option value="v11">Samsung · 20 labels</option><option value="v12">Fitbit · 20 labels</option><option value="v13">Apple · frozen</option><option value="v14">Garmin · frozen</option><option value="v15">Samsung · frozen</option><option value="v16">Fitbit · frozen</option></select></label></div>
 <span id="status" role="status" style="position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden"></span>
@@ -219,6 +219,43 @@
   <div class="finding" role="status"><strong id="slade-size">14 of 24 people had less error with the activity selected.</strong><p id="slade-note">For the 25% cycling scenario, the average error increased by 8.36 W.</p></div>
   <p class="rank-note">The scenarios reweight measured walking and cycling trials for the same 24 people. Each person gets equal weight. The two watches also differed in wrist and update rate. The comparison captures all three differences.</p>
   <nav class="links" aria-label="Stanford evidence"><a href="slade.json" download>Paired results (JSON)</a><a href="https://github.com/limingrui679-design/deficitlens-apple-watch/blob/main/transfer/slade.md">Reproduce this analysis ↗</a><a href="https://doi.org/10.1038/s41467-021-24173-x">Stanford study ↗</a></nav>
+</section>
+<section id="signals" class="card experiment" aria-labelledby="signal-title">
+  <p class="kicker">Matched models · 30-second windows</p>
+  <h2 id="signal-title">How much does the device add?</h2>
+  <p>Weight and resting energy already enter the lab calculation. Train a model on physical traits and activity alone. Then add device data in stages, keeping the training procedure fixed.</p>
+  <fieldset><legend>Compare models on the same people</legend>
+    <label for="signalPanel">Evaluation<select id="signalPanel" disabled>
+      <option value="heldout">Apple · Held-out people</option>
+      <option value="later">Apple · Later dates</option>
+      <optgroup label="One waist sensor, two formulas">
+        <option value="freedson">Freedson · Waist</option><option value="vm3">VM3 · Waist</option>
+      </optgroup>
+    </select></label>
+    <label for="signalGroup">Activity<select id="signalGroup" disabled><option value="all">All activities</option></select></label>
+    <label for="signalRef">Full model compared with<select id="signalRef" disabled><option value="profile">Profile + activity</option></select></label>
+  </fieldset>
+  <p class="rank-note" id="signal-scope">WEEE · 17 people · 811 windows. One person held out per fit.</p>
+  <figure><figcaption>Mean absolute error · Active kcal/min · Equal weight per person · Lower is better</figcaption>
+    <div id="signal-bars">Profile and activity 1.058 · Full model 1.032</div>
+  </figure>
+  <div class="finding" role="status" aria-atomic="true">
+    <strong id="signal-result">The full model lowered error for 11 of 17 people.</strong>
+    <p id="signal-range">On running windows alone, the average error rose from 1.712 to 1.736 kcal/min.</p>
+  </div>
+  <p class="rank-note" id="signal-context">Freedson and VM3 convert counts from the same waist sensor into energy. Both use a model trained on Apple data.</p>
+  <details><summary>What stays fixed?</summary>
+    <p>Each model uses the same people, three learning algorithms, grouped validation folds and seeds. We refit the models with eight, ten, eleven or sixteen inputs. Every input set includes the activity family and a physical profile, including estimated resting energy.</p>
+    <p>Coverage records how much energy and heart rate data are available. The next step adds the energy rate. The full model adds five heart rate summaries. The activity median and raw device estimate provide two simpler benchmarks.</p>
+    <p>Shuffling moves all device fields together within a person and activity. The expected error averages over every possible pairing, including the original one. Within-stage shuffling also preserves exercise intensity or posture. Both are timing checks on recorded data.</p>
+    <p>Omission ranges use fixed predictions. Small changes can switch sign when one participant or date is removed. These comparisons describe predictive performance on the recorded groups.</p>
+  </details>
+  <nav class="links" aria-label="Matched model evidence">
+    <a href="signal-value.json" download>All comparisons (JSON)</a>
+    <a href="https://github.com/limingrui679-design/deficitlens-apple-watch/blob/main/transfer/signal_value.md">Methods and results ↗</a>
+    <a href="https://github.com/limingrui679-design/deficitlens-apple-watch/blob/main/transfer/signal_value.py">Replay code ↗</a>
+    <a href="#north">Inspect waist measurements ↓</a>
+  </nav>
 </section>
 <section id="north" class="card experiment" aria-labelledby="north-title">
   <p class="kicker">Northwestern · Independent 30-second measurements</p>

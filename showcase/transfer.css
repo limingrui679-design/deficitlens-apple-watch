@@ -91,3 +91,18 @@ tr{margin-bottom:10px}
 aside{padding:12px}
 }
 @media print{body{background:white}.hero,.split{display:block}.links,select,label{display:none}tr,.line{break-inside:avoid}.track{print-color-adjust:exact}}
+
+/* Full and selected models keep text and stroke distinctions at small widths. */
+#signals .line { padding: 3px 8px; border-left: 3px solid transparent; }
+#signals .line i { left: 0; background: #657984; }
+#signals .signal-full, #signals .signal-selected { font-weight: 700; }
+#signals .signal-full { background: #eaf3f0; border-color: #006258; }
+#signals .signal-full i { background: #006258; }
+#signals .signal-selected { background: #f9f1e7; border-color: #944311; }
+#signals .signal-selected i { background: repeating-linear-gradient(115deg,#81421a,#81421a 5px,#ba7346 5px,#ba7346 8px); }
+#signals .line[data-key="median"], #signals .line[data-key="shuffle"] { margin-top: 12px; }
+#signals .finding { font-variant-numeric: tabular-nums; }
+#signals label { display: grid; grid-template-columns: minmax(0,1fr); gap: 5px; min-width: 0; }
+#signals select { width: 100%; min-width: 0; max-width: 100%; }
+#signals fieldset { gap: 10px 22px; }
+#signals label { flex: 1 1 235px; }

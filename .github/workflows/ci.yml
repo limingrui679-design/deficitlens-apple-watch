@@ -41,6 +41,9 @@ jobs:
       - run: cmp transfer/split_envelope.json showcase/split-envelope.json
       - run: python -m pytest -q transfer/test_split_envelope.py
       - run: node --test tests/split-envelope.test.mjs
+      - run: cmp transfer/signal_value.json showcase/signal-value.json
+      - run: python -m pytest -q transfer/test_signal_value.py
+      - run: node --test tests/signal-value.test.mjs
       - run: cmp transfer/northwestern.json showcase/northwestern.json
       - run: python -m pytest -q transfer/test_northwestern.py
       - run: cmp transfer/sources/calendar_replay.json showcase/calendar_replay.json

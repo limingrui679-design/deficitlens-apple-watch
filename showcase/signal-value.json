@@ -1,0 +1,1330 @@
+{
+  "unit": "kcal/min",
+  "window_seconds": 30,
+  "sources": {
+    "weee": "44eb24c2b65523dfc9fd1fd59feefc89277a37ee5a88652c52f8dff22cd4a401",
+    "northwestern": "742e6ed5233e093f7c7bc1b7787b640849af1681ecd6ee4df209d37a5b5ae247"
+  },
+  "recipe": {
+    "models": [
+      "ridge",
+      "extra_trees",
+      "histogram_gradient_boosting"
+    ],
+    "group_folds": 4,
+    "seed": 20260820,
+    "inputs": {
+      "profile": [
+        "weight_kg",
+        "height_cm",
+        "age_years",
+        "bmi",
+        "body_fat_pct",
+        "mifflin_rmr_kcal_day",
+        "sex",
+        "activity_family"
+      ],
+      "coverage": [
+        "apple_energy_observed_fraction",
+        "apple_hr_missing_fraction",
+        "weight_kg",
+        "height_cm",
+        "age_years",
+        "bmi",
+        "body_fat_pct",
+        "mifflin_rmr_kcal_day",
+        "sex",
+        "activity_family"
+      ],
+      "energy": [
+        "apple_active_kcal_min",
+        "apple_energy_observed_fraction",
+        "apple_hr_missing_fraction",
+        "weight_kg",
+        "height_cm",
+        "age_years",
+        "bmi",
+        "body_fat_pct",
+        "mifflin_rmr_kcal_day",
+        "sex",
+        "activity_family"
+      ],
+      "full": [
+        "apple_active_kcal_min",
+        "apple_energy_observed_fraction",
+        "apple_hr_mean",
+        "apple_hr_sd",
+        "apple_hr_range",
+        "apple_hr_slope",
+        "apple_hr_mean_fraction_hrmax",
+        "apple_hr_missing_fraction",
+        "weight_kg",
+        "height_cm",
+        "age_years",
+        "bmi",
+        "body_fat_pct",
+        "mifflin_rmr_kcal_day",
+        "sex",
+        "activity_family"
+      ]
+    }
+  },
+  "panels": {
+    "freedson": {
+      "rest": {
+        "people": 21,
+        "windows": 2154,
+        "mae": {
+          "raw": 0.625277,
+          "median": 0.610118,
+          "profile": 0.628417,
+          "coverage": 0.499404,
+          "energy": 0.54631,
+          "full": 0.609067,
+          "shuffle": 0.609386
+        },
+        "per_window_mae": {
+          "raw": 0.619635,
+          "median": 0.605823,
+          "profile": 0.622235,
+          "coverage": 0.495084,
+          "energy": 0.541526,
+          "full": 0.602477,
+          "shuffle": 0.602831
+        },
+        "full_minus": {
+          "raw": {
+            "difference": -0.01621,
+            "wins": 14,
+            "ties": 0,
+            "omit_person": [
+              -0.021967,
+              -0.009556
+            ]
+          },
+          "median": {
+            "difference": -0.001051,
+            "wins": 6,
+            "ties": 0,
+            "omit_person": [
+              -0.002844,
+              0.005731
+            ]
+          },
+          "profile": {
+            "difference": -0.01935,
+            "wins": 20,
+            "ties": 1,
+            "omit_person": [
+              -0.020318,
+              -0.016449
+            ]
+          },
+          "coverage": {
+            "difference": 0.109663,
+            "wins": 1,
+            "ties": 0,
+            "omit_person": [
+              0.105366,
+              0.115342
+            ]
+          },
+          "energy": {
+            "difference": 0.062757,
+            "wins": 1,
+            "ties": 0,
+            "omit_person": [
+              0.059863,
+              0.06916
+            ]
+          },
+          "shuffle": {
+            "difference": -0.000319,
+            "wins": 13,
+            "ties": 8,
+            "omit_person": [
+              -0.000335,
+              -0.00021
+            ]
+          }
+        }
+      },
+      "running": {
+        "people": 15,
+        "windows": 130,
+        "mae": {
+          "raw": 2.608514,
+          "median": 2.619757,
+          "profile": 3.477019,
+          "coverage": 3.484518,
+          "energy": 2.386124,
+          "full": 2.432748,
+          "shuffle": 2.545593
+        },
+        "per_window_mae": {
+          "raw": 2.612733,
+          "median": 2.520541,
+          "profile": 3.418397,
+          "coverage": 3.446473,
+          "energy": 2.3489,
+          "full": 2.416744,
+          "shuffle": 2.510478
+        },
+        "full_minus": {
+          "raw": {
+            "difference": -0.175766,
+            "wins": 8,
+            "ties": 0,
+            "omit_person": [
+              -0.466966,
+              0.04302
+            ]
+          },
+          "median": {
+            "difference": -0.187009,
+            "wins": 10,
+            "ties": 0,
+            "omit_person": [
+              -0.307437,
+              -0.129808
+            ]
+          },
+          "profile": {
+            "difference": -1.044272,
+            "wins": 13,
+            "ties": 0,
+            "omit_person": [
+              -1.151568,
+              -0.943722
+            ]
+          },
+          "coverage": {
+            "difference": -1.05177,
+            "wins": 13,
+            "ties": 0,
+            "omit_person": [
+              -1.151022,
+              -0.948306
+            ]
+          },
+          "energy": {
+            "difference": 0.046623,
+            "wins": 5,
+            "ties": 0,
+            "omit_person": [
+              0.028654,
+              0.088871
+            ]
+          },
+          "shuffle": {
+            "difference": -0.112845,
+            "wins": 11,
+            "ties": 1,
+            "omit_person": [
+              -0.127699,
+              -0.094306
+            ]
+          }
+        }
+      }
+    },
+    "vm3": {
+      "rest": {
+        "people": 21,
+        "windows": 2154,
+        "mae": {
+          "raw": 0.610194,
+          "median": 0.610118,
+          "profile": 0.628417,
+          "coverage": 0.499404,
+          "energy": 0.546432,
+          "full": 0.606482,
+          "shuffle": 0.606919
+        },
+        "per_window_mae": {
+          "raw": 0.605359,
+          "median": 0.605823,
+          "profile": 0.622235,
+          "coverage": 0.495084,
+          "energy": 0.54172,
+          "full": 0.60003,
+          "shuffle": 0.600482
+        },
+        "full_minus": {
+          "raw": {
+            "difference": -0.003711,
+            "wins": 9,
+            "ties": 0,
+            "omit_person": [
+              -0.008535,
+              0.003225
+            ]
+          },
+          "median": {
+            "difference": -0.003636,
+            "wins": 7,
+            "ties": 0,
+            "omit_person": [
+              -0.00553,
+              0.003033
+            ]
+          },
+          "profile": {
+            "difference": -0.021935,
+            "wins": 20,
+            "ties": 1,
+            "omit_person": [
+              -0.023032,
+              -0.019146
+            ]
+          },
+          "coverage": {
+            "difference": 0.107079,
+            "wins": 1,
+            "ties": 0,
+            "omit_person": [
+              0.102719,
+              0.112628
+            ]
+          },
+          "energy": {
+            "difference": 0.06005,
+            "wins": 1,
+            "ties": 0,
+            "omit_person": [
+              0.057101,
+              0.066211
+            ]
+          },
+          "shuffle": {
+            "difference": -0.000437,
+            "wins": 14,
+            "ties": 6,
+            "omit_person": [
+              -0.000484,
+              -0.000336
+            ]
+          }
+        }
+      },
+      "running": {
+        "people": 15,
+        "windows": 130,
+        "mae": {
+          "raw": 2.135614,
+          "median": 2.619757,
+          "profile": 3.477019,
+          "coverage": 3.484518,
+          "energy": 2.533068,
+          "full": 2.51091,
+          "shuffle": 2.564499
+        },
+        "per_window_mae": {
+          "raw": 2.105271,
+          "median": 2.520541,
+          "profile": 3.418397,
+          "coverage": 3.446473,
+          "energy": 2.500217,
+          "full": 2.495588,
+          "shuffle": 2.529927
+        },
+        "full_minus": {
+          "raw": {
+            "difference": 0.375296,
+            "wins": 5,
+            "ties": 0,
+            "omit_person": [
+              0.123727,
+              0.603837
+            ]
+          },
+          "median": {
+            "difference": -0.108847,
+            "wins": 9,
+            "ties": 0,
+            "omit_person": [
+              -0.213153,
+              -0.040327
+            ]
+          },
+          "profile": {
+            "difference": -0.966109,
+            "wins": 13,
+            "ties": 0,
+            "omit_person": [
+              -1.067695,
+              -0.861445
+            ]
+          },
+          "coverage": {
+            "difference": -0.973608,
+            "wins": 13,
+            "ties": 0,
+            "omit_person": [
+              -1.091075,
+              -0.86603
+            ]
+          },
+          "energy": {
+            "difference": -0.022158,
+            "wins": 6,
+            "ties": 0,
+            "omit_person": [
+              -0.045981,
+              0.01717
+            ]
+          },
+          "shuffle": {
+            "difference": -0.053589,
+            "wins": 9,
+            "ties": 1,
+            "omit_person": [
+              -0.062351,
+              -0.021716
+            ]
+          }
+        }
+      }
+    },
+    "later": {
+      "all": {
+        "people": 10,
+        "windows": 449,
+        "mae": {
+          "raw": 1.792774,
+          "median": 0.972821,
+          "profile": 0.99575,
+          "coverage": 0.972846,
+          "energy": 0.943235,
+          "full": 0.916522,
+          "shuffle": 0.93963,
+          "stage_shuffle": 0.924065
+        },
+        "per_window_mae": {
+          "raw": 1.951868,
+          "median": 1.029935,
+          "profile": 1.022158,
+          "coverage": 1.013203,
+          "energy": 1.001,
+          "full": 0.965753,
+          "shuffle": 0.988596,
+          "stage_shuffle": 0.97212
+        },
+        "full_minus": {
+          "raw": {
+            "difference": -0.876252,
+            "wins": 10,
+            "ties": 0,
+            "omit_person": [
+              -0.968665,
+              -0.73285
+            ],
+            "omit_day": [
+              -1.131004,
+              -0.656579
+            ]
+          },
+          "median": {
+            "difference": -0.056299,
+            "wins": 6,
+            "ties": 0,
+            "omit_person": [
+              -0.105878,
+              0.015279
+            ],
+            "omit_day": [
+              -0.131514,
+              0.015279
+            ]
+          },
+          "profile": {
+            "difference": -0.079228,
+            "wins": 5,
+            "ties": 0,
+            "omit_person": [
+              -0.098622,
+              -0.000903
+            ],
+            "omit_day": [
+              -0.113966,
+              -0.004457
+            ]
+          },
+          "coverage": {
+            "difference": -0.056324,
+            "wins": 5,
+            "ties": 0,
+            "omit_person": [
+              -0.071369,
+              -0.009326
+            ],
+            "omit_day": [
+              -0.079647,
+              -0.016619
+            ]
+          },
+          "energy": {
+            "difference": -0.026712,
+            "wins": 6,
+            "ties": 0,
+            "omit_person": [
+              -0.03997,
+              -0.01161
+            ],
+            "omit_day": [
+              -0.032741,
+              -0.020268
+            ]
+          },
+          "shuffle": {
+            "difference": -0.023108,
+            "wins": 8,
+            "ties": 0,
+            "omit_person": [
+              -0.026674,
+              -0.015331
+            ],
+            "omit_day": [
+              -0.03147,
+              -0.018724
+            ]
+          },
+          "stage_shuffle": {
+            "difference": -0.007542,
+            "wins": 7,
+            "ties": 0,
+            "omit_person": [
+              -0.008738,
+              -0.005484
+            ],
+            "omit_day": [
+              -0.008697,
+              -0.005522
+            ]
+          }
+        }
+      },
+      "cycling": {
+        "people": 9,
+        "windows": 175,
+        "mae": {
+          "raw": 2.500695,
+          "median": 1.761346,
+          "profile": 1.712066,
+          "coverage": 1.674666,
+          "energy": 1.678056,
+          "full": 1.661573,
+          "shuffle": 1.697662,
+          "stage_shuffle": 1.668245
+        },
+        "per_window_mae": {
+          "raw": 2.505118,
+          "median": 1.739604,
+          "profile": 1.6904,
+          "coverage": 1.654858,
+          "energy": 1.658988,
+          "full": 1.642096,
+          "shuffle": 1.675579,
+          "stage_shuffle": 1.648089
+        },
+        "full_minus": {
+          "raw": {
+            "difference": -0.839122,
+            "wins": 8,
+            "ties": 0,
+            "omit_person": [
+              -1.037361,
+              -0.719533
+            ],
+            "omit_day": [
+              -0.929009,
+              -0.67562
+            ]
+          },
+          "median": {
+            "difference": -0.099773,
+            "wins": 7,
+            "ties": 0,
+            "omit_person": [
+              -0.172632,
+              -0.053694
+            ],
+            "omit_day": [
+              -0.17543,
+              -0.053694
+            ]
+          },
+          "profile": {
+            "difference": -0.050493,
+            "wins": 6,
+            "ties": 0,
+            "omit_person": [
+              -0.06919,
+              -0.020484
+            ],
+            "omit_day": [
+              -0.074649,
+              -0.022427
+            ]
+          },
+          "coverage": {
+            "difference": -0.013093,
+            "wins": 6,
+            "ties": 0,
+            "omit_person": [
+              -0.02654,
+              0.008532
+            ],
+            "omit_day": [
+              -0.025907,
+              0.003508
+            ]
+          },
+          "energy": {
+            "difference": -0.016483,
+            "wins": 5,
+            "ties": 0,
+            "omit_person": [
+              -0.032905,
+              0.003317
+            ],
+            "omit_day": [
+              -0.050175,
+              0.001359
+            ]
+          },
+          "shuffle": {
+            "difference": -0.036089,
+            "wins": 6,
+            "ties": 1,
+            "omit_person": [
+              -0.04178,
+              -0.016656
+            ],
+            "omit_day": [
+              -0.060254,
+              -0.020384
+            ]
+          },
+          "stage_shuffle": {
+            "difference": -0.006672,
+            "wins": 5,
+            "ties": 2,
+            "omit_person": [
+              -0.00919,
+              -0.001736
+            ],
+            "omit_day": [
+              -0.012479,
+              -0.002363
+            ]
+          }
+        }
+      },
+      "rest": {
+        "people": 9,
+        "windows": 175,
+        "mae": {
+          "raw": 1.013664,
+          "median": 0.094557,
+          "profile": 0.128812,
+          "coverage": 0.148777,
+          "energy": 0.141093,
+          "full": 0.131088,
+          "shuffle": 0.135144,
+          "stage_shuffle": 0.134943
+        },
+        "per_window_mae": {
+          "raw": 0.998586,
+          "median": 0.092565,
+          "profile": 0.128336,
+          "coverage": 0.149584,
+          "energy": 0.14072,
+          "full": 0.131258,
+          "shuffle": 0.135336,
+          "stage_shuffle": 0.135144
+        },
+        "full_minus": {
+          "raw": {
+            "difference": -0.882576,
+            "wins": 8,
+            "ties": 0,
+            "omit_person": [
+              -0.994005,
+              -0.537805
+            ],
+            "omit_day": [
+              -1.31175,
+              -0.121231
+            ]
+          },
+          "median": {
+            "difference": 0.036531,
+            "wins": 5,
+            "ties": 0,
+            "omit_person": [
+              -0.000824,
+              0.057359
+            ],
+            "omit_day": [
+              0.017642,
+              0.060038
+            ]
+          },
+          "profile": {
+            "difference": 0.002276,
+            "wins": 6,
+            "ties": 0,
+            "omit_person": [
+              -0.02967,
+              0.01664
+            ],
+            "omit_day": [
+              -0.023431,
+              0.037164
+            ]
+          },
+          "coverage": {
+            "difference": -0.017689,
+            "wins": 7,
+            "ties": 0,
+            "omit_person": [
+              -0.024041,
+              -0.009495
+            ],
+            "omit_day": [
+              -0.027466,
+              -0.009495
+            ]
+          },
+          "energy": {
+            "difference": -0.010005,
+            "wins": 5,
+            "ties": 0,
+            "omit_person": [
+              -0.014443,
+              -0.002672
+            ],
+            "omit_day": [
+              -0.014515,
+              0.002402
+            ]
+          },
+          "shuffle": {
+            "difference": -0.004056,
+            "wins": 6,
+            "ties": 2,
+            "omit_person": [
+              -0.005122,
+              -0.00289
+            ],
+            "omit_day": [
+              -0.005205,
+              -0.002947
+            ]
+          },
+          "stage_shuffle": {
+            "difference": -0.003855,
+            "wins": 6,
+            "ties": 2,
+            "omit_person": [
+              -0.00487,
+              -0.002597
+            ],
+            "omit_day": [
+              -0.004949,
+              -0.002597
+            ]
+          }
+        }
+      },
+      "running": {
+        "people": 9,
+        "windows": 99,
+        "mae": {
+          "raw": 2.905902,
+          "median": 1.758029,
+          "profile": 1.347758,
+          "coverage": 1.388557,
+          "energy": 1.36706,
+          "full": 1.309639,
+          "shuffle": 1.330067,
+          "stage_shuffle": 1.31525
+        },
+        "per_window_mae": {
+          "raw": 2.658996,
+          "median": 1.432438,
+          "profile": 1.420911,
+          "coverage": 1.405562,
+          "energy": 1.358587,
+          "full": 1.245314,
+          "shuffle": 1.282521,
+          "stage_shuffle": 1.256727
+        },
+        "full_minus": {
+          "raw": {
+            "difference": -1.596263,
+            "wins": 7,
+            "ties": 0,
+            "omit_person": [
+              -1.871928,
+              -1.288594
+            ],
+            "omit_day": [
+              -1.871928,
+              -1.034582
+            ]
+          },
+          "median": {
+            "difference": -0.448389,
+            "wins": 4,
+            "ties": 0,
+            "omit_person": [
+              -0.597672,
+              -0.180463
+            ],
+            "omit_day": [
+              -0.771343,
+              -0.180463
+            ]
+          },
+          "profile": {
+            "difference": -0.038119,
+            "wins": 5,
+            "ties": 0,
+            "omit_person": [
+              -0.209755,
+              0.1374
+            ],
+            "omit_day": [
+              -0.123193,
+              0.069934
+            ]
+          },
+          "coverage": {
+            "difference": -0.078917,
+            "wins": 6,
+            "ties": 0,
+            "omit_person": [
+              -0.23476,
+              0.028365
+            ],
+            "omit_day": [
+              -0.134414,
+              -0.03623
+            ]
+          },
+          "energy": {
+            "difference": -0.057421,
+            "wins": 5,
+            "ties": 0,
+            "omit_person": [
+              -0.090891,
+              0.013084
+            ],
+            "omit_day": [
+              -0.126877,
+              0.063367
+            ]
+          },
+          "shuffle": {
+            "difference": -0.020427,
+            "wins": 4,
+            "ties": 3,
+            "omit_person": [
+              -0.027542,
+              -0.005844
+            ],
+            "omit_day": [
+              -0.026264,
+              -0.006218
+            ]
+          },
+          "stage_shuffle": {
+            "difference": -0.005611,
+            "wins": 3,
+            "ties": 3,
+            "omit_person": [
+              -0.010874,
+              -0.000164
+            ],
+            "omit_day": [
+              -0.007967,
+              -0.00279
+            ]
+          }
+        }
+      }
+    },
+    "heldout": {
+      "all": {
+        "people": 17,
+        "windows": 811,
+        "mae": {
+          "raw": 1.584882,
+          "median": 0.964447,
+          "profile": 1.057596,
+          "coverage": 1.061171,
+          "energy": 1.067995,
+          "full": 1.031555,
+          "shuffle": 1.122848,
+          "stage_shuffle": 1.046949
+        },
+        "per_window_mae": {
+          "raw": 1.65109,
+          "median": 0.998717,
+          "profile": 1.065018,
+          "coverage": 1.087782,
+          "energy": 1.111326,
+          "full": 1.081785,
+          "shuffle": 1.174404,
+          "stage_shuffle": 1.096774
+        },
+        "full_minus": {
+          "raw": {
+            "difference": -0.553328,
+            "wins": 15,
+            "ties": 0,
+            "omit_person": [
+              -0.606163,
+              -0.494096
+            ],
+            "omit_day": [
+              -0.689518,
+              -0.467593
+            ]
+          },
+          "median": {
+            "difference": 0.067108,
+            "wins": 7,
+            "ties": 0,
+            "omit_person": [
+              -0.010992,
+              0.123173
+            ],
+            "omit_day": [
+              -0.011202,
+              0.123173
+            ]
+          },
+          "profile": {
+            "difference": -0.026041,
+            "wins": 11,
+            "ties": 0,
+            "omit_person": [
+              -0.108268,
+              0.007519
+            ],
+            "omit_day": [
+              -0.113053,
+              0.033324
+            ]
+          },
+          "coverage": {
+            "difference": -0.029617,
+            "wins": 10,
+            "ties": 0,
+            "omit_person": [
+              -0.085206,
+              0.000697
+            ],
+            "omit_day": [
+              -0.081756,
+              0.001853
+            ]
+          },
+          "energy": {
+            "difference": -0.03644,
+            "wins": 10,
+            "ties": 0,
+            "omit_person": [
+              -0.056449,
+              -0.014699
+            ],
+            "omit_day": [
+              -0.056555,
+              -0.025571
+            ]
+          },
+          "shuffle": {
+            "difference": -0.091293,
+            "wins": 14,
+            "ties": 0,
+            "omit_person": [
+              -0.098095,
+              -0.072173
+            ],
+            "omit_day": [
+              -0.11211,
+              -0.075063
+            ]
+          },
+          "stage_shuffle": {
+            "difference": -0.015394,
+            "wins": 13,
+            "ties": 0,
+            "omit_person": [
+              -0.018491,
+              -0.011842
+            ],
+            "omit_day": [
+              -0.018491,
+              -0.011396
+            ]
+          }
+        }
+      },
+      "cycling": {
+        "people": 16,
+        "windows": 305,
+        "mae": {
+          "raw": 2.183805,
+          "median": 1.451486,
+          "profile": 1.50277,
+          "coverage": 1.523275,
+          "energy": 1.531984,
+          "full": 1.454937,
+          "shuffle": 1.621696,
+          "stage_shuffle": 1.465492
+        },
+        "per_window_mae": {
+          "raw": 2.194701,
+          "median": 1.449075,
+          "profile": 1.495452,
+          "coverage": 1.521538,
+          "energy": 1.534604,
+          "full": 1.458067,
+          "shuffle": 1.62071,
+          "stage_shuffle": 1.467878
+        },
+        "full_minus": {
+          "raw": {
+            "difference": -0.728868,
+            "wins": 11,
+            "ties": 0,
+            "omit_person": [
+              -0.821779,
+              -0.618644
+            ],
+            "omit_day": [
+              -0.910531,
+              -0.618644
+            ]
+          },
+          "median": {
+            "difference": 0.003451,
+            "wins": 9,
+            "ties": 0,
+            "omit_person": [
+              -0.144248,
+              0.079472
+            ],
+            "omit_day": [
+              -0.133886,
+              0.079472
+            ]
+          },
+          "profile": {
+            "difference": -0.047833,
+            "wins": 9,
+            "ties": 0,
+            "omit_person": [
+              -0.19456,
+              0.027096
+            ],
+            "omit_day": [
+              -0.187791,
+              0.035423
+            ]
+          },
+          "coverage": {
+            "difference": -0.068338,
+            "wins": 12,
+            "ties": 0,
+            "omit_person": [
+              -0.15551,
+              -0.029194
+            ],
+            "omit_day": [
+              -0.136666,
+              -0.029194
+            ]
+          },
+          "energy": {
+            "difference": -0.077047,
+            "wins": 11,
+            "ties": 0,
+            "omit_person": [
+              -0.099396,
+              -0.050901
+            ],
+            "omit_day": [
+              -0.09696,
+              -0.05959
+            ]
+          },
+          "shuffle": {
+            "difference": -0.166759,
+            "wins": 10,
+            "ties": 1,
+            "omit_person": [
+              -0.180642,
+              -0.12126
+            ],
+            "omit_day": [
+              -0.216895,
+              -0.115898
+            ]
+          },
+          "stage_shuffle": {
+            "difference": -0.010555,
+            "wins": 7,
+            "ties": 1,
+            "omit_person": [
+              -0.01716,
+              -0.000828
+            ],
+            "omit_day": [
+              -0.01716,
+              -0.000887
+            ]
+          }
+        }
+      },
+      "rest": {
+        "people": 16,
+        "windows": 308,
+        "mae": {
+          "raw": 0.631915,
+          "median": 0.086209,
+          "profile": 0.197149,
+          "coverage": 0.184043,
+          "energy": 0.201116,
+          "full": 0.180361,
+          "shuffle": 0.187974,
+          "stage_shuffle": 0.186505
+        },
+        "per_window_mae": {
+          "raw": 0.62803,
+          "median": 0.08601,
+          "profile": 0.200018,
+          "coverage": 0.185708,
+          "energy": 0.20108,
+          "full": 0.179298,
+          "shuffle": 0.187009,
+          "stage_shuffle": 0.185516
+        },
+        "full_minus": {
+          "raw": {
+            "difference": -0.451554,
+            "wins": 9,
+            "ties": 0,
+            "omit_person": [
+              -0.494786,
+              -0.23841
+            ],
+            "omit_day": [
+              -0.60187,
+              -0.042029
+            ]
+          },
+          "median": {
+            "difference": 0.094152,
+            "wins": 2,
+            "ties": 0,
+            "omit_person": [
+              0.077932,
+              0.10262
+            ],
+            "omit_day": [
+              0.060073,
+              0.111859
+            ]
+          },
+          "profile": {
+            "difference": -0.016788,
+            "wins": 8,
+            "ties": 1,
+            "omit_person": [
+              -0.044755,
+              0.01563
+            ],
+            "omit_day": [
+              -0.065651,
+              0.035443
+            ]
+          },
+          "coverage": {
+            "difference": -0.003681,
+            "wins": 6,
+            "ties": 1,
+            "omit_person": [
+              -0.026503,
+              0.018564
+            ],
+            "omit_day": [
+              -0.03436,
+              0.019556
+            ]
+          },
+          "energy": {
+            "difference": -0.020755,
+            "wins": 7,
+            "ties": 2,
+            "omit_person": [
+              -0.033147,
+              0.011083
+            ],
+            "omit_day": [
+              -0.044721,
+              0.004731
+            ]
+          },
+          "shuffle": {
+            "difference": -0.007613,
+            "wins": 12,
+            "ties": 3,
+            "omit_person": [
+              -0.008138,
+              -0.006358
+            ],
+            "omit_day": [
+              -0.008572,
+              -0.006511
+            ]
+          },
+          "stage_shuffle": {
+            "difference": -0.006143,
+            "wins": 11,
+            "ties": 3,
+            "omit_person": [
+              -0.006588,
+              -0.005294
+            ],
+            "omit_day": [
+              -0.006903,
+              -0.004934
+            ]
+          }
+        }
+      },
+      "running": {
+        "people": 16,
+        "windows": 198,
+        "mae": {
+          "raw": 2.604114,
+          "median": 1.783998,
+          "profile": 1.71189,
+          "coverage": 1.748229,
+          "energy": 1.768678,
+          "full": 1.735721,
+          "shuffle": 1.820211,
+          "stage_shuffle": 1.760438
+        },
+        "per_window_mae": {
+          "raw": 2.405134,
+          "median": 1.724748,
+          "profile": 1.74753,
+          "coverage": 1.822847,
+          "energy": 1.875244,
+          "full": 1.906029,
+          "shuffle": 2.022861,
+          "stage_shuffle": 1.942636
+        },
+        "full_minus": {
+          "raw": {
+            "difference": -0.868393,
+            "wins": 12,
+            "ties": 0,
+            "omit_person": [
+              -1.060956,
+              -0.604115
+            ],
+            "omit_day": [
+              -1.108378,
+              -0.551436
+            ]
+          },
+          "median": {
+            "difference": -0.048277,
+            "wins": 7,
+            "ties": 0,
+            "omit_person": [
+              -0.185163,
+              0.111762
+            ],
+            "omit_day": [
+              -0.203434,
+              0.105737
+            ]
+          },
+          "profile": {
+            "difference": 0.023832,
+            "wins": 8,
+            "ties": 0,
+            "omit_person": [
+              -0.0562,
+              0.108415
+            ],
+            "omit_day": [
+              -0.076955,
+              0.098971
+            ]
+          },
+          "coverage": {
+            "difference": -0.012508,
+            "wins": 8,
+            "ties": 0,
+            "omit_person": [
+              -0.076637,
+              0.049714
+            ],
+            "omit_day": [
+              -0.128832,
+              0.060306
+            ]
+          },
+          "energy": {
+            "difference": -0.032956,
+            "wins": 9,
+            "ties": 0,
+            "omit_person": [
+              -0.079287,
+              0.004751
+            ],
+            "omit_day": [
+              -0.07262,
+              0.004789
+            ]
+          },
+          "shuffle": {
+            "difference": -0.084489,
+            "wins": 10,
+            "ties": 3,
+            "omit_person": [
+              -0.097956,
+              -0.029079
+            ],
+            "omit_day": [
+              -0.104953,
+              -0.021456
+            ]
+          },
+          "stage_shuffle": {
+            "difference": -0.024716,
+            "wins": 8,
+            "ties": 3,
+            "omit_person": [
+              -0.034198,
+              -0.01019
+            ],
+            "omit_day": [
+              -0.036641,
+              -0.008368
+            ]
+          }
+        }
+      }
+    }
+  }
+}

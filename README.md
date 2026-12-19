@@ -1,5 +1,7 @@
 # DeficitLens for Apple Watch
 
+[**What does the watch add?**](https://limingrui679-design.github.io/deficitlens-apple-watch/transfer.html?signalRef=median#signals) With 17 people held out one at a time, the full model reduced mean absolute error from 1.058 to 1.032 active kcal/min compared with an equally trained model using physical traits and activity. The training median for each activity did better at 0.964. On four later dates the full model led, 0.917 to 0.973. [Compare matched inputs, timing and the waist sensor](transfer/signal_value.md).
+
 [**Test the correction in a new lab**](https://limingrui679-design.github.io/deficitlens-apple-watch/transfer.html#north) · On 130 running windows at Northwestern, the direction of the change depended on how waist counts were converted to calories. Both paired intervals include zero. [See the missing inputs and exclusions](transfer/northwestern.md) or [swap watch signals on later dates](https://limingrui679-design.github.io/deficitlens-apple-watch/transfer.html#minute).
 
 [**Compare two watch settings at Stanford**](https://limingrui679-design.github.io/deficitlens-apple-watch/transfer.html#slade) · Selecting the activity reduced mean error for cycling and increased it for walking. In a scenario with 25% cycling, 14 of 24 people saw smaller errors, yet the group mean rose by 8.36 W. [Inspect the paired analysis](transfer/slade.md).

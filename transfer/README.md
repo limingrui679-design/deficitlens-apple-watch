@@ -1,5 +1,7 @@
 # Can a watch correction travel between labs?
 
+[What does the device add?](signal_value.md) Fit four models on the same people and test whether the right signal reaches the right window. An activity median beats the full Apple model in the leave-one-person-out comparison. The order reverses on later dates. [Inspect both tests and the waist formulas](https://limingrui679-design.github.io/deficitlens-apple-watch/transfer.html?signalRef=median#signals).
+
 [Independent 30-second test at Northwestern](northwestern.md) · Same target, new people and a waist accelerometer. During running, changing the count formula reverses the average effect of correction. [Compare assumptions](https://limingrui679-design.github.io/deficitlens-apple-watch/transfer.html#north).
 
 [Paired watch inputs on later dates](minute.md) · Separate the contribution of heart rate, energy and coverage. Bound the possible 30-second errors when a watch reports only minute totals.

@@ -18,7 +18,8 @@ def test_bounds_are_sharp_by_enumerating_every_kink():
         vals = [(abs(t - a) + abs(2 * rate - t - b)) / 2 for t in candidates]
         assert lo[0] == pytest.approx(min(vals))
         assert hi[0] == pytest.approx(max(vals))
-        assert m.bounds([rate], [[b, a]]) == pytest.approx((lo, hi))
+        swapped = m.bounds([rate], [[b, a]])
+        np.testing.assert_allclose(swapped, (lo, hi), rtol=0, atol=1e-12)
 
 
 @pytest.mark.parametrize(

@@ -32,6 +32,8 @@ The frozen cycling correction increases error for all four watches. With ten loc
 
 **[Would the calibration travel outdoors?](transfer/outdoors.md)** The outdoor study releases percentage errors without their signs. Even the most favourable directions leave the fixed correction worse on both devices across 26 paired rides. The conclusion becomes uncertain after refitting on selected source subsets.
 
+[**Does a band detect a change in cycling effort?**](transfer/load_steps/README.md) Twenty riders moved from 30 to 60 W in 10 W steps. Across 57 steps recorded by both KEEP and Xiaomi, the typical change for other riders predicted the change in measured energy within 0.73 kcal on average. Both bands beat assuming no change. Neither improved on the workload benchmark. [Check which devices reproduce the published table](transfer/load_steps/README.md#source-audit).
+
 ## What changes when only the heart-rate sensor changes?
 
 Using the same Apple-trained models on 17 held-out participants, substituting Zephyr chest readings reduced person-weighted error from 1.032 to 0.981 kcal/min. When both inputs covered the same seconds, Zephyr's error rose to 1.037. [See how Wahoo compared across six activities](transfer/sensors.md) · [Replay the paired test](transfer/sensors.py)

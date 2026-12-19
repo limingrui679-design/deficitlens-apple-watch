@@ -1,0 +1,1015 @@
+{
+  "source": {
+    "url": "https://scidata.sjtu.edu.cn/api/records/620cp-8sj36/files/EE%20data.sav/content",
+    "sha256": "6e4ac5bfb8e89f80bbcea9cdff2a03d93d5521a5863cfe93e8a71f6be2af13c3",
+    "record": "620cp-8sj36",
+    "paper": "10.1371/journal.pone.0331399",
+    "creator": "Shenglong Le (2025)",
+    "license": "CC BY 4.0"
+  },
+  "unit": "kcal per recorded stage or difference between adjacent stage totals",
+  "draws": 4096,
+  "seed": 331399,
+  "watts": [
+    30,
+    40,
+    50,
+    60
+  ],
+  "table_2": {
+    "KPB4L": [
+      {
+        "watts": 30,
+        "sav_n": 19,
+        "table_n": 19,
+        "sav_mape": 49.492101,
+        "table_mape": 49.5,
+        "sav_sd": 35.881922,
+        "table_sd": 35.9,
+        "matches": true
+      },
+      {
+        "watts": 40,
+        "sav_n": 20,
+        "table_n": 20,
+        "sav_mape": 51.110697,
+        "table_mape": 51.1,
+        "sav_sd": 29.222558,
+        "table_sd": 29.2,
+        "matches": true
+      },
+      {
+        "watts": 50,
+        "sav_n": 20,
+        "table_n": 20,
+        "sav_mape": 54.835464,
+        "table_mape": 54.8,
+        "sav_sd": 30.843483,
+        "table_sd": 30.8,
+        "matches": true
+      },
+      {
+        "watts": 60,
+        "sav_n": 20,
+        "table_n": 20,
+        "sav_mape": 57.399102,
+        "table_mape": 57.4,
+        "sav_sd": 23.887787,
+        "table_sd": 23.9,
+        "matches": true
+      }
+    ],
+    "HWB8": [
+      {
+        "watts": 30,
+        "sav_n": 20,
+        "table_n": 20,
+        "sav_mape": 19.877533,
+        "table_mape": 18.6,
+        "sav_sd": 18.415243,
+        "table_sd": 16.1,
+        "matches": false
+      },
+      {
+        "watts": 40,
+        "sav_n": 20,
+        "table_n": 19,
+        "sav_mape": 20.432768,
+        "table_mape": 15.4,
+        "sav_sd": 21.586623,
+        "table_sd": 13.2,
+        "matches": false
+      },
+      {
+        "watts": 50,
+        "sav_n": 20,
+        "table_n": 20,
+        "sav_mape": 19.176102,
+        "table_mape": 13.3,
+        "sav_sd": 23.956671,
+        "table_sd": 12.0,
+        "matches": false
+      },
+      {
+        "watts": 60,
+        "sav_n": 20,
+        "table_n": 19,
+        "sav_mape": 19.739691,
+        "table_mape": 12.5,
+        "sav_sd": 24.111301,
+        "table_sd": 10.6,
+        "matches": false
+      }
+    ],
+    "HNB7": [
+      {
+        "watts": 30,
+        "sav_n": 19,
+        "table_n": 19,
+        "sav_mape": 22.749753,
+        "table_mape": 23.0,
+        "sav_sd": 19.598741,
+        "table_sd": 19.3,
+        "matches": false
+      },
+      {
+        "watts": 40,
+        "sav_n": 19,
+        "table_n": 19,
+        "sav_mape": 16.415498,
+        "table_mape": 16.2,
+        "sav_sd": 13.511618,
+        "table_sd": 15.2,
+        "matches": false
+      },
+      {
+        "watts": 50,
+        "sav_n": 20,
+        "table_n": 20,
+        "sav_mape": 15.970558,
+        "table_mape": 15.1,
+        "sav_sd": 12.949113,
+        "table_sd": 13.2,
+        "matches": false
+      },
+      {
+        "watts": 60,
+        "sav_n": 20,
+        "table_n": 20,
+        "sav_mape": 14.420003,
+        "table_mape": 15.0,
+        "sav_sd": 10.943841,
+        "table_sd": 11.2,
+        "matches": false
+      }
+    ],
+    "XMB8": [
+      {
+        "watts": 30,
+        "sav_n": 19,
+        "table_n": 19,
+        "sav_mape": 30.549552,
+        "table_mape": 30.5,
+        "sav_sd": 28.533397,
+        "table_sd": 28.5,
+        "matches": true
+      },
+      {
+        "watts": 40,
+        "sav_n": 20,
+        "table_n": 20,
+        "sav_mape": 34.432614,
+        "table_mape": 34.4,
+        "sav_sd": 24.5636,
+        "table_sd": 24.6,
+        "matches": true
+      },
+      {
+        "watts": 50,
+        "sav_n": 20,
+        "table_n": 20,
+        "sav_mape": 41.635703,
+        "table_mape": 41.6,
+        "sav_sd": 21.885386,
+        "table_sd": 21.9,
+        "matches": true
+      },
+      {
+        "watts": 60,
+        "sav_n": 19,
+        "table_n": 19,
+        "sav_mape": 40.106952,
+        "table_mape": 40.1,
+        "sav_sd": 21.065734,
+        "table_sd": 21.1,
+        "matches": true
+      }
+    ]
+  },
+  "panels": {
+    "all_four": {
+      "stage": {
+        "riders": 20,
+        "pairs": 75,
+        "by_load_or_step": [
+          17,
+          19,
+          20,
+          19
+        ],
+        "load_only_mae": 2.320833,
+        "devices": {
+          "KPB4L": {
+            "raw": {
+              "mae": 13.133333,
+              "minus_load": 10.8125,
+              "riders_better_equal_worse": [
+                1,
+                0,
+                19
+              ],
+              "drop_one_range": [
+                10.458333,
+                11.541667
+              ],
+              "refit_resample_95": [
+                8.16276,
+                13.330469
+              ]
+            },
+            "load_plus_reading": {
+              "mae": 2.435583,
+              "minus_load": 0.11475,
+              "riders_better_equal_worse": [
+                0,
+                19,
+                1
+              ],
+              "drop_one_range": [
+                0.0,
+                0.207488
+              ],
+              "refit_resample_95": [
+                -0.261684,
+                0.4604
+              ]
+            }
+          },
+          "HWB8": {
+            "raw": {
+              "mae": 4.766667,
+              "minus_load": 2.445833,
+              "riders_better_equal_worse": [
+                3,
+                0,
+                17
+              ],
+              "drop_one_range": [
+                1.662281,
+                2.802632
+              ],
+              "refit_resample_95": [
+                0.622135,
+                4.776042
+              ]
+            },
+            "load_plus_reading": {
+              "mae": 2.378906,
+              "minus_load": 0.058073,
+              "riders_better_equal_worse": [
+                0,
+                18,
+                2
+              ],
+              "drop_one_range": [
+                0.0,
+                0.099262
+              ],
+              "refit_resample_95": [
+                -0.027746,
+                0.341536
+              ]
+            }
+          },
+          "HNB7": {
+            "raw": {
+              "mae": 3.995833,
+              "minus_load": 1.675,
+              "riders_better_equal_worse": [
+                4,
+                0,
+                16
+              ],
+              "drop_one_range": [
+                1.390351,
+                1.97807
+              ],
+              "refit_resample_95": [
+                0.640365,
+                2.765104
+              ]
+            },
+            "load_plus_reading": {
+              "mae": 2.320833,
+              "minus_load": 0.0,
+              "riders_better_equal_worse": [
+                0,
+                20,
+                0
+              ],
+              "drop_one_range": [
+                0.0,
+                0.02807
+              ],
+              "refit_resample_95": [
+                0.0,
+                0.243119
+              ]
+            }
+          },
+          "XMB8": {
+            "raw": {
+              "mae": 9.2375,
+              "minus_load": 6.916667,
+              "riders_better_equal_worse": [
+                1,
+                0,
+                19
+              ],
+              "drop_one_range": [
+                6.620614,
+                7.493421
+              ],
+              "refit_resample_95": [
+                4.866667,
+                8.928385
+              ]
+            },
+            "load_plus_reading": {
+              "mae": 2.320833,
+              "minus_load": 0.0,
+              "riders_better_equal_worse": [
+                0,
+                20,
+                0
+              ],
+              "drop_one_range": [
+                0.0,
+                0.0
+              ],
+              "refit_resample_95": [
+                -0.014696,
+                0.230144
+              ]
+            }
+          }
+        }
+      },
+      "change": {
+        "riders": 20,
+        "pairs": 55,
+        "by_load_or_step": [
+          17,
+          19,
+          19
+        ],
+        "load_only_mae": 0.733333,
+        "devices": {
+          "KPB4L": {
+            "raw": {
+              "mae": 4.041667,
+              "minus_load": 3.308333,
+              "riders_better_equal_worse": [
+                0,
+                1,
+                19
+              ],
+              "drop_one_range": [
+                2.780702,
+                3.482456
+              ],
+              "refit_resample_95": [
+                2.116667,
+                4.638542
+              ]
+            },
+            "load_plus_reading": {
+              "mae": 0.792358,
+              "minus_load": 0.059025,
+              "riders_better_equal_worse": [
+                8,
+                1,
+                11
+              ],
+              "drop_one_range": [
+                0.02807,
+                0.099484
+              ],
+              "refit_resample_95": [
+                -0.204413,
+                0.147295
+              ]
+            }
+          },
+          "HWB8": {
+            "raw": {
+              "mae": 1.791667,
+              "minus_load": 1.058333,
+              "riders_better_equal_worse": [
+                4,
+                1,
+                15
+              ],
+              "drop_one_range": [
+                0.710526,
+                1.166667
+              ],
+              "refit_resample_95": [
+                0.251563,
+                1.898438
+              ]
+            },
+            "load_plus_reading": {
+              "mae": 0.822917,
+              "minus_load": 0.089583,
+              "riders_better_equal_worse": [
+                0,
+                19,
+                1
+              ],
+              "drop_one_range": [
+                0.0,
+                0.128655
+              ],
+              "refit_resample_95": [
+                -0.144891,
+                0.325
+              ]
+            }
+          },
+          "HNB7": {
+            "raw": {
+              "mae": 1.575,
+              "minus_load": 0.841667,
+              "riders_better_equal_worse": [
+                4,
+                1,
+                15
+              ],
+              "drop_one_range": [
+                0.745614,
+                0.921053
+              ],
+              "refit_resample_95": [
+                0.233333,
+                1.266667
+              ]
+            },
+            "load_plus_reading": {
+              "mae": 0.759524,
+              "minus_load": 0.02619,
+              "riders_better_equal_worse": [
+                0,
+                18,
+                2
+              ],
+              "drop_one_range": [
+                0.0,
+                0.052632
+              ],
+              "refit_resample_95": [
+                -0.187708,
+                0.12377
+              ]
+            }
+          },
+          "XMB8": {
+            "raw": {
+              "mae": 3.141667,
+              "minus_load": 2.408333,
+              "riders_better_equal_worse": [
+                0,
+                1,
+                19
+              ],
+              "drop_one_range": [
+                2.289474,
+                2.535088
+              ],
+              "refit_resample_95": [
+                1.608333,
+                2.966667
+              ]
+            },
+            "load_plus_reading": {
+              "mae": 0.788889,
+              "minus_load": 0.055556,
+              "riders_better_equal_worse": [
+                0,
+                19,
+                1
+              ],
+              "drop_one_range": [
+                -0.004386,
+                0.102339
+              ],
+              "refit_resample_95": [
+                -0.2047,
+                0.211111
+              ]
+            }
+          }
+        },
+        "no_change_mae": 4.6
+      }
+    },
+    "table_matched": {
+      "stage": {
+        "riders": 20,
+        "pairs": 77,
+        "by_load_or_step": [
+          18,
+          20,
+          20,
+          19
+        ],
+        "load_only_mae": 2.233333,
+        "devices": {
+          "KPB4L": {
+            "raw": {
+              "mae": 13.045833,
+              "minus_load": 10.8125,
+              "riders_better_equal_worse": [
+                1,
+                0,
+                19
+              ],
+              "drop_one_range": [
+                10.45614,
+                11.541667
+              ],
+              "refit_resample_95": [
+                8.141667,
+                13.238542
+              ]
+            },
+            "load_plus_reading": {
+              "mae": 2.339583,
+              "minus_load": 0.10625,
+              "riders_better_equal_worse": [
+                0,
+                19,
+                1
+              ],
+              "drop_one_range": [
+                0.0,
+                0.184269
+              ],
+              "refit_resample_95": [
+                -0.242736,
+                0.455357
+              ]
+            }
+          },
+          "XMB8": {
+            "raw": {
+              "mae": 9.075,
+              "minus_load": 6.841667,
+              "riders_better_equal_worse": [
+                1,
+                0,
+                19
+              ],
+              "drop_one_range": [
+                6.565789,
+                7.414474
+              ],
+              "refit_resample_95": [
+                4.768229,
+                8.719271
+              ]
+            },
+            "load_plus_reading": {
+              "mae": 2.233333,
+              "minus_load": 0.0,
+              "riders_better_equal_worse": [
+                0,
+                20,
+                0
+              ],
+              "drop_one_range": [
+                0.0,
+                0.0
+              ],
+              "refit_resample_95": [
+                -0.014576,
+                0.222112
+              ]
+            }
+          }
+        }
+      },
+      "change": {
+        "riders": 20,
+        "pairs": 57,
+        "by_load_or_step": [
+          18,
+          20,
+          19
+        ],
+        "load_only_mae": 0.733333,
+        "devices": {
+          "KPB4L": {
+            "raw": {
+              "mae": 4.108333,
+              "minus_load": 3.375,
+              "riders_better_equal_worse": [
+                0,
+                0,
+                20
+              ],
+              "drop_one_range": [
+                2.850877,
+                3.517544
+              ],
+              "refit_resample_95": [
+                2.258333,
+                4.705208
+              ]
+            },
+            "load_plus_reading": {
+              "mae": 0.799871,
+              "minus_load": 0.066537,
+              "riders_better_equal_worse": [
+                8,
+                1,
+                11
+              ],
+              "drop_one_range": [
+                0.011066,
+                0.075128
+              ],
+              "refit_resample_95": [
+                -0.199502,
+                0.1453
+              ]
+            }
+          },
+          "XMB8": {
+            "raw": {
+              "mae": 3.325,
+              "minus_load": 2.591667,
+              "riders_better_equal_worse": [
+                0,
+                0,
+                20
+              ],
+              "drop_one_range": [
+                2.482456,
+                2.710526
+              ],
+              "refit_resample_95": [
+                1.893229,
+                3.116667
+              ]
+            },
+            "load_plus_reading": {
+              "mae": 0.790278,
+              "minus_load": 0.056944,
+              "riders_better_equal_worse": [
+                0,
+                19,
+                1
+              ],
+              "drop_one_range": [
+                0.0,
+                0.100877
+              ],
+              "refit_resample_95": [
+                -0.186338,
+                0.203541
+              ]
+            }
+          }
+        },
+        "no_change_mae": 4.533333
+      }
+    },
+    "KPB4L": {
+      "stage": {
+        "riders": 20,
+        "pairs": 79,
+        "by_load_or_step": [
+          19,
+          20,
+          20,
+          20
+        ],
+        "load_only_mae": 2.095833,
+        "devices": {
+          "KPB4L": {
+            "raw": {
+              "mae": 13.0625,
+              "minus_load": 10.966667,
+              "riders_better_equal_worse": [
+                1,
+                0,
+                19
+              ],
+              "drop_one_range": [
+                10.607456,
+                11.631579
+              ]
+            },
+            "load_plus_reading": {
+              "mae": 2.214583,
+              "minus_load": 0.11875,
+              "riders_better_equal_worse": [
+                0,
+                19,
+                1
+              ],
+              "drop_one_range": [
+                0.0,
+                0.252643
+              ]
+            }
+          }
+        }
+      },
+      "change": {
+        "riders": 20,
+        "pairs": 59,
+        "by_load_or_step": [
+          19,
+          20,
+          20
+        ],
+        "load_only_mae": 0.733333,
+        "devices": {
+          "KPB4L": {
+            "raw": {
+              "mae": 3.95,
+              "minus_load": 3.216667,
+              "riders_better_equal_worse": [
+                0,
+                0,
+                20
+              ],
+              "drop_one_range": [
+                2.592105,
+                3.350877
+              ]
+            },
+            "load_plus_reading": {
+              "mae": 0.798129,
+              "minus_load": 0.064796,
+              "riders_better_equal_worse": [
+                8,
+                1,
+                11
+              ],
+              "drop_one_range": [
+                -0.047051,
+                0.064515
+              ]
+            }
+          }
+        },
+        "no_change_mae": 4.516667
+      }
+    },
+    "HWB8": {
+      "stage": {
+        "riders": 20,
+        "pairs": 80,
+        "by_load_or_step": [
+          20,
+          20,
+          20,
+          20
+        ],
+        "load_only_mae": 2.0625,
+        "devices": {
+          "HWB8": {
+            "raw": {
+              "mae": 4.85,
+              "minus_load": 2.7875,
+              "riders_better_equal_worse": [
+                3,
+                0,
+                17
+              ],
+              "drop_one_range": [
+                2.0,
+                3.078947
+              ]
+            },
+            "load_plus_reading": {
+              "mae": 2.088021,
+              "minus_load": 0.025521,
+              "riders_better_equal_worse": [
+                0,
+                19,
+                1
+              ],
+              "drop_one_range": [
+                0.0,
+                0.107091
+              ]
+            }
+          }
+        }
+      },
+      "change": {
+        "riders": 20,
+        "pairs": 60,
+        "by_load_or_step": [
+          20,
+          20,
+          20
+        ],
+        "load_only_mae": 0.733333,
+        "devices": {
+          "HWB8": {
+            "raw": {
+              "mae": 1.8,
+              "minus_load": 1.066667,
+              "riders_better_equal_worse": [
+                2,
+                3,
+                15
+              ],
+              "drop_one_range": [
+                0.631579,
+                1.175439
+              ]
+            },
+            "load_plus_reading": {
+              "mae": 0.825,
+              "minus_load": 0.091667,
+              "riders_better_equal_worse": [
+                0,
+                19,
+                1
+              ],
+              "drop_one_range": [
+                -0.070906,
+                0.131579
+              ]
+            }
+          }
+        },
+        "no_change_mae": 4.5
+      }
+    },
+    "HNB7": {
+      "stage": {
+        "riders": 20,
+        "pairs": 78,
+        "by_load_or_step": [
+          19,
+          19,
+          20,
+          20
+        ],
+        "load_only_mae": 2.0875,
+        "devices": {
+          "HNB7": {
+            "raw": {
+              "mae": 4.1,
+              "minus_load": 2.0125,
+              "riders_better_equal_worse": [
+                2,
+                1,
+                17
+              ],
+              "drop_one_range": [
+                1.723684,
+                2.276316
+              ]
+            },
+            "load_plus_reading": {
+              "mae": 2.0875,
+              "minus_load": 0.0,
+              "riders_better_equal_worse": [
+                0,
+                20,
+                0
+              ],
+              "drop_one_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      },
+      "change": {
+        "riders": 20,
+        "pairs": 58,
+        "by_load_or_step": [
+          19,
+          19,
+          20
+        ],
+        "load_only_mae": 0.733333,
+        "devices": {
+          "HNB7": {
+            "raw": {
+              "mae": 1.6,
+              "minus_load": 0.866667,
+              "riders_better_equal_worse": [
+                3,
+                1,
+                16
+              ],
+              "drop_one_range": [
+                0.666667,
+                0.947368
+              ]
+            },
+            "load_plus_reading": {
+              "mae": 0.765476,
+              "minus_load": 0.032143,
+              "riders_better_equal_worse": [
+                1,
+                16,
+                3
+              ],
+              "drop_one_range": [
+                -0.053634,
+                0.066416
+              ]
+            }
+          }
+        },
+        "no_change_mae": 4.566667
+      }
+    },
+    "XMB8": {
+      "stage": {
+        "riders": 20,
+        "pairs": 78,
+        "by_load_or_step": [
+          19,
+          20,
+          20,
+          19
+        ],
+        "load_only_mae": 2.197917,
+        "devices": {
+          "XMB8": {
+            "raw": {
+              "mae": 9.0625,
+              "minus_load": 6.864583,
+              "riders_better_equal_worse": [
+                1,
+                0,
+                19
+              ],
+              "drop_one_range": [
+                6.607456,
+                7.414474
+              ]
+            },
+            "load_plus_reading": {
+              "mae": 2.197917,
+              "minus_load": 0.0,
+              "riders_better_equal_worse": [
+                0,
+                20,
+                0
+              ],
+              "drop_one_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      },
+      "change": {
+        "riders": 20,
+        "pairs": 58,
+        "by_load_or_step": [
+          19,
+          20,
+          19
+        ],
+        "load_only_mae": 0.733333,
+        "devices": {
+          "XMB8": {
+            "raw": {
+              "mae": 3.333333,
+              "minus_load": 2.6,
+              "riders_better_equal_worse": [
+                0,
+                0,
+                20
+              ],
+              "drop_one_range": [
+                2.491228,
+                2.719298
+              ]
+            },
+            "load_plus_reading": {
+              "mae": 0.733333,
+              "minus_load": 0.0,
+              "riders_better_equal_worse": [
+                0,
+                20,
+                0
+              ],
+              "drop_one_range": [
+                0.0,
+                0.061404
+              ]
+            }
+          }
+        },
+        "no_change_mae": 4.516667
+      }
+    }
+  }
+}

@@ -16,6 +16,10 @@ Across 90 laboratory bouts, the ensemble reduces absolute error by 1.70 to 2.43 
 
 The frozen cycling correction increases error for all four watches. With ten local reference sessions, a selector avoids that correction in all 300 splits per device. The local median alone still performs best on average. [Methods and results](transfer/README.md)
 
+## What changes when only the heart-rate sensor changes?
+
+Using the same Apple-trained models on 17 held-out participants, substituting Zephyr chest readings reduced person-weighted error from 1.032 to 0.981 kcal/min. When both inputs covered the same seconds, Zephyr's error rose to 1.037. [See how Wahoo compared across six activities](transfer/sensors.md) · [Replay the paired test](transfer/sensors.py)
+
 ## Energy over a measured bout
 
 Of 811 assessed windows, 717 intervals had a following start that certified a full 30 seconds in the same activity. They provided 90 continuous bouts among 17 people. The mean absolute bout error, giving each person equal weight, was 5.56 kcal for the raw watch, 6.00 for the affine correction, 27.10 for the protocol MET comparator and 3.68 for the ensemble. The ensemble improved the person-average absolute bout error for 13 of the 17 people. These are laboratory-derived reference estimates over the supported spans.

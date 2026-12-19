@@ -1,0 +1,274 @@
+{
+  "weee_md5": "23e411c566f1c734e74e23fa76bd1ab0",
+  "features_swapped": [
+    "apple_hr_mean",
+    "apple_hr_sd",
+    "apple_hr_range",
+    "apple_hr_slope",
+    "apple_hr_mean_fraction_hrmax",
+    "apple_hr_missing_fraction"
+  ],
+  "windows_with_half_or_more_hr": {
+    "Apple": 283,
+    "Wahoo": 811,
+    "Zephyr": 811
+  },
+  "all": {
+    "windows": 811,
+    "people": 17,
+    "person_mae": {
+      "raw": 1.584882,
+      "Apple": 1.031555,
+      "Wahoo": 0.976614,
+      "Zephyr": 0.980602
+    },
+    "window_mae": {
+      "raw": 1.65109,
+      "Apple": 1.081785,
+      "Wahoo": 1.03859,
+      "Zephyr": 1.038588
+    },
+    "better_than_apple": {
+      "Wahoo": 9,
+      "Zephyr": 8
+    },
+    "drop_one_min_delta": {
+      "Wahoo": -0.095292,
+      "Zephyr": -0.063669
+    },
+    "drop_one_max_delta": {
+      "Wahoo": -0.015902,
+      "Zephyr": -0.021877
+    }
+  },
+  "apple_availability": {
+    "windows": 811,
+    "people": 17,
+    "person_mae": {
+      "raw": 1.584882,
+      "Apple": 1.031555,
+      "Wahoo": 1.007702,
+      "Zephyr": 1.036805
+    },
+    "window_mae": {
+      "raw": 1.65109,
+      "Apple": 1.081785,
+      "Wahoo": 1.06048,
+      "Zephyr": 1.087763
+    },
+    "better_than_apple": {
+      "Wahoo": 9,
+      "Zephyr": 7
+    },
+    "drop_one_min_delta": {
+      "Wahoo": -0.031656,
+      "Zephyr": 0.000615
+    },
+    "drop_one_max_delta": {
+      "Wahoo": -0.016528,
+      "Zephyr": 0.009295
+    }
+  },
+  "masked_extra_missing": {
+    "Wahoo": 0,
+    "Zephyr": 0
+  },
+  "matched": {
+    "windows": 283,
+    "people": 17,
+    "person_mae": {
+      "raw": 1.621361,
+      "Apple": 1.081436,
+      "Wahoo": 1.011422,
+      "Zephyr": 1.124731
+    },
+    "window_mae": {
+      "raw": 2.162637,
+      "Apple": 1.374793,
+      "Wahoo": 1.336041,
+      "Zephyr": 1.399033
+    },
+    "better_than_apple": {
+      "Wahoo": 9,
+      "Zephyr": 7
+    },
+    "drop_one_min_delta": {
+      "Wahoo": -0.107623,
+      "Zephyr": -0.004932
+    },
+    "drop_one_max_delta": {
+      "Wahoo": -0.040263,
+      "Zephyr": 0.058827
+    }
+  },
+  "activities": {
+    "cycle_high": {
+      "windows": 153,
+      "people": 16,
+      "person_mae": {
+        "raw": 2.741564,
+        "Apple": 1.699378,
+        "Wahoo": 1.467262,
+        "Zephyr": 1.399551
+      },
+      "window_mae": {
+        "raw": 2.751978,
+        "Apple": 1.68462,
+        "Wahoo": 1.486983,
+        "Zephyr": 1.419587
+      },
+      "better_than_apple": {
+        "Wahoo": 6,
+        "Zephyr": 6
+      },
+      "drop_one_min_delta": {
+        "Wahoo": -0.303199,
+        "Zephyr": -0.341363
+      },
+      "drop_one_max_delta": {
+        "Wahoo": -0.084317,
+        "Zephyr": -0.164864
+      }
+    },
+    "cycle_low": {
+      "windows": 152,
+      "people": 16,
+      "person_mae": {
+        "raw": 1.621325,
+        "Apple": 1.242974,
+        "Wahoo": 1.309627,
+        "Zephyr": 1.184778
+      },
+      "window_mae": {
+        "raw": 1.633758,
+        "Apple": 1.230022,
+        "Wahoo": 1.309815,
+        "Zephyr": 1.180948
+      },
+      "better_than_apple": {
+        "Wahoo": 8,
+        "Zephyr": 8
+      },
+      "drop_one_min_delta": {
+        "Wahoo": -0.073436,
+        "Zephyr": -0.072027
+      },
+      "drop_one_max_delta": {
+        "Wahoo": 0.107089,
+        "Zephyr": -0.034372
+      }
+    },
+    "run_high": {
+      "windows": 65,
+      "people": 13,
+      "person_mae": {
+        "raw": 2.763501,
+        "Apple": 2.2313,
+        "Wahoo": 1.958875,
+        "Zephyr": 2.219705
+      },
+      "window_mae": {
+        "raw": 2.596216,
+        "Apple": 2.531259,
+        "Wahoo": 2.284494,
+        "Zephyr": 2.480172
+      },
+      "better_than_apple": {
+        "Wahoo": 8,
+        "Zephyr": 5
+      },
+      "drop_one_min_delta": {
+        "Wahoo": -0.357863,
+        "Zephyr": -0.149344
+      },
+      "drop_one_max_delta": {
+        "Wahoo": -0.103821,
+        "Zephyr": 0.1396
+      }
+    },
+    "run_low": {
+      "windows": 133,
+      "people": 15,
+      "person_mae": {
+        "raw": 2.344694,
+        "Apple": 1.618657,
+        "Wahoo": 1.578954,
+        "Zephyr": 1.712045
+      },
+      "window_mae": {
+        "raw": 2.311748,
+        "Apple": 1.600465,
+        "Wahoo": 1.598555,
+        "Zephyr": 1.737233
+      },
+      "better_than_apple": {
+        "Wahoo": 9,
+        "Zephyr": 4
+      },
+      "drop_one_min_delta": {
+        "Wahoo": -0.088453,
+        "Zephyr": 0.061377
+      },
+      "drop_one_max_delta": {
+        "Wahoo": 0.017085,
+        "Zephyr": 0.144601
+      }
+    },
+    "sit": {
+      "windows": 150,
+      "people": 16,
+      "person_mae": {
+        "raw": 0.604389,
+        "Apple": 0.152084,
+        "Wahoo": 0.148373,
+        "Zephyr": 0.138915
+      },
+      "window_mae": {
+        "raw": 0.589564,
+        "Apple": 0.148436,
+        "Wahoo": 0.144189,
+        "Zephyr": 0.137575
+      },
+      "better_than_apple": {
+        "Wahoo": 8,
+        "Zephyr": 8
+      },
+      "drop_one_min_delta": {
+        "Wahoo": -0.012896,
+        "Zephyr": -0.017609
+      },
+      "drop_one_max_delta": {
+        "Wahoo": 0.004044,
+        "Zephyr": -0.006082
+      }
+    },
+    "stand": {
+      "windows": 158,
+      "people": 16,
+      "person_mae": {
+        "raw": 0.659603,
+        "Apple": 0.20883,
+        "Wahoo": 0.208146,
+        "Zephyr": 0.20663
+      },
+      "window_mae": {
+        "raw": 0.664549,
+        "Apple": 0.208598,
+        "Wahoo": 0.208656,
+        "Zephyr": 0.206928
+      },
+      "better_than_apple": {
+        "Wahoo": 5,
+        "Zephyr": 6
+      },
+      "drop_one_min_delta": {
+        "Wahoo": -0.005265,
+        "Zephyr": -0.009097
+      },
+      "drop_one_max_delta": {
+        "Wahoo": 0.00921,
+        "Zephyr": 0.007583
+      }
+    }
+  }
+}

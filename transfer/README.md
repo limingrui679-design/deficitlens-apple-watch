@@ -6,7 +6,7 @@ The frozen cycling correction increases error for all four watches. With ten loc
 
 ![Mean error on held-out sessions, MAE (kcal)](comparison.svg)
 
-The first laboratory estimates active energy in windows. The second reports session energy. Their mismatch makes the transferred factor unreliable. The ten-feature estimator requires inputs absent from this workbook. Each chart uses its own scale.
+The first laboratory estimates active energy in windows. The second reports session energy. Differences in endpoints, protocols and devices can all affect transfer. The second workbook lacks part of the 16-input contract (14 numeric, 2 categorical). [The paired sensor replay](sensors.md) tests the complete estimator inside the first laboratory. Each chart uses its own scale.
 
 [Interactive comparison](https://limingrui679-design.github.io/deficitlens-apple-watch/transfer.html) · [Second laboratory](https://osf.io/tkf2v/) · [Replay](replay.py) · [All results](results.json)
 

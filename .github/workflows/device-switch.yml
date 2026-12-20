@@ -38,6 +38,8 @@ jobs:
               -o "$directory/$array.npy"
           done
           python -m transfer.slade --input "$directory" --check
+          python -m pytest -q transfer/test_setup_choice.py
+          python -m transfer.setup_choice --input "$directory" --check
           python -m transfer.check_slade --input "$directory" --check transfer/slade.json
       - name: Reproduce Pixel totals and chronological calibration from the pinned Dublin study
         run: |

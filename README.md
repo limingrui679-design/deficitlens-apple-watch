@@ -12,6 +12,8 @@ How closely do Apple Watch energy estimates track measured oxygen uptake? Compar
 
 [**Test the correction in a new lab**](https://limingrui679-design.github.io/deficitlens-apple-watch/transfer.html#north) · On 130 running windows at Northwestern, the direction of the change depended on how waist counts were converted to calories. Both paired intervals include zero. [See the missing inputs and exclusions](transfer/northwestern.md) or [swap watch signals on later dates](https://limingrui679-design.github.io/deficitlens-apple-watch/transfer.html#minute).
 
+[**How many setup mistakes erase the gain?**](transfer/SETUP_CHOICE.md) Selecting the recording stream by activity cut mean absolute error from 128.02 to 106.87 W across 24 held-out wearers. Reversing seven of 156 trials in the worst case erases that advantage.
+
 [**Compare two watch settings at Stanford**](https://limingrui679-design.github.io/deficitlens-apple-watch/transfer.html#slade) · Selecting the activity reduced mean error for cycling and increased it for walking. In a scenario with 25% cycling, 14 of 24 people saw smaller errors, yet the group mean rose by 8.36 W. [Inspect the paired analysis](transfer/slade.md).
 
 [**Can a minute hide a reversal?**](https://limingrui679-design.github.io/deficitlens-apple-watch/transfer.html#envelope) On 376 held-out half-minutes, an even division of Fitbit energy gives model error of 0.906 against 0.991 with Apple inputs. Other divisions of the same observed minute totals can reverse that result. [The model error limits](transfer/split_envelope.md) span 0.820 to 1.056 active kcal/min, with the same ambiguity under a second coverage assumption.

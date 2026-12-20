@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One day, two wearers · DeficitLens</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="bands.css"><script defer src="bands.js"></script></head>
+<body>
+<header><a href="index.html">DeficitLens</a><a href="https://github.com/limingrui679-design/deficitlens-apple-watch/blob/main/transfer/BANDS.md">Study design</a></header>
+<main>
+<h1>Did the interval cover the whole session?</h1>
+<p class="lead">Seven people trained the model. Eight others set the interval. On the final day, two new wearers put it to the test.</p>
+<form>
+<label>Energy estimate<select id="arm">
+<option value="apple">Apple model</option><option value="activity">Activity median</option>
+<option value="raw">Raw watch</option><option value="switch">Add E4 on test day</option><option value="paired">Add E4 on both splits</option></select></label>
+<label>Radius<select id="scale"><option value="constant">Constant</option><option value="scaled">Scales with prediction</option></select></label>
+<label>Calibration rank<select id="rank"><option value="8">8 of 8 · widest</option><option value="7">7 of 8</option><option value="6">6 of 8</option><option value="5">5 of 8</option><option value="4">4 of 8</option><option value="3">3 of 8</option><option value="2">2 of 8</option><option value="1">1 of 8 · narrowest</option></select></label>
+</form>
+<section aria-live="polite" aria-atomic="true" id="result">
+<h2 id="take">Loading the final recording day…</h2>
+<div class="readouts">
+<div><h3>30-second windows covered</h3><b id="windows"></b><div id="strip" aria-hidden="true"></div></div>
+<div><h3>Complete sessions</h3><b id="persons"></b><div id="pair" aria-hidden="true"></div></div>
+</div>
+<p id="caption"></p>
+</section>
+<div class="lower">
+<section><h2>How wide was the interval?</h2>
+<p>Mean width in active kcal/min, weighting each wearer equally. The table holds the radius rule and rank fixed.</p>
+<table><thead><tr><th scope="col">Estimate</th><th scope="col">Width</th><th scope="col">Misses</th></tr></thead><tbody id="compare"></tbody></table>
+<p id="width"></p></section>
+<section><h2>What if the pair changed?</h2><p id="pairs"></p>
+<p id="ranks"></p>
+<p>These 45 pairs reuse ten people. Only the two wearers above came last in time. Rank calculations assume exchangeable people. Testing on a later date or changing sensors can break that assumption.</p>
+<details><summary>Why stop at rank eight?</summary><p>Sort the eight calibration sessions by their largest error. Requiring 90% coverage for one new person calls for rank nine. With only eight sessions, no finite cutoff can supply that rank.</p>
+<p>Scaling divides each error by one plus the predicted rate. We then multiply the selected cutoff by the same factor when forming each interval. All lower bounds stop at zero. E4 fills missing Apple heart rate readings only.</p></details>
+</section></div>
+</main>
+<footer><a href="bands.json">Aggregate results</a><a href="transfer.html#forward">Window timing</a><a href="https://doi.org/10.5281/zenodo.6420886">WEEE source</a></footer>
+</body></html>

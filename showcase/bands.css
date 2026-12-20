@@ -1,0 +1,27 @@
+*{box-sizing:border-box}
+:root{font:1rem/1.55 system-ui,sans-serif;font-variant-numeric:tabular-nums;color:#123d37;background:#f5f8f5;--rule:#bccfc7}
+body{width:min(94%,64rem);margin:auto;padding-inline:.5rem}
+header,footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;padding:1.1rem 0}
+header{border-bottom:1px solid var(--rule)}header a:first-child{font-size:1.27rem;letter-spacing:-.045em;text-decoration:none;font-weight:800}
+a,summary{color:#006258;text-underline-offset:.2em;cursor:pointer}
+h1,h2,h3{line-height:1.16;letter-spacing:-.035em;margin:0}
+h1{max-width:23ch;font-size:clamp(2.1rem,5vw,3.5rem);margin-top:.6em}
+.lead{font-size:1.1rem;max-width:60ch;color:#405d56;margin:.7rem 0 1.6rem}
+h2{font-size:1.42rem}h3{font-weight:500;font-size:1rem;letter-spacing:0}
+form,.readouts,.lower{display:grid;grid-template-columns:1.15fr 1fr .8fr;gap:1rem}
+label{font-size:.91rem;font-weight:650;min-width:0}
+select{display:block;width:100%;font:inherit;font-weight:450;font-size:1rem;min-height:46px;padding:.6rem;margin-top:.35rem;color:inherit;background:white;border:1px solid #78928b;border-radius:.45rem}
+:focus-visible{outline:3px solid #a04422;outline-offset:3px}
+#result{background:#123d37;color:white;padding:clamp(1rem,3.4vw,2rem);margin:1.25rem 0 2rem;border-radius:1rem}
+.readouts{grid-template-columns:2fr 1fr;gap:2.2rem;margin-top:1.35rem}
+b{font-size:clamp(1.6rem,3.1vw,2rem);letter-spacing:-.04em}
+#strip,#pair{display:grid;grid-template-columns:repeat(57,1fr);gap:3px 2px;height:3.25rem;margin-top:.6rem}
+#pair{grid-template-columns:1fr 1fr;gap:5px}
+.readouts span{background:#8ce3c9;border-radius:2px}
+.readouts span.miss{background:repeating-linear-gradient(135deg,#ffb27f 0 4px,#88411c 4px 7px)}
+#caption{font-size:.9rem;color:#d4e8df;margin:1.2rem 0 0}
+.lower{grid-template-columns:1fr 1fr;gap:clamp(1rem,5vw,4rem)}
+table{border-collapse:collapse;width:100%}th,td{text-align:right;font-weight:500;padding:.65rem .4rem;border-bottom:1px solid var(--rule)}
+th:first-child{text-align:left}thead th{font-size:.9rem}tr.active{background:#deece5}tr.active th{font-weight:750}
+footer{border-top:1px solid var(--rule);margin-top:2rem}
+@media(max-width:680px){form,.lower,.readouts{grid-template-columns:1fr;gap:.75rem}.readouts{gap:1rem}#strip{grid-template-columns:repeat(38,1fr);height:4rem}#pair{height:1.5rem}table{font-size:.925rem}footer{font-size:.9rem}h1{font-size:2rem}.lead{font-size:1rem}#result{margin-bottom:1.35rem}th,td{padding:.55rem .28rem}}

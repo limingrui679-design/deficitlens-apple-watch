@@ -8,6 +8,8 @@ on:
       - ".github/workflows/weee-profile.yml"
       - "transfer/profile/**"
       - "transfer/forward.py"
+      - "transfer/bands.py"
+      - "showcase/bands.json"
       - "transfer/forward.json"
       - "transfer/sensors.py"
       - "src/deficitlens/**"
@@ -20,6 +22,8 @@ on:
       - ".github/workflows/weee-profile.yml"
       - "transfer/profile/**"
       - "transfer/forward.py"
+      - "transfer/bands.py"
+      - "showcase/bands.json"
       - "transfer/forward.json"
       - "transfer/sensors.py"
       - "src/deficitlens/**"
@@ -70,3 +74,6 @@ jobs:
         run: python -m transfer.profile.replay --input "$RUNNER_TEMP/weee/dataset.zip" --check
       - name: Compare native drift, frozen future windows and exact slopes across platforms
         run: python -m transfer.profile.portable --input "$RUNNER_TEMP/weee/dataset.zip" --check
+      - name: Rebuild the eight-person cutoffs against the four archived forecasts
+        if: runner.os == 'macOS'
+        run: DEFICITLENS_WEEE_ARCHIVE="$RUNNER_TEMP/weee/dataset.zip" python -m transfer.bands --check

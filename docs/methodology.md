@@ -93,10 +93,12 @@ Repeated windows violate ordinary row exchangeability for the intended new-perso
 Therefore the **primary cluster-robust interval** first takes the maximum residual within each
 calibration participant (and within participant/activity for Mondrian slices), then applies the
 same finite-sample conformal rank across participant scores. Activity radii require at least
-three calibration participants. This is deliberately wider and targets an unseen participant,
-while the compact window interval is retained as a diagnostic. Both coverages and widths are
-reported. Small calibration cohorts still mean the nominal rate is a target, not a guarantee for
-every subgroup.
+three calibration participants. The benchmark caps ranks at the largest observed score. With
+four calibration people the highest finite one-person rank supports 4/5 under exchangeability.
+Interpret the archived capped widths and coverage empirically. For a whole new session the
+uncapped API returns no finite interval when the requested order exceeds the number of people.
+The [calendar replay](../transfer/BANDS.md) separates windows, individuals and pairs on the same
+fixed forecast.
 
 ## Inference and subgroup analysis
 

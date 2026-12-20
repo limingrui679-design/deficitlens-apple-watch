@@ -1,0 +1,1589 @@
+{
+  "source_md5": "23e411c566f1c734e74e23fa76bd1ab0",
+  "fit_people": 7,
+  "fit_windows": 362,
+  "calibration_people": 8,
+  "calibration_windows": 335,
+  "test_people": 2,
+  "order90": 9,
+  "support": {
+    "1": [
+      0.11111111,
+      0.02222222
+    ],
+    "2": [
+      0.22222222,
+      0.06666667
+    ],
+    "3": [
+      0.33333333,
+      0.13333333
+    ],
+    "4": [
+      0.44444444,
+      0.22222222
+    ],
+    "5": [
+      0.55555556,
+      0.33333333
+    ],
+    "6": [
+      0.66666667,
+      0.46666667
+    ],
+    "7": [
+      0.77777778,
+      0.62222222
+    ],
+    "8": [
+      0.88888889,
+      0.8
+    ]
+  },
+  "results": {
+    "constant": {
+      "raw": {
+        "1": {
+          "last": {
+            "cutoff": 0.4447538,
+            "people": 0,
+            "windows": 114,
+            "hits": 2,
+            "width": 0.8895076
+          },
+          "pairs": 45,
+          "both": 1,
+          "individuals": 10,
+          "hits": 1318,
+          "windows": 4041,
+          "width": 1.382241,
+          "width_range": [
+            0.5666722,
+            5.3779562
+          ]
+        },
+        "2": {
+          "last": {
+            "cutoff": 3.0346243,
+            "people": 0,
+            "windows": 114,
+            "hits": 61,
+            "width": 6.0692486
+          },
+          "pairs": 45,
+          "both": 3,
+          "individuals": 20,
+          "hits": 3146,
+          "windows": 4041,
+          "width": 4.956945,
+          "width_range": [
+            3.4810264,
+            8.9695458
+          ]
+        },
+        "3": {
+          "last": {
+            "cutoff": 5.1894213,
+            "people": 1,
+            "windows": 114,
+            "hits": 113,
+            "width": 9.6622038
+          },
+          "pairs": 45,
+          "both": 6,
+          "individuals": 30,
+          "hits": 3720,
+          "windows": 4041,
+          "width": 6.602483,
+          "width_range": [
+            4.5425821,
+            10.0979475
+          ]
+        },
+        "4": {
+          "last": {
+            "cutoff": 6.0263317,
+            "people": 1,
+            "windows": 114,
+            "hits": 113,
+            "width": 10.802005
+          },
+          "pairs": 45,
+          "both": 10,
+          "individuals": 40,
+          "hits": 3912,
+          "windows": 4041,
+          "width": 7.799349,
+          "width_range": [
+            5.8982585,
+            10.802005
+          ]
+        },
+        "5": {
+          "last": {
+            "cutoff": 6.1340774,
+            "people": 1,
+            "windows": 114,
+            "hits": 113,
+            "width": 10.9353482
+          },
+          "pairs": 45,
+          "both": 15,
+          "individuals": 50,
+          "hits": 3952,
+          "windows": 4041,
+          "width": 8.228264,
+          "width_range": [
+            6.3789187,
+            10.9353482
+          ]
+        },
+        "6": {
+          "last": {
+            "cutoff": 6.2140705,
+            "people": 1,
+            "windows": 114,
+            "hits": 113,
+            "width": 11.034256
+          },
+          "pairs": 45,
+          "both": 21,
+          "individuals": 60,
+          "hits": 3966,
+          "windows": 4041,
+          "width": 8.340992,
+          "width_range": [
+            6.4589118,
+            11.034256
+          ]
+        },
+        "7": {
+          "last": {
+            "cutoff": 7.3633975,
+            "people": 2,
+            "windows": 114,
+            "hits": 114,
+            "width": 12.4391636
+          },
+          "pairs": 45,
+          "both": 28,
+          "individuals": 70,
+          "hits": 3976,
+          "windows": 4041,
+          "width": 9.161339,
+          "width_range": [
+            6.5240011,
+            12.4391636
+          ]
+        },
+        "8": {
+          "last": {
+            "cutoff": 7.6998771,
+            "people": 2,
+            "windows": 114,
+            "hits": 114,
+            "width": 12.8228163
+          },
+          "pairs": 45,
+          "both": 36,
+          "individuals": 80,
+          "hits": 4018,
+          "windows": 4041,
+          "width": 9.896793,
+          "width_range": [
+            7.804225,
+            12.8228163
+          ]
+        }
+      },
+      "activity": {
+        "1": {
+          "last": {
+            "cutoff": 0.5161891,
+            "people": 0,
+            "windows": 114,
+            "hits": 64,
+            "width": 0.871458
+          },
+          "pairs": 45,
+          "both": 1,
+          "individuals": 10,
+          "hits": 2432,
+          "windows": 4041,
+          "width": 1.201418,
+          "width_range": [
+            0.7964468,
+            3.2484296
+          ]
+        },
+        "2": {
+          "last": {
+            "cutoff": 1.890804,
+            "people": 0,
+            "windows": 114,
+            "hits": 93,
+            "width": 3.1619187
+          },
+          "pairs": 45,
+          "both": 3,
+          "individuals": 20,
+          "hits": 3274,
+          "windows": 4041,
+          "width": 3.194215,
+          "width_range": [
+            2.7056358,
+            4.6269217
+          ]
+        },
+        "3": {
+          "last": {
+            "cutoff": 2.1972354,
+            "people": 0,
+            "windows": 114,
+            "hits": 103,
+            "width": 3.5973843
+          },
+          "pairs": 45,
+          "both": 6,
+          "individuals": 30,
+          "hits": 3435,
+          "windows": 4041,
+          "width": 3.772538,
+          "width_range": [
+            3.2317227,
+            4.8223918
+          ]
+        },
+        "4": {
+          "last": {
+            "cutoff": 2.7386053,
+            "people": 0,
+            "windows": 114,
+            "hits": 106,
+            "width": 4.3190998
+          },
+          "pairs": 45,
+          "both": 10,
+          "individuals": 40,
+          "hits": 3535,
+          "windows": 4041,
+          "width": 4.837427,
+          "width_range": [
+            3.4010003,
+            8.2072514
+          ]
+        },
+        "5": {
+          "last": {
+            "cutoff": 5.3916835,
+            "people": 1,
+            "windows": 114,
+            "hits": 108,
+            "width": 7.7026775
+          },
+          "pairs": 45,
+          "both": 15,
+          "individuals": 50,
+          "hits": 3765,
+          "windows": 4041,
+          "width": 6.524871,
+          "width_range": [
+            3.9510206,
+            8.2283878
+          ]
+        },
+        "6": {
+          "last": {
+            "cutoff": 5.4128199,
+            "people": 1,
+            "windows": 114,
+            "hits": 108,
+            "width": 7.7238139
+          },
+          "pairs": 45,
+          "both": 21,
+          "individuals": 60,
+          "hits": 3939,
+          "windows": 4041,
+          "width": 7.312811,
+          "width_range": [
+            5.9581692,
+            8.5491269
+          ]
+        },
+        "7": {
+          "last": {
+            "cutoff": 5.733559,
+            "people": 1,
+            "windows": 114,
+            "hits": 108,
+            "width": 8.044553
+          },
+          "pairs": 45,
+          "both": 28,
+          "individuals": 70,
+          "hits": 3963,
+          "windows": 4041,
+          "width": 7.871218,
+          "width_range": [
+            6.6756754,
+            9.2014826
+          ]
+        },
+        "8": {
+          "last": {
+            "cutoff": 6.3859147,
+            "people": 1,
+            "windows": 114,
+            "hits": 109,
+            "width": 8.6969087
+          },
+          "pairs": 45,
+          "both": 36,
+          "individuals": 80,
+          "hits": 3993,
+          "windows": 4041,
+          "width": 8.719042,
+          "width_range": [
+            7.5184392,
+            9.9445983
+          ]
+        }
+      },
+      "apple": {
+        "1": {
+          "last": {
+            "cutoff": 0.4037539,
+            "people": 0,
+            "windows": 114,
+            "hits": 56,
+            "width": 0.7833485
+          },
+          "pairs": 45,
+          "both": 1,
+          "individuals": 10,
+          "hits": 2232,
+          "windows": 4041,
+          "width": 1.215556,
+          "width_range": [
+            0.6514204,
+            3.3511281
+          ]
+        },
+        "2": {
+          "last": {
+            "cutoff": 2.4031557,
+            "people": 0,
+            "windows": 114,
+            "hits": 95,
+            "width": 4.1102597
+          },
+          "pairs": 45,
+          "both": 3,
+          "individuals": 20,
+          "hits": 3546,
+          "windows": 4041,
+          "width": 3.856034,
+          "width_range": [
+            3.1807489,
+            4.5992037
+          ]
+        },
+        "3": {
+          "last": {
+            "cutoff": 2.5387246,
+            "people": 0,
+            "windows": 114,
+            "hits": 99,
+            "width": 4.3163028
+          },
+          "pairs": 45,
+          "both": 6,
+          "individuals": 30,
+          "hits": 3651,
+          "windows": 4041,
+          "width": 4.342515,
+          "width_range": [
+            3.5286436,
+            6.1880716
+          ]
+        },
+        "4": {
+          "last": {
+            "cutoff": 2.8707857,
+            "people": 0,
+            "windows": 114,
+            "hits": 104,
+            "width": 4.769407
+          },
+          "pairs": 45,
+          "both": 10,
+          "individuals": 40,
+          "hits": 3795,
+          "windows": 4041,
+          "width": 5.335463,
+          "width_range": [
+            4.1736949,
+            6.9371602
+          ]
+        },
+        "5": {
+          "last": {
+            "cutoff": 4.3899347,
+            "people": 1,
+            "windows": 114,
+            "hits": 107,
+            "width": 6.7946272
+          },
+          "pairs": 45,
+          "both": 15,
+          "individuals": 50,
+          "hits": 3895,
+          "windows": 4041,
+          "width": 6.27948,
+          "width_range": [
+            5.0683216,
+            7.5940205
+          ]
+        },
+        "6": {
+          "last": {
+            "cutoff": 4.9444421,
+            "people": 1,
+            "windows": 114,
+            "hits": 108,
+            "width": 7.4511762
+          },
+          "pairs": 45,
+          "both": 21,
+          "individuals": 60,
+          "hits": 3939,
+          "windows": 4041,
+          "width": 6.776461,
+          "width_range": [
+            5.6303224,
+            7.6827994
+          ]
+        },
+        "7": {
+          "last": {
+            "cutoff": 5.0201653,
+            "people": 1,
+            "windows": 114,
+            "hits": 108,
+            "width": 7.5399552
+          },
+          "pairs": 45,
+          "both": 28,
+          "individuals": 70,
+          "hits": 3965,
+          "windows": 4041,
+          "width": 7.369369,
+          "width_range": [
+            6.1718572,
+            8.5479803
+          ]
+        },
+        "8": {
+          "last": {
+            "cutoff": 5.7223656,
+            "people": 1,
+            "windows": 114,
+            "hits": 109,
+            "width": 8.3583871
+          },
+          "pairs": 45,
+          "both": 36,
+          "individuals": 80,
+          "hits": 3993,
+          "windows": 4041,
+          "width": 8.466923,
+          "width_range": [
+            6.9289633,
+            9.7109447
+          ]
+        }
+      },
+      "switch": {
+        "1": {
+          "last": {
+            "cutoff": 0.4037539,
+            "people": 0,
+            "windows": 114,
+            "hits": 56,
+            "width": 0.7833485
+          },
+          "pairs": 45,
+          "both": 1,
+          "individuals": 10,
+          "hits": 2256,
+          "windows": 4041,
+          "width": 1.213772,
+          "width_range": [
+            0.6490289,
+            3.3464825
+          ]
+        },
+        "2": {
+          "last": {
+            "cutoff": 2.4031557,
+            "people": 0,
+            "windows": 114,
+            "hits": 95,
+            "width": 4.1102597
+          },
+          "pairs": 45,
+          "both": 3,
+          "individuals": 20,
+          "hits": 3546,
+          "windows": 4041,
+          "width": 3.853982,
+          "width_range": [
+            3.174252,
+            4.5958509
+          ]
+        },
+        "3": {
+          "last": {
+            "cutoff": 2.5387246,
+            "people": 0,
+            "windows": 114,
+            "hits": 99,
+            "width": 4.3163028
+          },
+          "pairs": 45,
+          "both": 6,
+          "individuals": 30,
+          "hits": 3651,
+          "windows": 4041,
+          "width": 4.341824,
+          "width_range": [
+            3.5224152,
+            6.190085
+          ]
+        },
+        "4": {
+          "last": {
+            "cutoff": 2.8707857,
+            "people": 0,
+            "windows": 114,
+            "hits": 104,
+            "width": 4.769407
+          },
+          "pairs": 45,
+          "both": 10,
+          "individuals": 40,
+          "hits": 3795,
+          "windows": 4041,
+          "width": 5.337841,
+          "width_range": [
+            4.1714898,
+            6.9391782
+          ]
+        },
+        "5": {
+          "last": {
+            "cutoff": 4.3899347,
+            "people": 1,
+            "windows": 114,
+            "hits": 107,
+            "width": 6.7946272
+          },
+          "pairs": 45,
+          "both": 15,
+          "individuals": 50,
+          "hits": 3895,
+          "windows": 4041,
+          "width": 6.282449,
+          "width_range": [
+            5.0620933,
+            7.5960385
+          ]
+        },
+        "6": {
+          "last": {
+            "cutoff": 4.9444421,
+            "people": 1,
+            "windows": 114,
+            "hits": 108,
+            "width": 7.4511762
+          },
+          "pairs": 45,
+          "both": 21,
+          "individuals": 60,
+          "hits": 3939,
+          "windows": 4041,
+          "width": 6.779576,
+          "width_range": [
+            5.6240941,
+            7.6848174
+          ]
+        },
+        "7": {
+          "last": {
+            "cutoff": 5.0201653,
+            "people": 1,
+            "windows": 114,
+            "hits": 108,
+            "width": 7.5399552
+          },
+          "pairs": 45,
+          "both": 28,
+          "individuals": 70,
+          "hits": 3965,
+          "windows": 4041,
+          "width": 7.3744,
+          "width_range": [
+            6.167879,
+            8.5477706
+          ]
+        },
+        "8": {
+          "last": {
+            "cutoff": 5.7223656,
+            "people": 1,
+            "windows": 114,
+            "hits": 109,
+            "width": 8.3583871
+          },
+          "pairs": 45,
+          "both": 36,
+          "individuals": 80,
+          "hits": 3993,
+          "windows": 4041,
+          "width": 8.47359,
+          "width_range": [
+            6.924985,
+            9.7106723
+          ]
+        }
+      },
+      "paired": {
+        "1": {
+          "last": {
+            "cutoff": 0.4227757,
+            "people": 0,
+            "windows": 114,
+            "hits": 58,
+            "width": 0.8150435
+          },
+          "pairs": 45,
+          "both": 1,
+          "individuals": 10,
+          "hits": 2304,
+          "windows": 4041,
+          "width": 1.239716,
+          "width_range": [
+            0.6780533,
+            3.3506885
+          ]
+        },
+        "2": {
+          "last": {
+            "cutoff": 2.4066194,
+            "people": 0,
+            "windows": 114,
+            "hits": 95,
+            "width": 4.115691
+          },
+          "pairs": 45,
+          "both": 3,
+          "individuals": 20,
+          "hits": 3546,
+          "windows": 4041,
+          "width": 3.858519,
+          "width_range": [
+            3.1815725,
+            4.5733845
+          ]
+        },
+        "3": {
+          "last": {
+            "cutoff": 2.5454124,
+            "people": 0,
+            "windows": 114,
+            "hits": 99,
+            "width": 4.3263716
+          },
+          "pairs": 45,
+          "both": 6,
+          "individuals": 30,
+          "hits": 3651,
+          "windows": 4041,
+          "width": 4.337868,
+          "width_range": [
+            3.505145,
+            6.190085
+          ]
+        },
+        "4": {
+          "last": {
+            "cutoff": 2.8537457,
+            "people": 0,
+            "windows": 114,
+            "hits": 104,
+            "width": 4.7466905
+          },
+          "pairs": 45,
+          "both": 10,
+          "individuals": 40,
+          "hits": 3795,
+          "windows": 4041,
+          "width": 5.330644,
+          "width_range": [
+            4.1536252,
+            6.9391782
+          ]
+        },
+        "5": {
+          "last": {
+            "cutoff": 4.3899347,
+            "people": 1,
+            "windows": 114,
+            "hits": 107,
+            "width": 6.7946272
+          },
+          "pairs": 45,
+          "both": 15,
+          "individuals": 50,
+          "hits": 3895,
+          "windows": 4041,
+          "width": 6.282449,
+          "width_range": [
+            5.0620933,
+            7.5960385
+          ]
+        },
+        "6": {
+          "last": {
+            "cutoff": 4.9444421,
+            "people": 1,
+            "windows": 114,
+            "hits": 108,
+            "width": 7.4511762
+          },
+          "pairs": 45,
+          "both": 21,
+          "individuals": 60,
+          "hits": 3939,
+          "windows": 4041,
+          "width": 6.775934,
+          "width_range": [
+            5.6240941,
+            7.6765509
+          ]
+        },
+        "7": {
+          "last": {
+            "cutoff": 5.0131144,
+            "people": 1,
+            "windows": 114,
+            "hits": 108,
+            "width": 7.5316886
+          },
+          "pairs": 45,
+          "both": 28,
+          "individuals": 70,
+          "hits": 3965,
+          "windows": 4041,
+          "width": 7.371971,
+          "width_range": [
+            6.1600677,
+            8.5477706
+          ]
+        },
+        "8": {
+          "last": {
+            "cutoff": 5.7223656,
+            "people": 1,
+            "windows": 114,
+            "hits": 109,
+            "width": 8.3583871
+          },
+          "pairs": 45,
+          "both": 36,
+          "individuals": 80,
+          "hits": 3993,
+          "windows": 4041,
+          "width": 8.473417,
+          "width_range": [
+            6.924985,
+            9.7106723
+          ]
+        }
+      }
+    },
+    "scaled": {
+      "raw": {
+        "1": {
+          "last": {
+            "cutoff": 0.4023255,
+            "people": 0,
+            "windows": 114,
+            "hits": 48,
+            "width": 5.0406633
+          },
+          "pairs": 45,
+          "both": 1,
+          "individuals": 10,
+          "hits": 2128,
+          "windows": 4041,
+          "width": 2.906745,
+          "width_range": [
+            1.0076154,
+            5.6190443
+          ]
+        },
+        "2": {
+          "last": {
+            "cutoff": 2.806992,
+            "people": 2,
+            "windows": 114,
+            "hits": 114,
+            "width": 22.8485572
+          },
+          "pairs": 45,
+          "both": 3,
+          "individuals": 20,
+          "hits": 2992,
+          "windows": 4041,
+          "width": 5.617104,
+          "width_range": [
+            1.2364611,
+            22.8485572
+          ]
+        },
+        "3": {
+          "last": {
+            "cutoff": 3.2685774,
+            "people": 2,
+            "windows": 114,
+            "hits": 114,
+            "width": 25.7401168
+          },
+          "pairs": 45,
+          "both": 6,
+          "individuals": 30,
+          "hits": 3357,
+          "windows": 4041,
+          "width": 9.542552,
+          "width_range": [
+            1.9069762,
+            25.7401168
+          ]
+        },
+        "4": {
+          "last": {
+            "cutoff": 3.3309071,
+            "people": 2,
+            "windows": 114,
+            "hits": 114,
+            "width": 26.1305756
+          },
+          "pairs": 45,
+          "both": 10,
+          "individuals": 40,
+          "hits": 3831,
+          "windows": 4041,
+          "width": 13.36536,
+          "width_range": [
+            4.3137014,
+            26.1305756
+          ]
+        },
+        "5": {
+          "last": {
+            "cutoff": 3.9476518,
+            "people": 2,
+            "windows": 114,
+            "hits": 114,
+            "width": 29.9941167
+          },
+          "pairs": 45,
+          "both": 15,
+          "individuals": 50,
+          "hits": 3866,
+          "windows": 4041,
+          "width": 14.740313,
+          "width_range": [
+            4.391292,
+            29.9941167
+          ]
+        },
+        "6": {
+          "last": {
+            "cutoff": 4.6372652,
+            "people": 2,
+            "windows": 114,
+            "hits": 114,
+            "width": 34.3141376
+          },
+          "pairs": 45,
+          "both": 21,
+          "individuals": 60,
+          "hits": 3882,
+          "windows": 4041,
+          "width": 17.188991,
+          "width_range": [
+            5.1590412,
+            34.3141376
+          ]
+        },
+        "7": {
+          "last": {
+            "cutoff": 5.0326359,
+            "people": 2,
+            "windows": 114,
+            "hits": 114,
+            "width": 36.7909017
+          },
+          "pairs": 45,
+          "both": 28,
+          "individuals": 70,
+          "hits": 3916,
+          "windows": 4041,
+          "width": 19.311645,
+          "width_range": [
+            6.0175005,
+            36.7909017
+          ]
+        },
+        "8": {
+          "last": {
+            "cutoff": 7.3633975,
+            "people": 2,
+            "windows": 114,
+            "hits": 114,
+            "width": 51.3917469
+          },
+          "pairs": 45,
+          "both": 36,
+          "individuals": 80,
+          "hits": 3980,
+          "windows": 4041,
+          "width": 26.623465,
+          "width_range": [
+            6.5096743,
+            51.3917469
+          ]
+        }
+      },
+      "activity": {
+        "1": {
+          "last": {
+            "cutoff": 0.4992049,
+            "people": 0,
+            "windows": 114,
+            "hits": 100,
+            "width": 3.1448085
+          },
+          "pairs": 45,
+          "both": 1,
+          "individuals": 10,
+          "hits": 3315,
+          "windows": 4041,
+          "width": 2.64497,
+          "width_range": [
+            1.4943756,
+            3.7346811
+          ]
+        },
+        "2": {
+          "last": {
+            "cutoff": 0.6362672,
+            "people": 0,
+            "windows": 114,
+            "hits": 106,
+            "width": 4.0051334
+          },
+          "pairs": 45,
+          "both": 3,
+          "individuals": 20,
+          "hits": 3493,
+          "windows": 4041,
+          "width": 3.417579,
+          "width_range": [
+            1.6805785,
+            5.4445044
+          ]
+        },
+        "3": {
+          "last": {
+            "cutoff": 0.7393832,
+            "people": 0,
+            "windows": 114,
+            "hits": 106,
+            "width": 4.5772538
+          },
+          "pairs": 45,
+          "both": 6,
+          "individuals": 30,
+          "hits": 3534,
+          "windows": 4041,
+          "width": 3.863799,
+          "width_range": [
+            1.7583714,
+            6.2642432
+          ]
+        },
+        "4": {
+          "last": {
+            "cutoff": 0.7872409,
+            "people": 0,
+            "windows": 114,
+            "hits": 106,
+            "width": 4.830274
+          },
+          "pairs": 45,
+          "both": 10,
+          "individuals": 40,
+          "hits": 3598,
+          "windows": 4041,
+          "width": 4.809212,
+          "width_range": [
+            2.0694735,
+            9.7382847
+          ]
+        },
+        "5": {
+          "last": {
+            "cutoff": 1.8143346,
+            "people": 1,
+            "windows": 114,
+            "hits": 108,
+            "width": 8.318245
+          },
+          "pairs": 45,
+          "both": 15,
+          "individuals": 50,
+          "hits": 3818,
+          "windows": 4041,
+          "width": 6.279126,
+          "width_range": [
+            3.3038708,
+            9.765423
+          ]
+        },
+        "6": {
+          "last": {
+            "cutoff": 1.8214471,
+            "people": 1,
+            "windows": 114,
+            "hits": 108,
+            "width": 8.3417945
+          },
+          "pairs": 45,
+          "both": 21,
+          "individuals": 60,
+          "hits": 3948,
+          "windows": 4041,
+          "width": 6.904888,
+          "width_range": [
+            3.3601215,
+            10.1772398
+          ]
+        },
+        "7": {
+          "last": {
+            "cutoff": 1.9293778,
+            "people": 1,
+            "windows": 114,
+            "hits": 108,
+            "width": 8.6991524
+          },
+          "pairs": 45,
+          "both": 28,
+          "individuals": 70,
+          "hits": 3965,
+          "windows": 4041,
+          "width": 7.41168,
+          "width_range": [
+            3.8661498,
+            11.0148398
+          ]
+        },
+        "8": {
+          "last": {
+            "cutoff": 2.1488995,
+            "people": 1,
+            "windows": 114,
+            "hits": 109,
+            "width": 9.4259874
+          },
+          "pairs": 45,
+          "both": 36,
+          "individuals": 80,
+          "hits": 3993,
+          "windows": 4041,
+          "width": 8.194643,
+          "width_range": [
+            4.2525845,
+            11.9689721
+          ]
+        }
+      },
+      "apple": {
+        "1": {
+          "last": {
+            "cutoff": 0.3521752,
+            "people": 0,
+            "windows": 114,
+            "hits": 90,
+            "width": 2.5853647
+          },
+          "pairs": 45,
+          "both": 1,
+          "individuals": 10,
+          "hits": 3060,
+          "windows": 4041,
+          "width": 2.111787,
+          "width_range": [
+            1.2089809,
+            2.9123071
+          ]
+        },
+        "2": {
+          "last": {
+            "cutoff": 0.4381426,
+            "people": 0,
+            "windows": 114,
+            "hits": 94,
+            "width": 3.1894668
+          },
+          "pairs": 45,
+          "both": 3,
+          "individuals": 20,
+          "hits": 3352,
+          "windows": 4041,
+          "width": 3.012526,
+          "width_range": [
+            1.7843511,
+            6.8250937
+          ]
+        },
+        "3": {
+          "last": {
+            "cutoff": 0.9246813,
+            "people": 1,
+            "windows": 114,
+            "hits": 107,
+            "width": 6.1900748
+          },
+          "pairs": 45,
+          "both": 6,
+          "individuals": 30,
+          "hits": 3681,
+          "windows": 4041,
+          "width": 4.415385,
+          "width_range": [
+            2.2991492,
+            7.5073522
+          ]
+        },
+        "4": {
+          "last": {
+            "cutoff": 1.0924915,
+            "people": 1,
+            "windows": 114,
+            "hits": 107,
+            "width": 6.8169669
+          },
+          "pairs": 45,
+          "both": 10,
+          "individuals": 40,
+          "hits": 3831,
+          "windows": 4041,
+          "width": 5.195045,
+          "width_range": [
+            2.5867972,
+            7.5574486
+          ]
+        },
+        "5": {
+          "last": {
+            "cutoff": 1.1048133,
+            "people": 1,
+            "windows": 114,
+            "hits": 107,
+            "width": 6.8629979
+          },
+          "pairs": 45,
+          "both": 15,
+          "individuals": 50,
+          "hits": 3871,
+          "windows": 4041,
+          "width": 5.659372,
+          "width_range": [
+            2.6079184,
+            8.6283303
+          ]
+        },
+        "6": {
+          "last": {
+            "cutoff": 1.3682103,
+            "people": 1,
+            "windows": 114,
+            "hits": 108,
+            "width": 7.8469758
+          },
+          "pairs": 45,
+          "both": 21,
+          "individuals": 60,
+          "hits": 3933,
+          "windows": 4041,
+          "width": 6.189044,
+          "width_range": [
+            3.1778421,
+            8.9092234
+          ]
+        },
+        "7": {
+          "last": {
+            "cutoff": 1.4372995,
+            "people": 1,
+            "windows": 114,
+            "hits": 108,
+            "width": 8.105074
+          },
+          "pairs": 45,
+          "both": 28,
+          "individuals": 70,
+          "hits": 3974,
+          "windows": 4041,
+          "width": 6.640999,
+          "width_range": [
+            3.4123818,
+            9.4655168
+          ]
+        },
+        "8": {
+          "last": {
+            "cutoff": 1.5741269,
+            "people": 1,
+            "windows": 114,
+            "hits": 108,
+            "width": 8.6162233
+          },
+          "pairs": 45,
+          "both": 36,
+          "individuals": 80,
+          "hits": 3986,
+          "windows": 4041,
+          "width": 7.699344,
+          "width_range": [
+            4.0438847,
+            10.9633482
+          ]
+        }
+      },
+      "switch": {
+        "1": {
+          "last": {
+            "cutoff": 0.3521752,
+            "people": 0,
+            "windows": 114,
+            "hits": 90,
+            "width": 2.5853647
+          },
+          "pairs": 45,
+          "both": 1,
+          "individuals": 10,
+          "hits": 3052,
+          "windows": 4041,
+          "width": 2.115433,
+          "width_range": [
+            1.1999446,
+            2.9045155
+          ]
+        },
+        "2": {
+          "last": {
+            "cutoff": 0.4381426,
+            "people": 0,
+            "windows": 114,
+            "hits": 94,
+            "width": 3.1894668
+          },
+          "pairs": 45,
+          "both": 3,
+          "individuals": 20,
+          "hits": 3352,
+          "windows": 4041,
+          "width": 3.017905,
+          "width_range": [
+            1.7739692,
+            6.8235855
+          ]
+        },
+        "3": {
+          "last": {
+            "cutoff": 0.9246813,
+            "people": 1,
+            "windows": 114,
+            "hits": 107,
+            "width": 6.1900748
+          },
+          "pairs": 45,
+          "both": 6,
+          "individuals": 30,
+          "hits": 3678,
+          "windows": 4041,
+          "width": 4.425094,
+          "width_range": [
+            2.2871616,
+            7.5057125
+          ]
+        },
+        "4": {
+          "last": {
+            "cutoff": 1.0924915,
+            "people": 1,
+            "windows": 114,
+            "hits": 107,
+            "width": 6.8169669
+          },
+          "pairs": 45,
+          "both": 10,
+          "individuals": 40,
+          "hits": 3826,
+          "windows": 4041,
+          "width": 5.20872,
+          "width_range": [
+            2.5737644,
+            7.5557993
+          ]
+        },
+        "5": {
+          "last": {
+            "cutoff": 1.1048133,
+            "people": 1,
+            "windows": 114,
+            "hits": 107,
+            "width": 6.8629979
+          },
+          "pairs": 45,
+          "both": 15,
+          "individuals": 50,
+          "hits": 3871,
+          "windows": 4041,
+          "width": 5.674457,
+          "width_range": [
+            2.5948089,
+            8.6264746
+          ]
+        },
+        "6": {
+          "last": {
+            "cutoff": 1.3682103,
+            "people": 1,
+            "windows": 114,
+            "hits": 108,
+            "width": 7.8469758
+          },
+          "pairs": 45,
+          "both": 21,
+          "individuals": 60,
+          "hits": 3933,
+          "windows": 4041,
+          "width": 6.20522,
+          "width_range": [
+            3.1626618,
+            8.9073135
+          ]
+        },
+        "7": {
+          "last": {
+            "cutoff": 1.4372995,
+            "people": 1,
+            "windows": 114,
+            "hits": 108,
+            "width": 8.105074
+          },
+          "pairs": 45,
+          "both": 28,
+          "individuals": 70,
+          "hits": 3974,
+          "windows": 4041,
+          "width": 6.658041,
+          "width_range": [
+            3.3963493,
+            9.4634997
+          ]
+        },
+        "8": {
+          "last": {
+            "cutoff": 1.5741269,
+            "people": 1,
+            "windows": 114,
+            "hits": 108,
+            "width": 8.6162233
+          },
+          "pairs": 45,
+          "both": 36,
+          "individuals": 80,
+          "hits": 3986,
+          "windows": 4041,
+          "width": 7.71879,
+          "width_range": [
+            4.0255576,
+            10.9610424
+          ]
+        }
+      },
+      "paired": {
+        "1": {
+          "last": {
+            "cutoff": 0.3749887,
+            "people": 0,
+            "windows": 114,
+            "hits": 92,
+            "width": 2.7456773
+          },
+          "pairs": 45,
+          "both": 1,
+          "individuals": 10,
+          "hits": 3148,
+          "windows": 4041,
+          "width": 2.227151,
+          "width_range": [
+            1.1999446,
+            2.9540051
+          ]
+        },
+        "2": {
+          "last": {
+            "cutoff": 0.4381426,
+            "people": 0,
+            "windows": 114,
+            "hits": 94,
+            "width": 3.1894668
+          },
+          "pairs": 45,
+          "both": 3,
+          "individuals": 20,
+          "hits": 3352,
+          "windows": 4041,
+          "width": 3.018453,
+          "width_range": [
+            1.7739692,
+            6.8344823
+          ]
+        },
+        "3": {
+          "last": {
+            "cutoff": 0.927362,
+            "people": 1,
+            "windows": 114,
+            "hits": 107,
+            "width": 6.2000892
+          },
+          "pairs": 45,
+          "both": 6,
+          "individuals": 30,
+          "hits": 3678,
+          "windows": 4041,
+          "width": 4.430787,
+          "width_range": [
+            2.29174,
+            7.5302625
+          ]
+        },
+        "4": {
+          "last": {
+            "cutoff": 1.098531,
+            "people": 1,
+            "windows": 114,
+            "hits": 107,
+            "width": 6.839529
+          },
+          "pairs": 45,
+          "both": 10,
+          "individuals": 40,
+          "hits": 3826,
+          "windows": 4041,
+          "width": 5.219494,
+          "width_range": [
+            2.5840794,
+            7.5557993
+          ]
+        },
+        "5": {
+          "last": {
+            "cutoff": 1.1048133,
+            "people": 1,
+            "windows": 114,
+            "hits": 107,
+            "width": 6.8629979
+          },
+          "pairs": 45,
+          "both": 15,
+          "individuals": 50,
+          "hits": 3871,
+          "windows": 4041,
+          "width": 5.67381,
+          "width_range": [
+            2.5948089,
+            8.6080111
+          ]
+        },
+        "6": {
+          "last": {
+            "cutoff": 1.3636681,
+            "people": 1,
+            "windows": 114,
+            "hits": 108,
+            "width": 7.8300074
+          },
+          "pairs": 45,
+          "both": 21,
+          "individuals": 60,
+          "hits": 3933,
+          "windows": 4041,
+          "width": 6.19951,
+          "width_range": [
+            3.1626618,
+            8.9073135
+          ]
+        },
+        "7": {
+          "last": {
+            "cutoff": 1.4372995,
+            "people": 1,
+            "windows": 114,
+            "hits": 108,
+            "width": 8.105074
+          },
+          "pairs": 45,
+          "both": 28,
+          "individuals": 70,
+          "hits": 3974,
+          "windows": 4041,
+          "width": 6.657073,
+          "width_range": [
+            3.3963493,
+            9.4634997
+          ]
+        },
+        "8": {
+          "last": {
+            "cutoff": 1.5741269,
+            "people": 1,
+            "windows": 114,
+            "hits": 108,
+            "width": 8.6162233
+          },
+          "pairs": 45,
+          "both": 36,
+          "individuals": 80,
+          "hits": 3986,
+          "windows": 4041,
+          "width": 7.71879,
+          "width_range": [
+            4.0255576,
+            10.9610424
+          ]
+        }
+      }
+    }
+  }
+}

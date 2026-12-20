@@ -40,6 +40,8 @@ The frozen cycling correction increases error for all four watches. With ten loc
 
 **[How many exclusions would reverse that result?](transfer/frontier.md)** Even refitting on the most favourable 8 or more of 16 source participants and scoring on the most favourable 31 or more of 41 external sessions, the correction adds at least 48.70 kcal of mean absolute error on Apple. Fitbit is the first watch for which a reversal becomes possible, after excluding 18 external sessions.
 
+**[Which watch travels better?](https://limingrui679-design.github.io/deficitlens-apple-watch/field.html)** Choosing a watch for each activity with five local wearers gives 19.77% error on those five and 21.82% on the other 25. Across all 142,506 splits, that choice never beat using Apple throughout on the same test wearers. [Study design and independent enumeration](transfer/FIELD_CHOICE.md)
+
 **[Would the calibration travel outdoors?](transfer/outdoors.md)** The outdoor study releases percentage errors without their signs. Even the most favourable directions leave the fixed correction worse on both devices across 26 paired rides. The conclusion becomes uncertain after refitting on selected source subsets.
 
 [**Does a band detect a change in cycling effort?**](transfer/load_steps/README.md) Twenty riders moved from 30 to 60 W in 10 W steps. Across 57 steps recorded by both KEEP and Xiaomi, the typical change for other riders predicted the change in measured energy within 0.73 kcal on average. Both bands beat assuming no change. Neither improved on the workload benchmark. [Check which devices reproduce the published table](transfer/load_steps/README.md#source-audit).

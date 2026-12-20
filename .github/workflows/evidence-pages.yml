@@ -20,6 +20,7 @@ jobs:
       - name: Verify matched laboratory totals and participant sensitivity
         run: |
           python3 scripts/bout_totals.py
+          node --test tests/field-choice.test.mjs
           cmp transfer/split_envelope.json showcase/split-envelope.json
           cmp transfer/signal_value.json showcase/signal-value.json
           node --test tests/bout-influence.test.mjs tests/split-envelope.test.mjs tests/signal-value.test.mjs

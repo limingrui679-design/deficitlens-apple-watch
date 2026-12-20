@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Which watch travels better? · DeficitLens</title>
+  <meta name="description" content="Compare two watch setups across laboratory and outdoor activities. See how reusing the calibration group changes measured error.">
+  <link rel="stylesheet" href="field.css">
+  <script defer src="field-data.js"></script>
+  <script defer src="field.js"></script>
+</head>
+<body>
+  <header>
+    <a href="./">DeficitLens</a>
+    <a href="transfer.html">All device comparisons ↗</a>
+  </header>
+  <main>
+    <p class="eyebrow">Outdoors &nbsp; / &nbsp; 30 wearers &nbsp; / &nbsp; 109 paired results</p>
+    <h1>Which watch travels better?</h1>
+    <p class="lead">In the lab, Apple led for walking and cycling. Fitbit led for jogging. Outdoors, the running result flipped. Can a small local comparison help choose between these setups?</p>
+    <section class="study" aria-labelledby="experiment">
+      <div class="intro">
+        <h2 id="experiment">Choose on one group. Score on another.</h2>
+        <button type="button" id="reset">Reset</button>
+      </div>
+      <fieldset>
+        <legend>Outdoor comparison</legend>
+        <div class="filters">
+          <label>Who is included
+            <select id="cohort">
+              <option value="all">All 30 wearers</option>
+              <option value="complete">19 with all four activities</option>
+            </select>
+          </label>
+          <label>How to choose per activity
+            <select id="rule">
+              <option value="mean">Lower average error</option>
+              <option value="majority">More people with lower error</option>
+            </select>
+          </label>
+          <label>People used to choose
+            <select id="budget"></select>
+          </label>
+        </div>
+      </fieldset>
+      <noscript>Enable JavaScript for the comparison. See the linked study files for the activity data.</noscript>
+      <div class="chart" aria-labelledby="measure" role="group">
+        <div class="axes"><strong id="measure">Average absolute percentage error</strong><span>Lower is better ↓</span></div>
+        <div class="row held"><span id="newLabel">Unseen wearers</span><div class="track"><i id="newBar"></i></div><strong id="newValue"></strong></div>
+        <div class="row reuse" id="reuseRow"><span id="oldLabel">Reused wearers</span><div class="track"><i id="oldBar"></i></div><strong id="oldValue"></strong></div>
+        <div class="row ref"><span>Apple for all activities</span><div class="track"><i id="refBar"></i></div><strong id="refValue"></strong></div>
+        <div class="row scale" aria-hidden="true"><span></span><div><span>0</span><span>10</span><span>20</span><span>30%</span></div></div>
+      </div>
+      <div class="result" role="status">
+        <p id="finding"></p>
+        <p id="protocol"></p>
+      </div>
+      <p class="note" id="bounds"></p>
+    </section>
+    <section class="below">
+      <div>
+        <h2>Where the lab choice changes</h2>
+        <p>The two walking conditions share one laboratory decision. The table uses all available outdoor pairs. Each row compares reported percentage errors on the same wearers.</p>
+      </div>
+      <table>
+        <caption>Outdoor error by activity</caption>
+        <thead><tr><th scope="col">Activity</th><th scope="col">Pairs</th><th scope="col">Apple</th><th scope="col">Fitbit</th></tr></thead>
+        <tbody id="tasks"></tbody>
+      </table>
+    </section>
+    <details>
+      <summary>Study design, device versions and source files</summary>
+      <p>The Bath laboratory study used an Apple Watch and Fitbit Charge HR. The outdoor data pair an Apple Watch Series 1 in activity-specific mode with a Fitbit Charge 4. Place, hardware and protocol change together. These results describe the tested setups.</p>
+      <p>Each wearer receives equal weight. We average over that person's paired activities first. Each calibration group includes all recorded activities for its members. A missing pair casts no vote. A tie or an empty activity keeps the laboratory choice. With zero local wearers the entire activity rule comes from Bath.</p>
+      <p>The calculation averages over every subset of the selected size. The same person never contributes to both sides of a split. Rounding ranges describe numerical sensitivity within these records. The available data cannot test the full 30-second sensor model outdoors.</p>
+      <p><a href="https://researchdata.bath.ac.uk/248/">Bath workbook</a> · <a href="https://github.com/Harvard-Slade-Lab/Activity-specific-tracking-estimates-energy-expenditure-with-best-performance-outdoors/tree/90e00c2bcc1660ab7d608d70e5dbc56dfe04b810">Outdoor release</a> · <a href="https://github.com/limingrui679-design/deficitlens-apple-watch/blob/main/transfer/FIELD_CHOICE.md">Methods and reproduction</a></p>
+    </details>
+  </main>
+</body>
+</html>

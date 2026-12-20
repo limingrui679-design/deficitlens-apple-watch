@@ -20,7 +20,7 @@ NAMES = {"Apple": "AppleWatch_mape", "Fitbit": "Fitbit_mape"}
 ROUNDING = 0.0005  # Percentage points, not a proportion.
 
 
-def load(path):
+def records(path):
     """Verify source contents rather than GitHub's ZIP compression or header."""
     with ZipFile(path) as archive:
         files = sorted(n for n in archive.namelist() if "/data/" in n and n.endswith(".json"))
@@ -29,10 +29,14 @@ def load(path):
         payloads = [archive.read(n) for n in files]
     if hashlib.sha256(b"".join(payloads)).hexdigest() != DIGEST:
         raise ValueError("Unrecognised Harvard Slade Lab data release")
+    return [json.loads(raw) for raw in payloads]
+
+
+def load(path):
+    """Keep only paired or single cycling errors for the original comparison."""
     panel = []
     people = set()
-    for raw in payloads:
-        rows = json.loads(raw)
+    for rows in records(path):
         (person,) = {r["cur_subj"] for r in rows}
         if person in people:
             raise ValueError("Repeated participant")

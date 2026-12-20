@@ -22,6 +22,8 @@
 
 [Cross-lab ranking](ranking.md) · 41 riders with four devices each · Which rider used more energy when the absolute scales differ?
 
+[Choose on five, score on 25](FIELD_CHOICE.md) · 109 paired outdoor records · [Compare local sample sizes](https://limingrui679-design.github.io/deficitlens-apple-watch/field.html)
+
 [Outdoor follow-up](outdoors.md) · 26 riders with both watches · What can be learned from published errors without knowing their direction?
 
 2 laboratories · 4 watch brands · 41 matched sessions

@@ -1,0 +1,71 @@
+* { box-sizing: border-box }
+:root { --green:#006258; --text:#162e2a; --light:#e4eee9; --muted:#46605b; color-scheme:light }
+body { margin:0; color:var(--text); background:#f5f8f5; font:1rem/1.55 system-ui,sans-serif }
+main, header { width:min(65rem,92%); margin:auto }
+header,.intro,.axes,.scale div { display:flex; justify-content:space-between; align-items:center; gap:.6rem }
+header { padding:1.1rem 0; border-bottom:1px solid #bccfc7 }
+a { color:var(--green); text-underline-offset:.2em; overflow-wrap:anywhere }
+header a:first-child { text-decoration:none; font-size:1.2rem; font-weight:800; letter-spacing:-.05em }
+header a+a { font-size:.9rem; text-align:right }
+.eyebrow { color:var(--green); font:bold .79rem/1.5 system-ui; text-transform:uppercase; letter-spacing:.05em; margin:2.25rem 0 .6rem }
+h1,h2 { margin:0; letter-spacing:-.04em; line-height:1.1 }
+h1 { font-size:clamp(2.3rem,5.4vw,4.6rem); text-wrap:balance }
+h2 { font-size:clamp(1.3rem,2.3vw,1.7rem) }
+.lead { max-width:76ch; margin:.9rem 0 1.55rem; font-size:clamp(1rem,1.7vw,1.14rem); color:var(--muted) }
+.study { background:white; border:1px solid #c4d3cd; border-radius:1rem; padding:clamp(1rem,3vw,2rem); box-shadow:0 .5rem 1.8rem #19342708 }
+label { display:grid; min-width:0; gap:.35rem; font-size:.85rem; font-weight:650 }
+fieldset { border:0; margin:1.1rem 0; padding:0; min-inline-size:0 }
+legend,caption { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(100%) }
+.filters { display:grid; grid-template-columns:1fr 1.14fr .7fr; gap:1rem }
+select,button { background:white; font:500 .93rem system-ui; min-height:44px; color:var(--text); border:1px solid #78928b; border-radius:.45rem; padding:.55rem; cursor:pointer }
+select { width:100%; min-width:0 }
+button { font-weight:bold; padding:.55rem .95rem; color:var(--green) }
+button:hover,summary:hover { background:#e6f3ee }
+:focus-visible { outline:3px solid #884800; outline-offset:3px }
+.chart { margin-top:1.75rem; border-top:1px solid var(--light); font-variant-numeric:tabular-nums }
+.axes { margin:1.1rem 0 .8rem; color:var(--muted); font-size:.9rem; flex-wrap:wrap }
+.row { display:grid; grid-template-columns:12rem minmax(0,1fr) 5rem; gap:.7rem; align-items:center; min-height:2.5rem; font-size:.93rem }
+[hidden] { display:none }
+.track { background:#edf2f0; border-radius:.22rem; overflow:hidden }
+i { height:1.25rem; display:block; background:var(--green) }
+.reuse i { background:#9e510a }
+.ref i { background:#677880 }
+.row strong { text-align:right; font-size:1.15rem }
+.scale { font-size:.76rem; color:var(--muted); min-height:1.25rem }
+.scale div { gap:0 }
+.result { border-left:4px solid var(--green); background:#edf7f2; padding:.9rem 1.05rem; margin:1.3rem 0 .75rem }
+#finding { font-size:1.12rem; font-weight:680; margin:0 }
+#protocol { margin:.3rem 0 0 }
+.note { font-size:.86rem; color:var(--muted); margin:0 }
+.below { display:grid; grid-template-columns: .9fr 1.1fr; gap:2rem; margin:2rem 0; align-items:start }
+.below p { color:var(--muted); margin:.7rem 0 0 }
+table { border-collapse:collapse; width:100%; font-size:.92rem; font-variant-numeric:tabular-nums }
+th,td { text-align:right; padding:.48rem .23rem; border-bottom:1px solid #bdcec6 }
+th:first-child { text-align:left }
+tbody th { font-weight:550 }
+tbody tr:nth-child(3) { background:#e2efe7 }
+details { border-top:1px solid #b4c7be; margin-bottom:3rem }
+summary { cursor:pointer; padding:1rem .3rem; font-weight:bold; color:var(--green) }
+details p { max-width:80ch }
+@media(max-width:53rem){
+ .filters { grid-template-columns:1fr 1fr }
+ .filters label:nth-child(2) { grid-row:2; grid-column:span 2 }
+ .below { grid-template-columns:1fr; gap:.75rem }
+}
+@media(max-width:39rem){
+ .filters { display:flex; flex-direction:column; gap:.6rem }
+ .intro { align-items:start }
+ .row { grid-template-columns:1fr auto; gap:.15rem; margin-top:.7rem }
+ .row strong { grid-column:2; grid-row:1 }
+ .track,.scale div { grid-column:1/-1 }
+ .scale { margin:0 }
+ .scale>span { display:none }
+ .eyebrow { margin-top:1.3rem; font-size:.7rem }
+ table { font-size:.83rem }
+ h2 { line-height:1.2 }
+ header { gap:1rem }
+ .axes { gap:.1rem }
+ .result { padding:.8rem }
+ .note { line-height:1.5 }
+}
+@media(max-width:23rem){ select { font-size:.8rem } th,td { padding:.4rem .12rem } }

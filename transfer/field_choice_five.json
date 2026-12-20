@@ -1,0 +1,15 @@
+{
+  "five_person_splits": 142506,
+  "versus_apple_on_same_25": {
+    "mean": {
+      "better": 0,
+      "tied": 65239,
+      "worse": 77267
+    },
+    "majority": {
+      "better": 0,
+      "tied": 46698,
+      "worse": 95808
+    }
+  }
+}

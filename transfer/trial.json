@@ -1,0 +1,1576 @@
+{
+  "commit": "90e00c2bcc1660ab7d608d70e5dbc56dfe04b810",
+  "digest": "af81fa7be12fccd2a194c707d6aa9895fcd4ce9576946a95a09c7036808edcf1",
+  "all": [
+    {
+      "anchor": "overground_walk",
+      "margin": 0,
+      "people": 30,
+      "anchors": 30,
+      "switched": 8,
+      "scored": 79,
+      "planned": 90,
+      "errors": {
+        "apple": 23.088217,
+        "fitbit": 35.822861,
+        "bath": 23.632,
+        "trial": 27.640794
+      },
+      "delta": 4.552578,
+      "wins": 0,
+      "ties": 22,
+      "losses": 8,
+      "drop_one": [
+        3.722437,
+        4.709563
+      ],
+      "shuffled": {
+        "choices": 5852925,
+        "at_least_as_good": 5045436,
+        "mean_delta": 3.395905
+      },
+      "missing_switched": [
+        4,
+        3
+      ],
+      "full_schedule": [
+        {
+          "cap": 50,
+          "low": 2.469067,
+          "high": 6.357956
+        },
+        {
+          "cap": 100,
+          "low": 0.246844,
+          "high": 8.024622
+        },
+        {
+          "cap": 200,
+          "low": -4.1976,
+          "high": 11.357956
+        }
+      ]
+    },
+    {
+      "anchor": "overground_walk",
+      "margin": 5,
+      "people": 30,
+      "anchors": 30,
+      "switched": 3,
+      "scored": 79,
+      "planned": 90,
+      "errors": {
+        "apple": 23.088217,
+        "fitbit": 35.822861,
+        "bath": 23.632,
+        "trial": 25.278567
+      },
+      "delta": 2.19035,
+      "wins": 0,
+      "ties": 27,
+      "losses": 3,
+      "drop_one": [
+        1.351931,
+        2.265879
+      ],
+      "shuffled": {
+        "choices": 4060,
+        "at_least_as_good": 3644,
+        "mean_delta": 1.273464
+      },
+      "missing_switched": [
+        3,
+        3
+      ],
+      "full_schedule": [
+        {
+          "cap": 50,
+          "low": -0.206433,
+          "high": 3.1269
+        },
+        {
+          "cap": 100,
+          "low": -1.8731,
+          "high": 4.793567
+        },
+        {
+          "cap": 200,
+          "low": -5.206433,
+          "high": 8.1269
+        }
+      ]
+    },
+    {
+      "anchor": "overground_walk",
+      "margin": 10,
+      "people": 30,
+      "anchors": 30,
+      "switched": 2,
+      "scored": 79,
+      "planned": 90,
+      "errors": {
+        "apple": 23.088217,
+        "fitbit": 35.822861,
+        "bath": 23.632,
+        "trial": 24.524583
+      },
+      "delta": 1.436367,
+      "wins": 0,
+      "ties": 28,
+      "losses": 2,
+      "drop_one": [
+        0.571948,
+        1.485897
+      ],
+      "shuffled": {
+        "choices": 435,
+        "at_least_as_good": 358,
+        "mean_delta": 0.848976
+      },
+      "missing_switched": [
+        2,
+        2
+      ],
+      "full_schedule": [
+        {
+          "cap": 50,
+          "low": -0.153533,
+          "high": 2.068689
+        },
+        {
+          "cap": 100,
+          "low": -1.264644,
+          "high": 3.1798
+        },
+        {
+          "cap": 200,
+          "low": -3.486867,
+          "high": 5.402022
+        }
+      ]
+    },
+    {
+      "anchor": "overground_walk",
+      "margin": 20,
+      "people": 30,
+      "anchors": 30,
+      "switched": 1,
+      "scored": 79,
+      "planned": 90,
+      "errors": {
+        "apple": 23.088217,
+        "fitbit": 35.822861,
+        "bath": 23.632,
+        "trial": 23.6411
+      },
+      "delta": 0.552883,
+      "wins": 0,
+      "ties": 29,
+      "losses": 1,
+      "drop_one": [
+        0.0,
+        0.571948
+      ],
+      "shuffled": {
+        "choices": 30,
+        "at_least_as_good": 18,
+        "mean_delta": 0.424488
+      },
+      "missing_switched": [
+        1,
+        1
+      ],
+      "full_schedule": [
+        {
+          "cap": 50,
+          "low": -0.186967,
+          "high": 0.924144
+        },
+        {
+          "cap": 100,
+          "low": -0.742522,
+          "high": 1.4797
+        },
+        {
+          "cap": 200,
+          "low": -1.853633,
+          "high": 2.590811
+        }
+      ]
+    },
+    {
+      "anchor": "realworld_walk",
+      "margin": 0,
+      "people": 30,
+      "anchors": 28,
+      "switched": 3,
+      "scored": 81,
+      "planned": 90,
+      "errors": {
+        "apple": 22.900356,
+        "fitbit": 33.342517,
+        "bath": 23.327494,
+        "trial": 23.589706
+      },
+      "delta": 0.68935,
+      "wins": 1,
+      "ties": 27,
+      "losses": 2,
+      "drop_one": [
+        0.00569,
+        0.852741
+      ],
+      "shuffled": {
+        "choices": 4060,
+        "at_least_as_good": 1288,
+        "mean_delta": 1.044216
+      },
+      "missing_switched": [
+        2,
+        1
+      ],
+      "full_schedule": [
+        {
+          "cap": 50,
+          "low": 0.235522,
+          "high": 1.902189
+        },
+        {
+          "cap": 100,
+          "low": -0.875589,
+          "high": 2.457744
+        },
+        {
+          "cap": 200,
+          "low": -3.097811,
+          "high": 3.568856
+        }
+      ]
+    },
+    {
+      "anchor": "realworld_walk",
+      "margin": 5,
+      "people": 30,
+      "anchors": 28,
+      "switched": 0,
+      "scored": 81,
+      "planned": 90,
+      "errors": {
+        "apple": 22.900356,
+        "fitbit": 33.342517,
+        "bath": 23.327494,
+        "trial": 22.900356
+      },
+      "delta": 0.0,
+      "wins": 0,
+      "ties": 30,
+      "losses": 0,
+      "drop_one": [
+        0.0,
+        0.0
+      ],
+      "shuffled": {
+        "choices": 1,
+        "at_least_as_good": 1,
+        "mean_delta": 0.0
+      },
+      "missing_switched": [
+        0,
+        0
+      ],
+      "full_schedule": [
+        {
+          "cap": 50,
+          "low": 0.0,
+          "high": 0.0
+        },
+        {
+          "cap": 100,
+          "low": 0.0,
+          "high": 0.0
+        },
+        {
+          "cap": 200,
+          "low": 0.0,
+          "high": 0.0
+        }
+      ]
+    },
+    {
+      "anchor": "realworld_walk",
+      "margin": 10,
+      "people": 30,
+      "anchors": 28,
+      "switched": 0,
+      "scored": 81,
+      "planned": 90,
+      "errors": {
+        "apple": 22.900356,
+        "fitbit": 33.342517,
+        "bath": 23.327494,
+        "trial": 22.900356
+      },
+      "delta": 0.0,
+      "wins": 0,
+      "ties": 30,
+      "losses": 0,
+      "drop_one": [
+        0.0,
+        0.0
+      ],
+      "shuffled": {
+        "choices": 1,
+        "at_least_as_good": 1,
+        "mean_delta": 0.0
+      },
+      "missing_switched": [
+        0,
+        0
+      ],
+      "full_schedule": [
+        {
+          "cap": 50,
+          "low": 0.0,
+          "high": 0.0
+        },
+        {
+          "cap": 100,
+          "low": 0.0,
+          "high": 0.0
+        },
+        {
+          "cap": 200,
+          "low": 0.0,
+          "high": 0.0
+        }
+      ]
+    },
+    {
+      "anchor": "realworld_walk",
+      "margin": 20,
+      "people": 30,
+      "anchors": 28,
+      "switched": 0,
+      "scored": 81,
+      "planned": 90,
+      "errors": {
+        "apple": 22.900356,
+        "fitbit": 33.342517,
+        "bath": 23.327494,
+        "trial": 22.900356
+      },
+      "delta": 0.0,
+      "wins": 0,
+      "ties": 30,
+      "losses": 0,
+      "drop_one": [
+        0.0,
+        0.0
+      ],
+      "shuffled": {
+        "choices": 1,
+        "at_least_as_good": 1,
+        "mean_delta": 0.0
+      },
+      "missing_switched": [
+        0,
+        0
+      ],
+      "full_schedule": [
+        {
+          "cap": 50,
+          "low": 0.0,
+          "high": 0.0
+        },
+        {
+          "cap": 100,
+          "low": 0.0,
+          "high": 0.0
+        },
+        {
+          "cap": 200,
+          "low": 0.0,
+          "high": 0.0
+        }
+      ]
+    },
+    {
+      "anchor": "overground_run",
+      "margin": 0,
+      "people": 30,
+      "anchors": 25,
+      "switched": 10,
+      "scored": 84,
+      "planned": 90,
+      "errors": {
+        "apple": 19.914028,
+        "fitbit": 36.866772,
+        "bath": 19.914028,
+        "trial": 28.992172
+      },
+      "delta": 9.078144,
+      "wins": 1,
+      "ties": 20,
+      "losses": 9,
+      "drop_one": [
+        7.313167,
+        9.669276
+      ],
+      "shuffled": {
+        "choices": 30045015,
+        "at_least_as_good": 29777060,
+        "mean_delta": 5.650915
+      },
+      "missing_switched": [
+        3,
+        1
+      ],
+      "full_schedule": [
+        {
+          "cap": 50,
+          "low": 7.514944,
+          "high": 9.737167
+        },
+        {
+          "cap": 100,
+          "low": 5.848278,
+          "high": 10.292722
+        },
+        {
+          "cap": 200,
+          "low": 2.514944,
+          "high": 11.403833
+        }
+      ]
+    },
+    {
+      "anchor": "overground_run",
+      "margin": 5,
+      "people": 30,
+      "anchors": 25,
+      "switched": 4,
+      "scored": 84,
+      "planned": 90,
+      "errors": {
+        "apple": 19.914028,
+        "fitbit": 36.866772,
+        "bath": 19.914028,
+        "trial": 24.738756
+      },
+      "delta": 4.824728,
+      "wins": 0,
+      "ties": 26,
+      "losses": 4,
+      "drop_one": [
+        2.91308,
+        4.991098
+      ],
+      "shuffled": {
+        "choices": 27405,
+        "at_least_as_good": 27127,
+        "mean_delta": 2.260366
+      },
+      "missing_switched": [
+        1,
+        0
+      ],
+      "full_schedule": [
+        {
+          "cap": 50,
+          "low": 4.062444,
+          "high": 4.618
+        },
+        {
+          "cap": 100,
+          "low": 3.506889,
+          "high": 4.618
+        },
+        {
+          "cap": 200,
+          "low": 2.395778,
+          "high": 4.618
+        }
+      ]
+    },
+    {
+      "anchor": "overground_run",
+      "margin": 10,
+      "people": 30,
+      "anchors": 25,
+      "switched": 2,
+      "scored": 84,
+      "planned": 90,
+      "errors": {
+        "apple": 19.914028,
+        "fitbit": 36.866772,
+        "bath": 19.914028,
+        "trial": 22.858733
+      },
+      "delta": 2.944706,
+      "wins": 0,
+      "ties": 28,
+      "losses": 2,
+      "drop_one": [
+        0.96823,
+        3.046247
+      ],
+      "shuffled": {
+        "choices": 435,
+        "at_least_as_good": 429,
+        "mean_delta": 1.130183
+      },
+      "missing_switched": [
+        1,
+        0
+      ],
+      "full_schedule": [
+        {
+          "cap": 50,
+          "low": 2.182422,
+          "high": 2.737978
+        },
+        {
+          "cap": 100,
+          "low": 1.626867,
+          "high": 2.737978
+        },
+        {
+          "cap": 200,
+          "low": 0.515756,
+          "high": 2.737978
+        }
+      ]
+    },
+    {
+      "anchor": "overground_run",
+      "margin": 20,
+      "people": 30,
+      "anchors": 25,
+      "switched": 2,
+      "scored": 84,
+      "planned": 90,
+      "errors": {
+        "apple": 19.914028,
+        "fitbit": 36.866772,
+        "bath": 19.914028,
+        "trial": 22.858733
+      },
+      "delta": 2.944706,
+      "wins": 0,
+      "ties": 28,
+      "losses": 2,
+      "drop_one": [
+        0.96823,
+        3.046247
+      ],
+      "shuffled": {
+        "choices": 435,
+        "at_least_as_good": 429,
+        "mean_delta": 1.130183
+      },
+      "missing_switched": [
+        1,
+        0
+      ],
+      "full_schedule": [
+        {
+          "cap": 50,
+          "low": 2.182422,
+          "high": 2.737978
+        },
+        {
+          "cap": 100,
+          "low": 1.626867,
+          "high": 2.737978
+        },
+        {
+          "cap": 200,
+          "low": 0.515756,
+          "high": 2.737978
+        }
+      ]
+    },
+    {
+      "anchor": "overground_bike",
+      "margin": 0,
+      "people": 30,
+      "anchors": 26,
+      "switched": 10,
+      "scored": 83,
+      "planned": 90,
+      "errors": {
+        "apple": 16.094133,
+        "fitbit": 29.094583,
+        "bath": 16.6967,
+        "trial": 21.773567
+      },
+      "delta": 5.679433,
+      "wins": 0,
+      "ties": 20,
+      "losses": 10,
+      "drop_one": [
+        4.603402,
+        5.875276
+      ],
+      "shuffled": {
+        "choices": 30045015,
+        "at_least_as_good": 26847449,
+        "mean_delta": 4.333483
+      },
+      "missing_switched": [
+        2,
+        2
+      ],
+      "full_schedule": [
+        {
+          "cap": 50,
+          "low": 4.263333,
+          "high": 6.485556
+        },
+        {
+          "cap": 100,
+          "low": 3.152222,
+          "high": 7.596667
+        },
+        {
+          "cap": 200,
+          "low": 0.93,
+          "high": 9.818889
+        }
+      ]
+    },
+    {
+      "anchor": "overground_bike",
+      "margin": 5,
+      "people": 30,
+      "anchors": 26,
+      "switched": 9,
+      "scored": 83,
+      "planned": 90,
+      "errors": {
+        "apple": 16.094133,
+        "fitbit": 29.094583,
+        "bath": 16.6967,
+        "trial": 21.478733
+      },
+      "delta": 5.3846,
+      "wins": 0,
+      "ties": 21,
+      "losses": 9,
+      "drop_one": [
+        4.298402,
+        5.570276
+      ],
+      "shuffled": {
+        "choices": 14307150,
+        "at_least_as_good": 13172212,
+        "mean_delta": 3.900135
+      },
+      "missing_switched": [
+        2,
+        2
+      ],
+      "full_schedule": [
+        {
+          "cap": 50,
+          "low": 3.9685,
+          "high": 6.190722
+        },
+        {
+          "cap": 100,
+          "low": 2.857389,
+          "high": 7.301833
+        },
+        {
+          "cap": 200,
+          "low": 0.635167,
+          "high": 9.524056
+        }
+      ]
+    },
+    {
+      "anchor": "overground_bike",
+      "margin": 10,
+      "people": 30,
+      "anchors": 26,
+      "switched": 7,
+      "scored": 83,
+      "planned": 90,
+      "errors": {
+        "apple": 16.094133,
+        "fitbit": 29.094583,
+        "bath": 16.6967,
+        "trial": 19.748922
+      },
+      "delta": 3.654789,
+      "wins": 0,
+      "ties": 23,
+      "losses": 7,
+      "drop_one": [
+        2.508943,
+        3.780816
+      ],
+      "shuffled": {
+        "choices": 2035800,
+        "at_least_as_good": 1510877,
+        "mean_delta": 3.033438
+      },
+      "missing_switched": [
+        1,
+        1
+      ],
+      "full_schedule": [
+        {
+          "cap": 50,
+          "low": 3.028822,
+          "high": 4.139933
+        },
+        {
+          "cap": 100,
+          "low": 2.473267,
+          "high": 4.695489
+        },
+        {
+          "cap": 200,
+          "low": 1.362156,
+          "high": 5.8066
+        }
+      ]
+    },
+    {
+      "anchor": "overground_bike",
+      "margin": 20,
+      "people": 30,
+      "anchors": 26,
+      "switched": 5,
+      "scored": 83,
+      "planned": 90,
+      "errors": {
+        "apple": 16.094133,
+        "fitbit": 29.094583,
+        "bath": 16.6967,
+        "trial": 19.148644
+      },
+      "delta": 3.054511,
+      "wins": 0,
+      "ties": 25,
+      "losses": 5,
+      "drop_one": [
+        1.887966,
+        3.159839
+      ],
+      "shuffled": {
+        "choices": 142506,
+        "at_least_as_good": 120948,
+        "mean_delta": 2.166742
+      },
+      "missing_switched": [
+        1,
+        1
+      ],
+      "full_schedule": [
+        {
+          "cap": 50,
+          "low": 2.428544,
+          "high": 3.539656
+        },
+        {
+          "cap": 100,
+          "low": 1.872989,
+          "high": 4.095211
+        },
+        {
+          "cap": 200,
+          "low": 0.761878,
+          "high": 5.206322
+        }
+      ]
+    }
+  ],
+  "complete": [
+    {
+      "anchor": "overground_walk",
+      "margin": 0,
+      "people": 19,
+      "anchors": 19,
+      "switched": 4,
+      "scored": 57,
+      "planned": 57,
+      "errors": {
+        "apple": 23.466263,
+        "fitbit": 35.225596,
+        "bath": 24.050789,
+        "trial": 26.896596
+      },
+      "delta": 3.430333,
+      "wins": 0,
+      "ties": 15,
+      "losses": 4,
+      "drop_one": [
+        2.030537,
+        3.620907
+      ],
+      "shuffled": {
+        "choices": 3876,
+        "at_least_as_good": 2965,
+        "mean_delta": 2.475649
+      },
+      "missing_switched": [
+        0,
+        0
+      ],
+      "full_schedule": [
+        {
+          "cap": 50,
+          "low": 3.430333,
+          "high": 3.430333
+        },
+        {
+          "cap": 100,
+          "low": 3.430333,
+          "high": 3.430333
+        },
+        {
+          "cap": 200,
+          "low": 3.430333,
+          "high": 3.430333
+        }
+      ]
+    },
+    {
+      "anchor": "overground_walk",
+      "margin": 5,
+      "people": 19,
+      "anchors": 19,
+      "switched": 0,
+      "scored": 57,
+      "planned": 57,
+      "errors": {
+        "apple": 23.466263,
+        "fitbit": 35.225596,
+        "bath": 24.050789,
+        "trial": 23.466263
+      },
+      "delta": 0.0,
+      "wins": 0,
+      "ties": 19,
+      "losses": 0,
+      "drop_one": [
+        0.0,
+        0.0
+      ],
+      "shuffled": {
+        "choices": 1,
+        "at_least_as_good": 1,
+        "mean_delta": 0.0
+      },
+      "missing_switched": [
+        0,
+        0
+      ],
+      "full_schedule": [
+        {
+          "cap": 50,
+          "low": 0.0,
+          "high": 0.0
+        },
+        {
+          "cap": 100,
+          "low": 0.0,
+          "high": 0.0
+        },
+        {
+          "cap": 200,
+          "low": 0.0,
+          "high": 0.0
+        }
+      ]
+    },
+    {
+      "anchor": "overground_walk",
+      "margin": 10,
+      "people": 19,
+      "anchors": 19,
+      "switched": 0,
+      "scored": 57,
+      "planned": 57,
+      "errors": {
+        "apple": 23.466263,
+        "fitbit": 35.225596,
+        "bath": 24.050789,
+        "trial": 23.466263
+      },
+      "delta": 0.0,
+      "wins": 0,
+      "ties": 19,
+      "losses": 0,
+      "drop_one": [
+        0.0,
+        0.0
+      ],
+      "shuffled": {
+        "choices": 1,
+        "at_least_as_good": 1,
+        "mean_delta": 0.0
+      },
+      "missing_switched": [
+        0,
+        0
+      ],
+      "full_schedule": [
+        {
+          "cap": 50,
+          "low": 0.0,
+          "high": 0.0
+        },
+        {
+          "cap": 100,
+          "low": 0.0,
+          "high": 0.0
+        },
+        {
+          "cap": 200,
+          "low": 0.0,
+          "high": 0.0
+        }
+      ]
+    },
+    {
+      "anchor": "overground_walk",
+      "margin": 20,
+      "people": 19,
+      "anchors": 19,
+      "switched": 0,
+      "scored": 57,
+      "planned": 57,
+      "errors": {
+        "apple": 23.466263,
+        "fitbit": 35.225596,
+        "bath": 24.050789,
+        "trial": 23.466263
+      },
+      "delta": 0.0,
+      "wins": 0,
+      "ties": 19,
+      "losses": 0,
+      "drop_one": [
+        0.0,
+        0.0
+      ],
+      "shuffled": {
+        "choices": 1,
+        "at_least_as_good": 1,
+        "mean_delta": 0.0
+      },
+      "missing_switched": [
+        0,
+        0
+      ],
+      "full_schedule": [
+        {
+          "cap": 50,
+          "low": 0.0,
+          "high": 0.0
+        },
+        {
+          "cap": 100,
+          "low": 0.0,
+          "high": 0.0
+        },
+        {
+          "cap": 200,
+          "low": 0.0,
+          "high": 0.0
+        }
+      ]
+    },
+    {
+      "anchor": "realworld_walk",
+      "margin": 0,
+      "people": 19,
+      "anchors": 19,
+      "switched": 1,
+      "scored": 57,
+      "planned": 57,
+      "errors": {
+        "apple": 22.924684,
+        "fitbit": 32.376526,
+        "bath": 23.509211,
+        "trial": 22.711579
+      },
+      "delta": -0.213105,
+      "wins": 1,
+      "ties": 18,
+      "losses": 0,
+      "drop_one": [
+        -0.224944,
+        0.0
+      ],
+      "shuffled": {
+        "choices": 19,
+        "at_least_as_good": 2,
+        "mean_delta": 0.497465
+      },
+      "missing_switched": [
+        0,
+        0
+      ],
+      "full_schedule": [
+        {
+          "cap": 50,
+          "low": -0.213105,
+          "high": -0.213105
+        },
+        {
+          "cap": 100,
+          "low": -0.213105,
+          "high": -0.213105
+        },
+        {
+          "cap": 200,
+          "low": -0.213105,
+          "high": -0.213105
+        }
+      ]
+    },
+    {
+      "anchor": "realworld_walk",
+      "margin": 5,
+      "people": 19,
+      "anchors": 19,
+      "switched": 0,
+      "scored": 57,
+      "planned": 57,
+      "errors": {
+        "apple": 22.924684,
+        "fitbit": 32.376526,
+        "bath": 23.509211,
+        "trial": 22.924684
+      },
+      "delta": 0.0,
+      "wins": 0,
+      "ties": 19,
+      "losses": 0,
+      "drop_one": [
+        0.0,
+        0.0
+      ],
+      "shuffled": {
+        "choices": 1,
+        "at_least_as_good": 1,
+        "mean_delta": 0.0
+      },
+      "missing_switched": [
+        0,
+        0
+      ],
+      "full_schedule": [
+        {
+          "cap": 50,
+          "low": 0.0,
+          "high": 0.0
+        },
+        {
+          "cap": 100,
+          "low": 0.0,
+          "high": 0.0
+        },
+        {
+          "cap": 200,
+          "low": 0.0,
+          "high": 0.0
+        }
+      ]
+    },
+    {
+      "anchor": "realworld_walk",
+      "margin": 10,
+      "people": 19,
+      "anchors": 19,
+      "switched": 0,
+      "scored": 57,
+      "planned": 57,
+      "errors": {
+        "apple": 22.924684,
+        "fitbit": 32.376526,
+        "bath": 23.509211,
+        "trial": 22.924684
+      },
+      "delta": 0.0,
+      "wins": 0,
+      "ties": 19,
+      "losses": 0,
+      "drop_one": [
+        0.0,
+        0.0
+      ],
+      "shuffled": {
+        "choices": 1,
+        "at_least_as_good": 1,
+        "mean_delta": 0.0
+      },
+      "missing_switched": [
+        0,
+        0
+      ],
+      "full_schedule": [
+        {
+          "cap": 50,
+          "low": 0.0,
+          "high": 0.0
+        },
+        {
+          "cap": 100,
+          "low": 0.0,
+          "high": 0.0
+        },
+        {
+          "cap": 200,
+          "low": 0.0,
+          "high": 0.0
+        }
+      ]
+    },
+    {
+      "anchor": "realworld_walk",
+      "margin": 20,
+      "people": 19,
+      "anchors": 19,
+      "switched": 0,
+      "scored": 57,
+      "planned": 57,
+      "errors": {
+        "apple": 22.924684,
+        "fitbit": 32.376526,
+        "bath": 23.509211,
+        "trial": 22.924684
+      },
+      "delta": 0.0,
+      "wins": 0,
+      "ties": 19,
+      "losses": 0,
+      "drop_one": [
+        0.0,
+        0.0
+      ],
+      "shuffled": {
+        "choices": 1,
+        "at_least_as_good": 1,
+        "mean_delta": 0.0
+      },
+      "missing_switched": [
+        0,
+        0
+      ],
+      "full_schedule": [
+        {
+          "cap": 50,
+          "low": 0.0,
+          "high": 0.0
+        },
+        {
+          "cap": 100,
+          "low": 0.0,
+          "high": 0.0
+        },
+        {
+          "cap": 200,
+          "low": 0.0,
+          "high": 0.0
+        }
+      ]
+    },
+    {
+      "anchor": "overground_run",
+      "margin": 0,
+      "people": 19,
+      "anchors": 19,
+      "switched": 7,
+      "scored": 57,
+      "planned": 57,
+      "errors": {
+        "apple": 20.266351,
+        "fitbit": 37.446035,
+        "bath": 20.266351,
+        "trial": 29.457158
+      },
+      "delta": 9.190807,
+      "wins": 1,
+      "ties": 12,
+      "losses": 6,
+      "drop_one": [
+        6.744889,
+        10.149444
+      ],
+      "shuffled": {
+        "choices": 50388,
+        "at_least_as_good": 47283,
+        "mean_delta": 6.329357
+      },
+      "missing_switched": [
+        0,
+        0
+      ],
+      "full_schedule": [
+        {
+          "cap": 50,
+          "low": 9.190807,
+          "high": 9.190807
+        },
+        {
+          "cap": 100,
+          "low": 9.190807,
+          "high": 9.190807
+        },
+        {
+          "cap": 200,
+          "low": 9.190807,
+          "high": 9.190807
+        }
+      ]
+    },
+    {
+      "anchor": "overground_run",
+      "margin": 5,
+      "people": 19,
+      "anchors": 19,
+      "switched": 3,
+      "scored": 57,
+      "planned": 57,
+      "errors": {
+        "apple": 20.266351,
+        "fitbit": 37.446035,
+        "bath": 20.266351,
+        "trial": 24.712632
+      },
+      "delta": 4.446281,
+      "wins": 0,
+      "ties": 16,
+      "losses": 3,
+      "drop_one": [
+        3.048519,
+        4.693296
+      ],
+      "shuffled": {
+        "choices": 969,
+        "at_least_as_good": 855,
+        "mean_delta": 2.712582
+      },
+      "missing_switched": [
+        0,
+        0
+      ],
+      "full_schedule": [
+        {
+          "cap": 50,
+          "low": 4.446281,
+          "high": 4.446281
+        },
+        {
+          "cap": 100,
+          "low": 4.446281,
+          "high": 4.446281
+        },
+        {
+          "cap": 200,
+          "low": 4.446281,
+          "high": 4.446281
+        }
+      ]
+    },
+    {
+      "anchor": "overground_run",
+      "margin": 10,
+      "people": 19,
+      "anchors": 19,
+      "switched": 1,
+      "scored": 57,
+      "planned": 57,
+      "errors": {
+        "apple": 20.266351,
+        "fitbit": 37.446035,
+        "bath": 20.266351,
+        "trial": 21.744175
+      },
+      "delta": 1.477825,
+      "wins": 0,
+      "ties": 18,
+      "losses": 1,
+      "drop_one": [
+        0.0,
+        1.559926
+      ],
+      "shuffled": {
+        "choices": 19,
+        "at_least_as_good": 15,
+        "mean_delta": 0.904194
+      },
+      "missing_switched": [
+        0,
+        0
+      ],
+      "full_schedule": [
+        {
+          "cap": 50,
+          "low": 1.477825,
+          "high": 1.477825
+        },
+        {
+          "cap": 100,
+          "low": 1.477825,
+          "high": 1.477825
+        },
+        {
+          "cap": 200,
+          "low": 1.477825,
+          "high": 1.477825
+        }
+      ]
+    },
+    {
+      "anchor": "overground_run",
+      "margin": 20,
+      "people": 19,
+      "anchors": 19,
+      "switched": 1,
+      "scored": 57,
+      "planned": 57,
+      "errors": {
+        "apple": 20.266351,
+        "fitbit": 37.446035,
+        "bath": 20.266351,
+        "trial": 21.744175
+      },
+      "delta": 1.477825,
+      "wins": 0,
+      "ties": 18,
+      "losses": 1,
+      "drop_one": [
+        0.0,
+        1.559926
+      ],
+      "shuffled": {
+        "choices": 19,
+        "at_least_as_good": 15,
+        "mean_delta": 0.904194
+      },
+      "missing_switched": [
+        0,
+        0
+      ],
+      "full_schedule": [
+        {
+          "cap": 50,
+          "low": 1.477825,
+          "high": 1.477825
+        },
+        {
+          "cap": 100,
+          "low": 1.477825,
+          "high": 1.477825
+        },
+        {
+          "cap": 200,
+          "low": 1.477825,
+          "high": 1.477825
+        }
+      ]
+    },
+    {
+      "anchor": "overground_bike",
+      "margin": 0,
+      "people": 19,
+      "anchors": 19,
+      "switched": 8,
+      "scored": 57,
+      "planned": 57,
+      "errors": {
+        "apple": 14.409333,
+        "fitbit": 29.311105,
+        "bath": 14.99386,
+        "trial": 21.932175
+      },
+      "delta": 7.522842,
+      "wins": 0,
+      "ties": 11,
+      "losses": 8,
+      "drop_one": [
+        5.891648,
+        7.940778
+      ],
+      "shuffled": {
+        "choices": 75582,
+        "at_least_as_good": 60740,
+        "mean_delta": 6.27443
+      },
+      "missing_switched": [
+        0,
+        0
+      ],
+      "full_schedule": [
+        {
+          "cap": 50,
+          "low": 7.522842,
+          "high": 7.522842
+        },
+        {
+          "cap": 100,
+          "low": 7.522842,
+          "high": 7.522842
+        },
+        {
+          "cap": 200,
+          "low": 7.522842,
+          "high": 7.522842
+        }
+      ]
+    },
+    {
+      "anchor": "overground_bike",
+      "margin": 5,
+      "people": 19,
+      "anchors": 19,
+      "switched": 7,
+      "scored": 57,
+      "planned": 57,
+      "errors": {
+        "apple": 14.409333,
+        "fitbit": 29.311105,
+        "bath": 14.99386,
+        "trial": 21.466649
+      },
+      "delta": 7.057316,
+      "wins": 0,
+      "ties": 12,
+      "losses": 7,
+      "drop_one": [
+        5.400259,
+        7.449389
+      ],
+      "shuffled": {
+        "choices": 50388,
+        "at_least_as_good": 43523,
+        "mean_delta": 5.490127
+      },
+      "missing_switched": [
+        0,
+        0
+      ],
+      "full_schedule": [
+        {
+          "cap": 50,
+          "low": 7.057316,
+          "high": 7.057316
+        },
+        {
+          "cap": 100,
+          "low": 7.057316,
+          "high": 7.057316
+        },
+        {
+          "cap": 200,
+          "low": 7.057316,
+          "high": 7.057316
+        }
+      ]
+    },
+    {
+      "anchor": "overground_bike",
+      "margin": 10,
+      "people": 19,
+      "anchors": 19,
+      "switched": 6,
+      "scored": 57,
+      "planned": 57,
+      "errors": {
+        "apple": 14.409333,
+        "fitbit": 29.311105,
+        "bath": 14.99386,
+        "trial": 19.846526
+      },
+      "delta": 5.437193,
+      "wins": 0,
+      "ties": 13,
+      "losses": 6,
+      "drop_one": [
+        3.69013,
+        5.739259
+      ],
+      "shuffled": {
+        "choices": 27132,
+        "at_least_as_good": 19123,
+        "mean_delta": 4.705823
+      },
+      "missing_switched": [
+        0,
+        0
+      ],
+      "full_schedule": [
+        {
+          "cap": 50,
+          "low": 5.437193,
+          "high": 5.437193
+        },
+        {
+          "cap": 100,
+          "low": 5.437193,
+          "high": 5.437193
+        },
+        {
+          "cap": 200,
+          "low": 5.437193,
+          "high": 5.437193
+        }
+      ]
+    },
+    {
+      "anchor": "overground_bike",
+      "margin": 20,
+      "people": 19,
+      "anchors": 19,
+      "switched": 4,
+      "scored": 57,
+      "planned": 57,
+      "errors": {
+        "apple": 14.409333,
+        "fitbit": 29.311105,
+        "bath": 14.99386,
+        "trial": 18.898719
+      },
+      "delta": 4.489386,
+      "wins": 0,
+      "ties": 15,
+      "losses": 4,
+      "drop_one": [
+        2.689667,
+        4.738796
+      ],
+      "shuffled": {
+        "choices": 3876,
+        "at_least_as_good": 3350,
+        "mean_delta": 3.137215
+      },
+      "missing_switched": [
+        0,
+        0
+      ],
+      "full_schedule": [
+        {
+          "cap": 50,
+          "low": 4.489386,
+          "high": 4.489386
+        },
+        {
+          "cap": 100,
+          "low": 4.489386,
+          "high": 4.489386
+        },
+        {
+          "cap": 200,
+          "low": 4.489386,
+          "high": 4.489386
+        }
+      ]
+    }
+  ]
+}
